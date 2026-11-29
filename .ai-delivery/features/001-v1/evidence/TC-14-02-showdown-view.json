@@ -1,0 +1,124 @@
+{
+ "handNo": 2,
+ "phase": "settled",
+ "dealerSeat": 1,
+ "smallBlindSeat": 2,
+ "bigBlindSeat": 0,
+ "toActSeat": null,
+ "community": [
+  "3d",
+  "8c",
+  "9s",
+  "3s",
+  "7s"
+ ],
+ "currentBet": 0,
+ "pots": [],
+ "handCap": 1000,
+ "smallBlind": 10,
+ "bigBlind": 20,
+ "seats": [
+  {
+   "seat": 0,
+   "username": "g3r1_5fdi_r2P019",
+   "isBot": false,
+   "isOwner": true,
+   "connected": false,
+   "chips": 980,
+   "committedThisHand": 0,
+   "betThisStreet": 0,
+   "status": "active",
+   "holeCards": [
+    "6c",
+    "4s"
+   ]
+  },
+  {
+   "seat": 1,
+   "username": "g3r1_5fdi_r2P120",
+   "isBot": false,
+   "isOwner": false,
+   "connected": false,
+   "chips": 970,
+   "committedThisHand": 0,
+   "betThisStreet": 0,
+   "status": "active",
+   "holeCards": [
+    "6h",
+    "4d"
+   ]
+  },
+  {
+   "seat": 2,
+   "username": "电脑 1",
+   "isBot": true,
+   "isOwner": false,
+   "connected": true,
+   "chips": 1050,
+   "committedThisHand": 0,
+   "betThisStreet": 0,
+   "status": "active",
+   "holeCards": [
+    "7c",
+    "Ac"
+   ]
+  }
+ ],
+ "myOptions": null,
+ "botThinking": false,
+ "lastResult": {
+  "handNo": 2,
+  "pots": [
+   {
+    "amount": 60,
+    "winnerSeats": [
+     2
+    ],
+    "handName": "two_pair"
+   }
+  ],
+  "deltas": [
+   {
+    "seat": 0,
+    "username": "g3r1_5fdi_r2P019",
+    "delta": -20
+   },
+   {
+    "seat": 1,
+    "username": "g3r1_5fdi_r2P120",
+    "delta": -20
+   },
+   {
+    "seat": 2,
+    "username": "电脑 1",
+    "delta": 40
+   }
+  ],
+  "showdown": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "6c",
+     "4s"
+    ],
+    "handName": "one_pair"
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "6h",
+     "4d"
+    ],
+    "handName": "one_pair"
+   },
+   {
+    "seat": 2,
+    "holeCards": [
+     "7c",
+     "Ac"
+    ],
+    "handName": "two_pair"
+   }
+  ]
+ }
+}

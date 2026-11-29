@@ -1,0 +1,76 @@
+{
+ "handNo": 1,
+ "phase": "preflop",
+ "dealerSeat": 0,
+ "smallBlindSeat": 1,
+ "bigBlindSeat": 2,
+ "toActSeat": 0,
+ "community": [],
+ "currentBet": 20,
+ "pots": [
+  {
+   "amount": 30,
+   "eligibleSeats": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "handCap": 1000,
+ "smallBlind": 10,
+ "bigBlind": 20,
+ "seats": [
+  {
+   "seat": 0,
+   "username": "g3r1_5fdi_r2P019",
+   "isBot": false,
+   "isOwner": true,
+   "connected": false,
+   "chips": 1000,
+   "committedThisHand": 0,
+   "betThisStreet": 0,
+   "status": "active",
+   "holeCards": [
+    "9h",
+    "8c"
+   ]
+  },
+  {
+   "seat": 1,
+   "username": "g3r1_5fdi_r2P120",
+   "isBot": false,
+   "isOwner": false,
+   "connected": false,
+   "chips": 1000,
+   "committedThisHand": 10,
+   "betThisStreet": 10,
+   "status": "active",
+   "holeCards": null
+  },
+  {
+   "seat": 2,
+   "username": "电脑 1",
+   "isBot": true,
+   "isOwner": false,
+   "connected": true,
+   "chips": 1000,
+   "committedThisHand": 20,
+   "betThisStreet": 20,
+   "status": "active",
+   "holeCards": null
+  }
+ ],
+ "myOptions": {
+  "canFold": true,
+  "canCheck": false,
+  "canCall": true,
+  "callAmount": 20,
+  "canRaise": true,
+  "minRaiseTo": 40,
+  "maxRaiseTo": 1000,
+  "canAllIn": true
+ },
+ "botThinking": false,
+ "lastResult": null
+}

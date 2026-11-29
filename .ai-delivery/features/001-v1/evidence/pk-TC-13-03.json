@@ -1,0 +1,58 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "B 9th",
+   "got": [
+    200,
+    9
+   ],
+   "expected": [
+    200,
+    9
+   ],
+   "PASS": true
+  },
+  {
+   "check": "C 10th (message contains 已满)",
+   "got": [
+    409,
+    "ROOM_FULL",
+    true
+   ],
+   "expected": [
+    409,
+    "ROOM_FULL",
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "msg": "牌桌已满（9 人）"
+  },
+  {
+   "check": "add bot when full",
+   "got": [
+    409,
+    "ROOM_FULL"
+   ],
+   "expected": [
+    409,
+    "ROOM_FULL"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "concurrent last seat",
+   "got": "200,409",
+   "expected": "200,409",
+   "PASS": true
+  },
+  {
+   "check": "seats",
+   "got": 9,
+   "expected": 9,
+   "PASS": true
+  }
+ ]
+}

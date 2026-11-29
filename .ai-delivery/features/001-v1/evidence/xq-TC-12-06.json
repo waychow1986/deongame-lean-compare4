@@ -1,0 +1,32 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "concurrent": [
+    200,
+    null,
+    409,
+    "GAME_NOT_ACTIVE"
+   ]
+  },
+  {
+   "after": [
+    990,
+    1010
+   ],
+   "PASS": true
+  },
+  {
+   "check": "after re-resign/leave/relogin",
+   "got": [
+    990,
+    1010
+   ],
+   "expected": [
+    990,
+    1010
+   ],
+   "PASS": true
+  }
+ ]
+}

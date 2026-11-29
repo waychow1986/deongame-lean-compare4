@@ -1,0 +1,40 @@
+{
+ "hscroll_lobby_1366": false,
+ "hscroll_lobby_1920": false,
+ "hscroll_board_1366": false,
+ "resignVisible_1366": true,
+ "hscroll_board_1920": false,
+ "resignVisible_1920": true,
+ "hscroll_table_1366": false,
+ "buttons_1366": [
+  "弃牌",
+  "跟注 20",
+  "加注",
+  "全下",
+  "离开房间"
+ ],
+ "hscroll_table_1920": false,
+ "buttons_1920": [
+  "弃牌",
+  "跟注 20",
+  "加注",
+  "全下",
+  "离开房间"
+ ],
+ "mobileMove": {
+  "ply": 2,
+  "last": {
+   "from": "b7",
+   "to": "b0",
+   "side": "black",
+   "revealed": "rook",
+   "captured": "horse"
+  }
+ },
+ "mHscrollBoard": [
+  390,
+  390
+ ],
+ "mTableUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/0b8802c2-8d3b-4a0c-a5a7-f56d2bb03980",
+ "mLeaveVisible": true
+}

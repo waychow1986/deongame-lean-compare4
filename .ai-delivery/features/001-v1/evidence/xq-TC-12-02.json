@@ -1,0 +1,105 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "loser 11 winner 1000: [loser,winner] & shown changes",
+   "got": [
+    1,
+    1010,
+    {
+     "red": 10,
+     "black": -10
+    }
+   ],
+   "expected": [
+    1,
+    1010,
+    {
+     "red": 10,
+     "black": -10
+    }
+   ],
+   "PASS": true
+  },
+  {
+   "check": "loser 10 winner 1000: [loser,winner] & shown changes",
+   "got": [
+    0,
+    1010,
+    {
+     "red": 10,
+     "black": -10
+    }
+   ],
+   "expected": [
+    0,
+    1010,
+    {
+     "red": 10,
+     "black": -10
+    }
+   ],
+   "PASS": true
+  },
+  {
+   "check": "loser 9 winner 1000: [loser,winner] & shown changes",
+   "got": [
+    0,
+    1010,
+    {
+     "red": 10,
+     "black": -9
+    }
+   ],
+   "expected": [
+    0,
+    1010,
+    {
+     "red": 10,
+     "black": -9
+    }
+   ],
+   "PASS": true
+  },
+  {
+   "check": "loser 0 winner 1000: [loser,winner] & shown changes",
+   "got": [
+    0,
+    1010,
+    {
+     "red": 10,
+     "black": 0
+    }
+   ],
+   "expected": [
+    0,
+    1010,
+    {
+     "red": 10,
+     "black": 0
+    }
+   ],
+   "PASS": true
+  },
+  {
+   "check": "loser 1000 winner 0: [loser,winner] & shown changes",
+   "got": [
+    990,
+    10,
+    {
+     "red": 10,
+     "black": -10
+    }
+   ],
+   "expected": [
+    990,
+    10,
+    {
+     "red": 10,
+     "black": -10
+    }
+   ],
+   "PASS": true
+  }
+ ]
+}

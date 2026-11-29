@@ -1,0 +1,35 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "allin",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "check": "C 500, A 0",
+   "got": [
+    500,
+    0
+   ],
+   "expected": [
+    500,
+    0
+   ],
+   "PASS": true
+  },
+  {
+   "check": "relogin C",
+   "got": 500,
+   "expected": 500,
+   "PASS": true
+  }
+ ]
+}

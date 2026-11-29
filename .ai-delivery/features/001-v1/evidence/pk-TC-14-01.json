@@ -1,0 +1,250 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "seats": [
+    0,
+    1,
+    2
+   ],
+   "hands": [
+    {
+     "dealer": 0,
+     "sb": 1,
+     "bb": 2,
+     "firstPre": 0,
+     "blinds": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       10
+      ],
+      [
+       2,
+       20
+      ]
+     ],
+     "firstFlop": 1,
+     "phase": "flop"
+    },
+    {
+     "dealer": 1,
+     "sb": 2,
+     "bb": 0,
+     "firstPre": 1,
+     "blinds": [
+      [
+       0,
+       20
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       10
+      ]
+     ],
+     "firstFlop": 2,
+     "phase": "flop"
+    },
+    {
+     "dealer": 2,
+     "sb": 0,
+     "bb": 1,
+     "firstPre": 2,
+     "blinds": [
+      [
+       0,
+       10
+      ],
+      [
+       1,
+       20
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "firstFlop": 0,
+     "phase": "flop"
+    }
+   ]
+  },
+  {
+   "check": "hand1 sb/bb/firstPre/firstFlop",
+   "got": [
+    1,
+    2,
+    0,
+    1
+   ],
+   "expected": [
+    1,
+    2,
+    0,
+    1
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand1 blinds 10/20",
+   "got": [
+    10,
+    20
+   ],
+   "expected": [
+    10,
+    20
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand2 sb/bb/firstPre/firstFlop",
+   "got": [
+    2,
+    0,
+    1,
+    2
+   ],
+   "expected": [
+    2,
+    0,
+    1,
+    2
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand2 blinds 10/20",
+   "got": [
+    10,
+    20
+   ],
+   "expected": [
+    10,
+    20
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand2 dealer rotated",
+   "got": 1,
+   "expected": 1,
+   "PASS": true
+  },
+  {
+   "check": "hand3 sb/bb/firstPre/firstFlop",
+   "got": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "expected": [
+    0,
+    1,
+    2,
+    0
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand3 blinds 10/20",
+   "got": [
+    10,
+    20
+   ],
+   "expected": [
+    10,
+    20
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand3 dealer rotated",
+   "got": 2,
+   "expected": 2,
+   "PASS": true
+  },
+  {
+   "hu": {
+    "dealer": 0,
+    "sb": 0,
+    "bb": 1,
+    "firstPre": 0,
+    "blinds": [
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      20
+     ]
+    ],
+    "firstFlop": 1
+   }
+  },
+  {
+   "check": "HU hand1: sb==dealer, firstPre==dealer, firstFlop==bb, blinds",
+   "got": [
+    true,
+    true,
+    true,
+    10,
+    20
+   ],
+   "expected": [
+    true,
+    true,
+    true,
+    10,
+    20
+   ],
+   "PASS": true
+  },
+  {
+   "hu": {
+    "dealer": 1,
+    "sb": 1,
+    "bb": 0,
+    "firstPre": 1,
+    "blinds": [
+     [
+      0,
+      20
+     ],
+     [
+      1,
+      10
+     ]
+    ],
+    "firstFlop": 0
+   }
+  },
+  {
+   "check": "HU hand2: sb==dealer, firstPre==dealer, firstFlop==bb, blinds",
+   "got": [
+    true,
+    true,
+    true,
+    10,
+    20
+   ],
+   "expected": [
+    true,
+    true,
+    true,
+    10,
+    20
+   ],
+   "PASS": true
+  }
+ ]
+}

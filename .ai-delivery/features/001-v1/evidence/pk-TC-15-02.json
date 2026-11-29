@@ -1,0 +1,108 @@
+{
+ "pass": false,
+ "log": [
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "raise",
+   "amount": 5000,
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 2,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "allin",
+   "status": 200
+  },
+  {
+   "check": "all committed 1000 & allin",
+   "got": [
+    [
+     0,
+     "allin"
+    ],
+    [
+     0,
+     "allin"
+    ],
+    [
+     0,
+     "allin"
+    ]
+   ],
+   "expected": [
+    [
+     1000,
+     "allin"
+    ],
+    [
+     1000,
+     "allin"
+    ],
+    [
+     1000,
+     "allin"
+    ]
+   ],
+   "PASS": false
+  },
+  {
+   "check": "A(5000) loses -> 4000; B +2000; C -1000",
+   "got": [
+    4000,
+    2000,
+    -1500
+   ],
+   "expected": [
+    4000,
+    2000,
+    -1500
+   ],
+   "PASS": true
+  },
+  {
+   "roles": {
+    "dealer": 1,
+    "sb": 2,
+    "bb": 0
+   }
+  },
+  {
+   "phase": "preflop",
+   "seat": 2,
+   "action": "raise",
+   "amount": 1000,
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "check": "raise to exactly 1000 -> committed 1000, allin",
+   "got": [
+    0,
+    "allin"
+   ],
+   "expected": [
+    1000,
+    "allin"
+   ],
+   "PASS": false
+  }
+ ]
+}

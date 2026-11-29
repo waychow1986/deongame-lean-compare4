@@ -1,0 +1,262 @@
+{
+ "id": "6d75608b-ea33-462b-ae8f-100653912f57",
+ "game": "xiangqi",
+ "mode": "pvp",
+ "status": "playing",
+ "version": 2,
+ "ownerUsername": "g3r1_gq5h_o1r34",
+ "me": {
+  "userId": 114,
+  "seat": 1
+ },
+ "xiangqi": {
+  "mySide": "black",
+  "players": [
+   {
+    "side": "red",
+    "username": "g3r1_gq5h_o1r34",
+    "isAi": false,
+    "connected": false
+   },
+   {
+    "side": "black",
+    "username": "g3r1_gq5h_o1b35",
+    "isAi": false,
+    "connected": false
+   }
+  ],
+  "turn": "red",
+  "plyCount": 0,
+  "inCheck": null,
+  "board": [
+   {
+    "pos": "a0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "rook"
+   },
+   {
+    "pos": "b0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "horse"
+   },
+   {
+    "pos": "c0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "elephant"
+   },
+   {
+    "pos": "d0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "advisor"
+   },
+   {
+    "pos": "e0",
+    "side": "red",
+    "hidden": false,
+    "type": "king",
+    "positionType": null
+   },
+   {
+    "pos": "f0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "advisor"
+   },
+   {
+    "pos": "g0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "elephant"
+   },
+   {
+    "pos": "h0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "horse"
+   },
+   {
+    "pos": "i0",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "rook"
+   },
+   {
+    "pos": "b2",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "cannon"
+   },
+   {
+    "pos": "h2",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "cannon"
+   },
+   {
+    "pos": "a3",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "c3",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "e3",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "g3",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "i3",
+    "side": "red",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "a6",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "c6",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "e6",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "g6",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "i6",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "pawn"
+   },
+   {
+    "pos": "b7",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "cannon"
+   },
+   {
+    "pos": "h7",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "cannon"
+   },
+   {
+    "pos": "a9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "rook"
+   },
+   {
+    "pos": "b9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "horse"
+   },
+   {
+    "pos": "c9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "elephant"
+   },
+   {
+    "pos": "d9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "advisor"
+   },
+   {
+    "pos": "e9",
+    "side": "black",
+    "hidden": false,
+    "type": "king",
+    "positionType": null
+   },
+   {
+    "pos": "f9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "advisor"
+   },
+   {
+    "pos": "g9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "elephant"
+   },
+   {
+    "pos": "h9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "horse"
+   },
+   {
+    "pos": "i9",
+    "side": "black",
+    "hidden": true,
+    "type": null,
+    "positionType": "rook"
+   }
+  ],
+  "captured": [],
+  "lastMove": null,
+  "aiThinking": false,
+  "result": null
+ }
+}

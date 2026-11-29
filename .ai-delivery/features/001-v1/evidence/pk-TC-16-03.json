@@ -1,0 +1,63 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "B left mid-hand: status, hand continues",
+   "got": [
+    200,
+    "left",
+    "preflop"
+   ],
+   "expected": [
+    200,
+    "left",
+    "preflop"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "B -100 after settle; seat released",
+   "got": [
+    -100,
+    false
+   ],
+   "expected": [
+    -100,
+    false
+   ],
+   "PASS": true
+  },
+  {
+   "check": "HU leave: settled immediately, X wins pot",
+   "got": [
+    "settled",
+    [
+     0
+    ],
+    0
+   ],
+   "expected": [
+    "settled",
+    [
+     0
+    ],
+    0
+   ],
+   "PASS": true
+  },
+  {
+   "deltas": [
+    {
+     "seat": 0,
+     "username": "g3r1_8eoo_lv2P026",
+     "delta": 10
+    },
+    {
+     "seat": 1,
+     "username": "g3r1_8eoo_lv2P127",
+     "delta": -10
+    }
+   ]
+  }
+ ]
+}

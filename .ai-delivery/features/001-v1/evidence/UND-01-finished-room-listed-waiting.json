@@ -1,0 +1,50 @@
+{
+ "note": "room just finished by resign; both players still in room",
+ "roomStatus": "finished",
+ "result": {
+  "outcome": "black_win",
+  "reason": "resign",
+  "ratingChanges": {
+   "red": -10,
+   "black": 10
+  }
+ },
+ "listEntry": {
+  "id": "cc6c5747-2d78-4270-a574-7a4c062e3859",
+  "game": "xiangqi",
+  "mode": "pvp",
+  "ownerUsername": "g3r1_hjfh_lst22",
+  "playerCount": 2,
+  "capacity": 2,
+  "status": "waiting"
+ },
+ "joinAttempt": {
+  "status": 409,
+  "body": {
+   "error": {
+    "code": "ROOM_FULL",
+    "message": "房间已满"
+   }
+  }
+ },
+ "olderFinishedExamples": [
+  {
+   "id": "21cbfb84-bc0c-4356-aed7-2d746fc36dfe",
+   "game": "xiangqi",
+   "mode": "pvp",
+   "ownerUsername": "g3r1_gq5h_ten9r54",
+   "playerCount": 2,
+   "capacity": 2,
+   "status": "waiting"
+  },
+  {
+   "id": "eaa67ede-2780-42a4-9b02-a8295bcce2cd",
+   "game": "xiangqi",
+   "mode": "pvp",
+   "ownerUsername": "g3r1_gq5h_ten8r52",
+   "playerCount": 2,
+   "capacity": 2,
+   "status": "waiting"
+  }
+ ]
+}

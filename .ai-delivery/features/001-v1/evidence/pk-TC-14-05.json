@@ -1,0 +1,63 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "preflop fold-win: community 0, no showdown, sums",
+   "got": [
+    0,
+    0,
+    null,
+    true
+   ],
+   "expected": [
+    0,
+    0,
+    null,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "balances = before+delta",
+   "got": [
+    0,
+    -10,
+    10
+   ],
+   "expected": [
+    0,
+    -10,
+    10
+   ],
+   "PASS": true
+  },
+  {
+   "check": "flop bet fold-win: community 3, no showdown, sums",
+   "got": [
+    3,
+    0,
+    true
+   ],
+   "expected": [
+    3,
+    0,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "balances",
+   "got": [
+    -20,
+    -20,
+    40
+   ],
+   "expected": [
+    -20,
+    -20,
+    40
+   ],
+   "PASS": true
+  }
+ ]
+}

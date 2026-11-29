@@ -1,0 +1,106 @@
+{
+ "unauth": {
+  "xiangqi": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+  "xiangqi_grid": 0,
+  "xiangqi_html_has_room": false,
+  "poker": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+  "poker_grid": 0,
+  "poker_html_has_room": false
+ },
+ "xqOps": "游戏大厅\nG\n用户名：g3r1_d3gl_L1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000\n玩法提示\n除将帅外棋子随机盖放，暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后的相（象）、仕（士）可以过河。\n胜 +10 分，负 −10 分（最低 0 分），和棋不变。\n帅\n中国象棋（盲棋）\n揭棋 · 联机 / 人机\n♠\n德州扑克\n无限注 · 2～9 人\n象棋房间\n创建象棋房间\n与电脑对战\n创建者\t人数\t状态\t操作\nGg3r1_c6ha_A1\t2/2\t对局中\t加入\nGg3r1_acdg_x1\t2/2\t对局中\t加入",
+ "pkOps": "游戏大厅\nG\n用户名：g3r1_d3gl_L1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000\n玩法提示\n无限注，盲注 10 / 20，每桌 2～9 人，可加入电脑补位。\n每手每人最多投入 1000，达到即全下。\n筹码可以为负，负数也能继续玩。\n帅\n中国象棋（盲棋）\n揭棋 · 联机 / 人机\n♠\n德州扑克\n无限注 · 2～9 人\n德州扑克牌桌\n创建德州扑克房间\n创建者\t人数\t状态\t操作\nGg3r1_c6ha_C3\t1/9\t等待中\t加入",
+ "hook_zero": 404,
+ "prof_zero": "G\n用户名：g3r1_d3gl_L1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000",
+ "me_zero": {
+  "id": 20,
+  "username": "g3r1_d3gl_L1",
+  "xiangqiRating": 1000,
+  "chips": 1000,
+  "currentRoom": null,
+  "lastNotice": null
+ },
+ "hook_neg500": 404,
+ "prof_neg500": "G\n用户名：g3r1_d3gl_L1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000",
+ "me_neg500": {
+  "id": 20,
+  "username": "g3r1_d3gl_L1",
+  "xiangqiRating": 1000,
+  "chips": 1000,
+  "currentRoom": null,
+  "lastNotice": null
+ },
+ "concurrent": {
+  "B": "200 ok",
+  "C": "409 ROOM_FULL"
+ },
+ "concurrentList": {
+  "id": "04531b25-d2d1-4821-9137-ce6fde7be781",
+  "game": "xiangqi",
+  "mode": "pvp",
+  "ownerUsername": "g3r1_d3gl_A2",
+  "playerCount": 2,
+  "capacity": 2,
+  "status": "playing"
+ },
+ "loserMe": null,
+ "matrix": {
+  "pvp": {
+   "createXq": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"25329892-2e30-4300-b3dd-b12c2cdabfda\",\"game\":\"xiangqi\",\"mode\":\"pvp\"}",
+   "createAi": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"25329892-2e30-4300-b3dd-b12c2cdabfda\",\"game\":\"xiangqi\",\"mode\":\"pvp\"}",
+   "joinXq": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"25329892-2e30-4300-b3dd-b12c2cdabfda\",\"game\":\"xiangqi\",\"mode\":\"pvp\"}",
+   "createPk": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"25329892-2e30-4300-b3dd-b12c2cdabfda\",\"game\":\"xiangqi\",\"mode\":\"pvp\"}",
+   "joinPk": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"25329892-2e30-4300-b3dd-b12c2cdabfda\",\"game\":\"xiangqi\",\"mode\":\"pvp\"}",
+   "current": {
+    "id": "25329892-2e30-4300-b3dd-b12c2cdabfda",
+    "game": "xiangqi",
+    "mode": "pvp",
+    "status": "waiting"
+   }
+  },
+  "uiAlert": "你已在其他房间中，请先回到或离开当前房间",
+  "uiUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/lobby",
+  "uiLink": 1,
+  "ai": {
+   "createXq": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"e34236b2-4cd7-4de2-bd03-2119fa726638\",\"game\":\"xiangqi\",\"mode\":\"ai\"}",
+   "createAi": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"e34236b2-4cd7-4de2-bd03-2119fa726638\",\"game\":\"xiangqi\",\"mode\":\"ai\"}",
+   "joinXq": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"e34236b2-4cd7-4de2-bd03-2119fa726638\",\"game\":\"xiangqi\",\"mode\":\"ai\"}",
+   "createPk": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"e34236b2-4cd7-4de2-bd03-2119fa726638\",\"game\":\"xiangqi\",\"mode\":\"ai\"}",
+   "joinPk": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"e34236b2-4cd7-4de2-bd03-2119fa726638\",\"game\":\"xiangqi\",\"mode\":\"ai\"}",
+   "current": {
+    "id": "e34236b2-4cd7-4de2-bd03-2119fa726638",
+    "game": "xiangqi",
+    "mode": "ai",
+    "status": "playing"
+   }
+  },
+  "poker": {
+   "createXq": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"a99f5cff-5c94-4390-be7f-caf55f24c596\",\"game\":\"poker\",\"mode\":\"table\"}",
+   "createAi": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"a99f5cff-5c94-4390-be7f-caf55f24c596\",\"game\":\"poker\",\"mode\":\"table\"}",
+   "joinXq": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"a99f5cff-5c94-4390-be7f-caf55f24c596\",\"game\":\"poker\",\"mode\":\"table\"}",
+   "createPk": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"a99f5cff-5c94-4390-be7f-caf55f24c596\",\"game\":\"poker\",\"mode\":\"table\"}",
+   "joinPk": "409 ALREADY_IN_ROOM 你已在其他房间中，请先回到或离开当前房间 cur={\"id\":\"a99f5cff-5c94-4390-be7f-caf55f24c596\",\"game\":\"poker\",\"mode\":\"table\"}",
+   "current": {
+    "id": "a99f5cff-5c94-4390-be7f-caf55f24c596",
+    "game": "poker",
+    "mode": "table",
+    "status": "waiting"
+   }
+  },
+  "otherCounts": "1 / 1"
+ },
+ "leave": {
+  "room": null
+ },
+ "rowVisible": 1,
+ "Galert": "房间已不存在",
+ "Gurl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/lobby",
+ "afterRefreshHasRow": 0,
+ "Fme": {
+  "id": 26,
+  "username": "g3r1_d3gl_F7",
+  "xiangqiRating": 1000,
+  "chips": 1000,
+  "currentRoom": null,
+  "lastNotice": null
+ }
+}

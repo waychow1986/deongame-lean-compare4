@@ -1,0 +1,446 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "bots initial chips",
+   "got": [
+    1000,
+    1000
+   ],
+   "expected": [
+    1000,
+    1000
+   ],
+   "PASS": true
+  },
+  {
+   "hand": 1,
+   "plan": "call",
+   "maxCommittedSeen": 20,
+   "community": 5,
+   "lr": {
+    "handNo": 1,
+    "pots": [
+     {
+      "amount": 60,
+      "winnerSeats": [
+       1
+      ],
+      "handName": "two_pair"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_9fnq_b9P01",
+      "delta": -20
+     },
+     {
+      "seat": 1,
+      "username": "电脑 1",
+      "delta": 40
+     },
+     {
+      "seat": 2,
+      "username": "电脑 2",
+      "delta": -20
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "2c",
+       "Ts"
+      ],
+      "handName": "one_pair"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "3d",
+       "Jd"
+      ],
+      "handName": "two_pair"
+     },
+     {
+      "seat": 2,
+      "holeCards": [
+       "8d",
+       "8s"
+      ],
+      "handName": "two_pair"
+     }
+    ]
+   },
+   "botChips": [
+    [
+     1,
+     1040
+    ],
+    [
+     2,
+     980
+    ]
+   ]
+  },
+  {
+   "check": "hand1 completed w/o manual bot action; max commit<=1000; sum deltas 0",
+   "got": [
+    "settled",
+    true,
+    true
+   ],
+   "expected": [
+    "settled",
+    true,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "hand": 2,
+   "plan": "raise",
+   "maxCommittedSeen": 60,
+   "community": 5,
+   "lr": {
+    "handNo": 2,
+    "pots": [
+     {
+      "amount": 180,
+      "winnerSeats": [
+       2
+      ],
+      "handName": "full_house"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_9fnq_b9P01",
+      "delta": -60
+     },
+     {
+      "seat": 1,
+      "username": "电脑 1",
+      "delta": -60
+     },
+     {
+      "seat": 2,
+      "username": "电脑 2",
+      "delta": 120
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "4c",
+       "Kc"
+      ],
+      "handName": "three_of_a_kind"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Ks",
+       "5c"
+      ],
+      "handName": "three_of_a_kind"
+     },
+     {
+      "seat": 2,
+      "holeCards": [
+       "3s",
+       "7d"
+      ],
+      "handName": "full_house"
+     }
+    ]
+   },
+   "botChips": [
+    [
+     1,
+     980
+    ],
+    [
+     2,
+     1100
+    ]
+   ]
+  },
+  {
+   "check": "hand2 completed w/o manual bot action; max commit<=1000; sum deltas 0",
+   "got": [
+    "settled",
+    true,
+    true
+   ],
+   "expected": [
+    "settled",
+    true,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "hand": 3,
+   "plan": "call",
+   "maxCommittedSeen": 20,
+   "community": 5,
+   "lr": {
+    "handNo": 3,
+    "pots": [
+     {
+      "amount": 60,
+      "winnerSeats": [
+       2
+      ],
+      "handName": "one_pair"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_9fnq_b9P01",
+      "delta": -20
+     },
+     {
+      "seat": 1,
+      "username": "电脑 1",
+      "delta": -20
+     },
+     {
+      "seat": 2,
+      "username": "电脑 2",
+      "delta": 40
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "2h",
+       "4c"
+      ],
+      "handName": "high_card"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "5s",
+       "Kh"
+      ],
+      "handName": "high_card"
+     },
+     {
+      "seat": 2,
+      "holeCards": [
+       "Jd",
+       "Ks"
+      ],
+      "handName": "one_pair"
+     }
+    ]
+   },
+   "botChips": [
+    [
+     1,
+     960
+    ],
+    [
+     2,
+     1140
+    ]
+   ]
+  },
+  {
+   "check": "hand3 completed w/o manual bot action; max commit<=1000; sum deltas 0",
+   "got": [
+    "settled",
+    true,
+    true
+   ],
+   "expected": [
+    "settled",
+    true,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "hand": 4,
+   "plan": "allin",
+   "maxCommittedSeen": 20,
+   "community": 5,
+   "lr": {
+    "handNo": 4,
+    "pots": [
+     {
+      "amount": 2020,
+      "winnerSeats": [
+       0
+      ],
+      "handName": "two_pair"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_9fnq_b9P01",
+      "delta": 1020
+     },
+     {
+      "seat": 1,
+      "username": "电脑 1",
+      "delta": -1000
+     },
+     {
+      "seat": 2,
+      "username": "电脑 2",
+      "delta": -20
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Qh",
+       "3h"
+      ],
+      "handName": "two_pair"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Kd",
+       "9h"
+      ],
+      "handName": "one_pair"
+     }
+    ]
+   },
+   "botChips": [
+    [
+     1,
+     -40
+    ],
+    [
+     2,
+     1120
+    ]
+   ]
+  },
+  {
+   "check": "hand4 completed w/o manual bot action; max commit<=1000; sum deltas 0",
+   "got": [
+    "settled",
+    true,
+    true
+   ],
+   "expected": [
+    "settled",
+    true,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "hand": 5,
+   "plan": "call",
+   "maxCommittedSeen": 20,
+   "community": 5,
+   "lr": {
+    "handNo": 5,
+    "pots": [
+     {
+      "amount": 60,
+      "winnerSeats": [
+       1
+      ],
+      "handName": "two_pair"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_9fnq_b9P01",
+      "delta": -20
+     },
+     {
+      "seat": 1,
+      "username": "电脑 1",
+      "delta": 40
+     },
+     {
+      "seat": 2,
+      "username": "电脑 2",
+      "delta": -20
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Js",
+       "7s"
+      ],
+      "handName": "one_pair"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "4s",
+       "8d"
+      ],
+      "handName": "two_pair"
+     },
+     {
+      "seat": 2,
+      "holeCards": [
+       "Ks",
+       "6c"
+      ],
+      "handName": "one_pair"
+     }
+    ]
+   },
+   "botChips": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1100
+    ]
+   ]
+  },
+  {
+   "check": "hand5 completed w/o manual bot action; max commit<=1000; sum deltas 0",
+   "got": [
+    "settled",
+    true,
+    true
+   ],
+   "expected": [
+    "settled",
+    true,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "bot chips = 1000 + sum deltas",
+   "got": [
+    0,
+    1100
+   ],
+   "expected": [
+    0,
+    1100
+   ],
+   "PASS": true
+  }
+ ]
+}

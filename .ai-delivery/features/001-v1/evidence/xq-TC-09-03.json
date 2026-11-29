@@ -1,0 +1,93 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "red resign result",
+   "got": {
+    "outcome": "black_win",
+    "reason": "resign",
+    "ratingChanges": {
+     "red": -10,
+     "black": 10
+    }
+   },
+   "expected": {
+    "outcome": "black_win",
+    "reason": "resign",
+    "ratingChanges": {
+     "red": -10,
+     "black": 10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "after end codes",
+   "got": [
+    409,
+    409
+   ],
+   "expected": [
+    409,
+    409
+   ],
+   "PASS": true
+  },
+  {
+   "check": "ratings once",
+   "got": [
+    990,
+    1010
+   ],
+   "expected": [
+    990,
+    1010
+   ],
+   "PASS": true
+  },
+  {
+   "move": "red a3->a4",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "pawn",
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "black resign result",
+   "got": {
+    "outcome": "red_win",
+    "reason": "resign",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "expected": {
+    "outcome": "red_win",
+    "reason": "resign",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "ratings",
+   "got": [
+    1010,
+    990
+   ],
+   "expected": [
+    1010,
+    990
+   ],
+   "PASS": true
+  }
+ ]
+}

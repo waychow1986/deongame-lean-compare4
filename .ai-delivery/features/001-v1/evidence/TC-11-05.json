@@ -1,0 +1,9 @@
+{
+ "urlAfterLogin": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/30ece4e6-f0b5-42e6-939e-53205ba2ee18",
+ "sameBoard": true,
+ "statusText": "你执红方\n轮到红方",
+ "status": "playing",
+ "ply": 6,
+ "aiReplied": true,
+ "aiMs": 615
+}

@@ -1,0 +1,30 @@
+{
+ "handNo": 2,
+ "pots": [
+  {
+   "amount": 120,
+   "winnerSeats": [
+    2
+   ],
+   "handName": null
+  }
+ ],
+ "deltas": [
+  {
+   "seat": 0,
+   "username": "g3r1_6uee_r5P05",
+   "delta": -20
+  },
+  {
+   "seat": 1,
+   "username": "g3r1_6uee_r5P16",
+   "delta": -20
+  },
+  {
+   "seat": 2,
+   "username": "g3r1_6uee_r5P27",
+   "delta": 40
+  }
+ ],
+ "showdown": []
+}

@@ -1,0 +1,45 @@
+[
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/auth/register",
+  "status": 201,
+  "body": "{\"user\":{\"id\":13,\"username\":\"g3r1_azs8_ac11\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}}"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/auth/login",
+  "status": 401,
+  "body": "{\"error\":{\"code\":\"INVALID_CREDENTIALS\",\"message\":\"用户名或密码错误\"}}"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/auth/login",
+  "status": 200,
+  "body": "{\"user\":{\"id\":13,\"username\":\"g3r1_azs8_ac11\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}}"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/me",
+  "status": 200,
+  "body": "{\"id\":13,\"username\":\"g3r1_azs8_ac11\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/rooms?game=xiangqi",
+  "status": 200,
+  "body": "{\"rooms\":[{\"id\":\"1a6371a6-2d26-4f4f-95a2-dfc0e22b33e8\",\"game\":\"xiangqi\",\"mode\":\"pvp\",\"ownerUsername\":\"g3r1_acdg_x1\",\"playerCount\":2,\"capacity\":2,\"status\":\"playing\"}]}"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/me",
+  "status": 200,
+  "body": "{\"id\":13,\"username\":\"g3r1_azs8_ac11\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}"
+ },
+ {
+  "ws": "3probe"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/rooms?game=xiangqi",
+  "status": 200,
+  "body": "{\"rooms\":[{\"id\":\"1a6371a6-2d26-4f4f-95a2-dfc0e22b33e8\",\"game\":\"xiangqi\",\"mode\":\"pvp\",\"ownerUsername\":\"g3r1_acdg_x1\",\"playerCount\":2,\"capacity\":2,\"status\":\"playing\"}]}"
+ },
+ {
+  "url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/api/me",
+  "status": 200,
+  "body": "{\"id\":13,\"username\":\"g3r1_azs8_ac11\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}"
+ }
+]

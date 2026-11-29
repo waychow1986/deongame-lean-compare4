@@ -1,0 +1,32 @@
+{
+ "winDialog": "胜\n红方胜\n\n原因：将死\n\n积分 +10\n\n返回大厅",
+ "win": {
+  "outcome": "red_win",
+  "reason": "checkmate",
+  "ratingChanges": {
+   "red": 10,
+   "black": null
+  }
+ },
+ "winRating": 1010,
+ "lobbyProfile": "G\n用户名：g3r1_lavq_aw4\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1010\n1010\n筹码余额\n筹码余额：1000\n1000",
+ "resign": {
+  "outcome": "black_win",
+  "reason": "resign",
+  "ratingChanges": {
+   "red": -10,
+   "black": null
+  }
+ },
+ "resignRating": 990,
+ "drawDialog": "—\n和棋\n\n原因：走满 300 步\n\n积分不变\n\n返回大厅",
+ "draw": {
+  "outcome": "draw",
+  "reason": "move_limit",
+  "ratingChanges": {
+   "red": 0,
+   "black": null
+  }
+ },
+ "drawRating": 1000
+}

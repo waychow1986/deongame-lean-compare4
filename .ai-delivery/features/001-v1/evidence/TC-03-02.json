@@ -1,0 +1,18 @@
+{
+ "lobbyMidAI": "G\n用户名：g3r1_eke1_lu1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000",
+ "lobbyAfterAI": "G\n用户名：g3r1_eke1_lu1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：990\n990\n筹码余额\n筹码余额：1000\n1000",
+ "lobbyMidPoker": "G\n用户名：g3r1_eke1_lu1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：990\n990\n筹码余额\n筹码余额：1000\n1000",
+ "pokerDelta": [
+  {
+   "seat": 0,
+   "username": "g3r1_eke1_lu1",
+   "delta": -20
+  },
+  {
+   "seat": 1,
+   "username": "g3r1_eke1_lv2",
+   "delta": 20
+  }
+ ],
+ "lobbyAfterPoker": "G\n用户名：g3r1_eke1_lu1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：990\n990\n筹码余额\n筹码余额：980\n980"
+}

@@ -1,0 +1,31 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "records": [
+    "r:pawn,b:rook,r:advisor,b:cannon,r:elephant,b:pawn",
+    "r:cannon,b:pawn,r:pawn,b:pawn,r:rook,b:rook",
+    "r:cannon,b:elephant,r:rook,b:rook,r:horse,b:advisor",
+    "r:pawn,b:pawn,r:pawn,b:cannon,r:elephant,b:elephant",
+    "r:pawn,b:horse,r:rook,b:pawn,r:pawn,b:advisor",
+    "r:rook,b:pawn,r:elephant,b:cannon,r:pawn,b:advisor",
+    "r:pawn,b:horse,r:pawn,b:elephant,r:advisor,b:rook",
+    "r:advisor,b:pawn,r:advisor,b:elephant,r:rook,b:rook",
+    "r:horse,b:pawn,r:rook,b:pawn,r:elephant,b:advisor",
+    "r:advisor,b:pawn,r:pawn,b:pawn,r:pawn,b:rook"
+   ]
+  },
+  {
+   "check": "distinct records >1",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  },
+  {
+   "check": "no king & side ok",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  }
+ ]
+}

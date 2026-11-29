@@ -1,0 +1,113 @@
+{
+ "pass": false,
+ "log": [
+  {
+   "roles": {
+    "dealer": 1,
+    "sb": 2,
+    "bb": 0
+   },
+   "balances": {
+    "A": 5000,
+    "B": 0,
+    "C": -500
+   },
+   "who": {
+    "dealer": "g3r1_8x8w_cap2P12",
+    "sb": "g3r1_8x8w_cap2P23",
+    "bb": "g3r1_8x8w_cap2P01"
+   }
+  },
+  {
+   "check": "dealer raise amount 5000 -> 200, committed 1000 allin",
+   "got": [
+    200,
+    1000,
+    "allin"
+   ],
+   "expected": [
+    200,
+    1000,
+    "allin"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "SB call vs 1000 -> committed 1000 allin",
+   "got": [
+    200,
+    1000,
+    "allin"
+   ],
+   "expected": [
+    200,
+    1000,
+    "allin"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "BB allin -> total 1000 incl blind",
+   "got": [
+    200,
+    0,
+    "allin"
+   ],
+   "expected": [
+    200,
+    1000,
+    "allin"
+   ],
+   "PASS": false
+  },
+  {
+   "deltas": [
+    {
+     "seat": 0,
+     "username": "g3r1_8x8w_cap2P01",
+     "delta": 2000
+    },
+    {
+     "seat": 1,
+     "username": "g3r1_8x8w_cap2P12",
+     "delta": -1000
+    },
+    {
+     "seat": 2,
+     "username": "g3r1_8x8w_cap2P23",
+     "delta": -1000
+    }
+   ]
+  },
+  {
+   "check": "raise to exactly 1000 -> committed 1000 allin",
+   "got": [
+    200,
+    1000,
+    "allin"
+   ],
+   "expected": [
+    200,
+    1000,
+    "allin"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "balance 300 player allin -> committed 1000",
+   "got": [
+    200,
+    1000,
+    "allin",
+    300
+   ],
+   "expected": [
+    200,
+    1000,
+    "allin",
+    300
+   ],
+   "PASS": true
+  }
+ ]
+}

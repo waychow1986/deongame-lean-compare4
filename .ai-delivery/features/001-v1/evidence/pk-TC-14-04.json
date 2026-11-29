@@ -1,0 +1,137 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "check facing BB rejected, state same",
+   "got": [
+    422,
+    "ILLEGAL_ACTION",
+    true
+   ],
+   "expected": [
+    422,
+    "ILLEGAL_ACTION",
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "call 20",
+   "got": [
+    200,
+    20
+   ],
+   "expected": [
+    200,
+    20
+   ],
+   "PASS": true
+  },
+  {
+   "check": "raise to 39 rejected",
+   "got": [
+    422,
+    "INVALID_AMOUNT",
+    true
+   ],
+   "expected": [
+    422,
+    "INVALID_AMOUNT",
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "raise to 40 ok",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  },
+  {
+   "check": "not your turn rejected",
+   "got": [
+    409,
+    "NOT_YOUR_TURN"
+   ],
+   "expected": [
+    409,
+    "NOT_YOUR_TURN"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "earlier caller acts again preflop",
+   "got": [
+    "preflop",
+    0
+   ],
+   "expected": [
+    "preflop",
+    0
+   ],
+   "PASS": true
+  },
+  {
+   "check": "flop after equal bets",
+   "got": [
+    "flop",
+    1
+   ],
+   "expected": [
+    "flop",
+    1
+   ],
+   "PASS": true
+  },
+  {
+   "check": "flop check ok",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  },
+  {
+   "obs_minBetFlop": {
+    "canFold": true,
+    "canCheck": true,
+    "canCall": false,
+    "callAmount": 0,
+    "canRaise": true,
+    "minRaiseTo": 20,
+    "maxRaiseTo": 960,
+    "canAllIn": true
+   }
+  },
+  {
+   "check": "fold any time",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  },
+  {
+   "check": "first raise to 100",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  },
+  {
+   "check": "reraise 179 rejected",
+   "got": [
+    422,
+    "INVALID_AMOUNT",
+    true
+   ],
+   "expected": [
+    422,
+    "INVALID_AMOUNT",
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "reraise 180 ok",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  }
+ ]
+}

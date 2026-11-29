@@ -1,0 +1,114 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "move": "red b0->b9",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "finished",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": {
+    "outcome": "red_win",
+    "reason": "checkmate",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "result",
+   "got": {
+    "outcome": "red_win",
+    "reason": "checkmate",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "expected": {
+    "outcome": "red_win",
+    "reason": "checkmate",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "after-end move/resign codes",
+   "got": [
+    409,
+    "GAME_NOT_ACTIVE",
+    409,
+    "GAME_NOT_ACTIVE",
+    409,
+    "GAME_NOT_ACTIVE"
+   ],
+   "expected": [
+    409,
+    "GAME_NOT_ACTIVE",
+    409,
+    "GAME_NOT_ACTIVE",
+    409,
+    "GAME_NOT_ACTIVE"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "ratings A,B",
+   "got": [
+    1010,
+    990
+   ],
+   "expected": [
+    1010,
+    990
+   ],
+   "PASS": true
+  },
+  {
+   "move": "red b0->b9",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "control no mate: status/turn/inCheck",
+   "got": [
+    "playing",
+    "black",
+    "black"
+   ],
+   "expected": [
+    "playing",
+    "black",
+    "black"
+   ],
+   "PASS": true
+  },
+  {
+   "move": "black e9->e8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 2,
+   "result": null,
+   "PASS": true
+  }
+ ]
+}

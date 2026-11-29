@@ -1,0 +1,98 @@
+[
+ {
+  "seed": 12345,
+  "pair": "p1",
+  "res": [
+   {
+    "variant": {
+     "a3": "rook",
+     "i3": "pawn"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   },
+   {
+    "variant": {
+     "a3": "pawn",
+     "i3": "rook"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   }
+  ],
+  "same": true
+ },
+ {
+  "seed": 12345,
+  "pair": "p2",
+  "res": [
+   {
+    "variant": {
+     "b9": "rook"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   },
+   {
+    "variant": {
+     "b9": "pawn"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   }
+  ],
+  "same": true
+ },
+ {
+  "seed": 98765,
+  "pair": "p1",
+  "res": [
+   {
+    "variant": {
+     "a3": "rook",
+     "i3": "pawn"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   },
+   {
+    "variant": {
+     "a3": "pawn",
+     "i3": "rook"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   }
+  ],
+  "same": true
+ },
+ {
+  "seed": 98765,
+  "pair": "p2",
+  "res": [
+   {
+    "variant": {
+     "b9": "rook"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   },
+   {
+    "variant": {
+     "b9": "pawn"
+    },
+    "setPos": 200,
+    "redMove": 200,
+    "ai": "e3->a3"
+   }
+  ],
+  "same": true
+ }
+]

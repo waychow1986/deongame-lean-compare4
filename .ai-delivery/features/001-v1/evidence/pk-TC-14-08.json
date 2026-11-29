@@ -1,0 +1,338 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "raise",
+   "amount": 200,
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "allin",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 2,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 3,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "check": "A best: deltas A,B,C,D",
+   "got": [
+    1220,
+    -1000,
+    -20,
+    -200
+   ],
+   "expected": [
+    1220,
+    -1000,
+    -20,
+    -200
+   ],
+   "PASS": true
+  },
+  {
+   "check": "A best: community 5 & sum 0",
+   "got": [
+    5,
+    true
+   ],
+   "expected": [
+    5,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "A best: balances match deltas",
+   "got": [
+    -200,
+    1220,
+    -1000,
+    -20
+   ],
+   "expected": [
+    -200,
+    1220,
+    -1000,
+    -20
+   ],
+   "PASS": true
+  },
+  {
+   "tag": "A best",
+   "lr": {
+    "handNo": 2,
+    "pots": [
+     {
+      "amount": 2220,
+      "winnerSeats": [
+       1
+      ],
+      "handName": "three_of_a_kind"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_8eoo_h8P09",
+      "delta": -200
+     },
+     {
+      "seat": 1,
+      "username": "g3r1_8eoo_h8P110",
+      "delta": 1220
+     },
+     {
+      "seat": 2,
+      "username": "g3r1_8eoo_h8P211",
+      "delta": -1000
+     },
+     {
+      "seat": 3,
+      "username": "g3r1_8eoo_h8P312",
+      "delta": -20
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 1,
+      "holeCards": [
+       "As",
+       "Ad"
+      ],
+      "handName": "three_of_a_kind"
+     },
+     {
+      "seat": 2,
+      "holeCards": [
+       "7c",
+       "2d"
+      ],
+      "handName": "high_card"
+     }
+    ]
+   },
+   "actions": [
+    {
+     "phase": "preflop",
+     "seat": 0,
+     "action": "raise",
+     "amount": 200,
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 1,
+     "action": "allin",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 2,
+     "action": "call",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 3,
+     "action": "fold",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 0,
+     "action": "fold",
+     "status": 200
+    }
+   ]
+  },
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "raise",
+   "amount": 200,
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 2,
+   "action": "allin",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 3,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "check": "A=B tie: deltas A,B,C,D",
+   "got": [
+    110,
+    110,
+    -20,
+    -200
+   ],
+   "expected": [
+    110,
+    110,
+    -20,
+    -200
+   ],
+   "PASS": true
+  },
+  {
+   "check": "A=B tie: community 5 & sum 0",
+   "got": [
+    5,
+    true
+   ],
+   "expected": [
+    5,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "A=B tie: balances match deltas",
+   "got": [
+    -20,
+    -200,
+    110,
+    110
+   ],
+   "expected": [
+    -20,
+    -200,
+    110,
+    110
+   ],
+   "PASS": true
+  },
+  {
+   "tag": "A=B tie",
+   "lr": {
+    "handNo": 3,
+    "pots": [
+     {
+      "amount": 2220,
+      "winnerSeats": [
+       2,
+       3
+      ],
+      "handName": "royal_flush"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_8eoo_h8P09",
+      "delta": -20
+     },
+     {
+      "seat": 1,
+      "username": "g3r1_8eoo_h8P110",
+      "delta": -200
+     },
+     {
+      "seat": 2,
+      "username": "g3r1_8eoo_h8P211",
+      "delta": 110
+     },
+     {
+      "seat": 3,
+      "username": "g3r1_8eoo_h8P312",
+      "delta": 110
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 2,
+      "holeCards": [
+       "2c",
+       "3c"
+      ],
+      "handName": "royal_flush"
+     },
+     {
+      "seat": 3,
+      "holeCards": [
+       "2d",
+       "3d"
+      ],
+      "handName": "royal_flush"
+     }
+    ]
+   },
+   "actions": [
+    {
+     "phase": "preflop",
+     "seat": 0,
+     "action": "fold",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 1,
+     "action": "raise",
+     "amount": 200,
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 2,
+     "action": "allin",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 3,
+     "action": "call",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 0,
+     "action": "fold",
+     "status": 200
+    },
+    {
+     "phase": "preflop",
+     "seat": 1,
+     "action": "fold",
+     "status": 200
+    }
+   ]
+  }
+ ]
+}

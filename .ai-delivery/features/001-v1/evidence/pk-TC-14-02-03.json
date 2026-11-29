@@ -1,0 +1,126 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "g3r1_5fdi_r2P019 own 2 cards, others null",
+   "got": [
+    2,
+    null,
+    null
+   ],
+   "expected": [
+    2,
+    null,
+    null
+   ],
+   "PASS": true
+  },
+  {
+   "check": "g3r1_5fdi_r2P120 own 2 cards, others null",
+   "got": [
+    null,
+    2,
+    null
+   ],
+   "expected": [
+    null,
+    2,
+    null
+   ],
+   "PASS": true
+  },
+  {
+   "check": "after fold-win others hidden for g3r1_5fdi_r2P019",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  },
+  {
+   "check": "after fold-win others hidden for g3r1_5fdi_r2P120",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  },
+  {
+   "communityLengthsSeen": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "lastResult": {
+    "handNo": 2,
+    "pots": [
+     {
+      "amount": 60,
+      "winnerSeats": [
+       2
+      ],
+      "handName": "two_pair"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_5fdi_r2P019",
+      "delta": -20
+     },
+     {
+      "seat": 1,
+      "username": "g3r1_5fdi_r2P120",
+      "delta": -20
+     },
+     {
+      "seat": 2,
+      "username": "电脑 1",
+      "delta": 40
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "6c",
+       "4s"
+      ],
+      "handName": "one_pair"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "6h",
+       "4d"
+      ],
+      "handName": "one_pair"
+     },
+     {
+      "seat": 2,
+      "holeCards": [
+       "7c",
+       "Ac"
+      ],
+      "handName": "two_pair"
+     }
+    ]
+   }
+  },
+  {
+   "check": "showdown reveals participants & no dup",
+   "got": [
+    true,
+    true
+   ],
+   "expected": [
+    true,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "community 0/3/4/5 progression",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  }
+ ]
+}

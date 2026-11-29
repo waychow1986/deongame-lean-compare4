@@ -1,0 +1,80 @@
+{
+ "handNo": 1,
+ "phase": "preflop",
+ "dealerSeat": 0,
+ "smallBlindSeat": 1,
+ "bigBlindSeat": 2,
+ "toActSeat": 3,
+ "community": [],
+ "currentBet": 20,
+ "pots": [
+  {
+   "amount": 30,
+   "eligibleSeats": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "handCap": 1000,
+ "smallBlind": 10,
+ "bigBlind": 20,
+ "seats": [
+  {
+   "seat": 0,
+   "username": "g3r1_bzev_uA1",
+   "isBot": false,
+   "isOwner": true,
+   "connected": true,
+   "chips": 1000,
+   "committedThisHand": 0,
+   "betThisStreet": 0,
+   "status": "active",
+   "holeCards": null
+  },
+  {
+   "seat": 1,
+   "username": "电脑 1",
+   "isBot": true,
+   "isOwner": false,
+   "connected": true,
+   "chips": 1000,
+   "committedThisHand": 10,
+   "betThisStreet": 10,
+   "status": "active",
+   "holeCards": null
+  },
+  {
+   "seat": 2,
+   "username": "g3r1_bzev_uB2",
+   "isBot": false,
+   "isOwner": false,
+   "connected": true,
+   "chips": 1000,
+   "committedThisHand": 20,
+   "betThisStreet": 20,
+   "status": "active",
+   "holeCards": [
+    "5s",
+    "4d"
+   ]
+  },
+  {
+   "seat": 3,
+   "username": "g3r1_bzev_uC3",
+   "isBot": false,
+   "isOwner": false,
+   "connected": true,
+   "chips": -700,
+   "committedThisHand": 0,
+   "betThisStreet": 0,
+   "status": "active",
+   "holeCards": null
+  }
+ ],
+ "myOptions": null,
+ "botThinking": false,
+ "lastResult": null
+}
