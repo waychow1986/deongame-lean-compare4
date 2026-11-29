@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "dependencies": [
+    {
+      "name": "postgres",
+      "kind": "postgresql",
+      "purpose": "DeonGame 的唯一数据存储：账号（口令散列、象棋积分、德州扑克筹码余额）、登录会话、房间成员、房间运行状态快照（断线不限时与服务重启后恢复对局/牌桌）、象棋对局与扑克每手的结算记录。需要事务（结算时积分/筹码与记录同时提交）与 JSONB。服务启动时自动执行迁移，只需一个空数据库与对其有建表权限的用户。",
+      "recommendation": {
+        "form": "container",
+        "reason": "开源组件，项目没有记录客户偏好（尚无系统现状），由平台以官方 postgres:16 镜像运行最简单；数据量小（游戏账号与对局记录），2Gi 存储足够。复用其他项目的 PostgreSQL 实例也可，见 sharing。"
+      },
+      "realInstance": {
+        "dev": true,
+        "test": true
+      },
+      "access": {
+        "fields": [
+          {
+            "name": "ADDRESS",
+            "purpose": "PostgreSQL 服务地址（主机名:端口）",
+            "target": true,
+            "example": "<主机名>:<端口>"
+          },
+          {
+            "name": "DATABASE",
+            "purpose": "数据库名",
+            "example": "<数据库名>"
+          },
+          {
+            "name": "USERNAME",
+            "purpose": "数据库用户名（需对该数据库有建表与读写权限）",
+            "example": "<用户名>"
+          },
+          {
+            "name": "PASSWORD",
+            "purpose": "数据库口令",
+            "secret": true
+          }
+        ]
+      },
+      "probe": {
+        "path": "deploy/probes/postgres.sh"
+      },
+      "container": {
+        "image": "postgres:16-bookworm",
+        "ports": [
+          {
+            "name": "pg",
+            "port": 5432
+          }
+        ],
+        "health": {
+          "port": "pg"
+        },
+        "env": {
+          "POSTGRES_USER": "deongame",
+          "POSTGRES_DB": "deongame",
+          "POSTGRES_PASSWORD": "{{secret.PG_PASSWORD}}",
+          "PGDATA": "/var/lib/postgresql/data/pgdata"
+        },
+        "generatedSecrets": [
+          "PG_PASSWORD"
+        ],
+        "storage": {
+          "path": "/var/lib/postgresql/data",
+          "sizeGi": 2
+        },
+        "runAs": {
+          "user": 999,
+          "group": 999
+        },
+        "connection": {
+          "ADDRESS": "{{host}}:{{port.pg}}",
+          "DATABASE": "deongame",
+          "USERNAME": "deongame",
+          "PASSWORD": "{{secret.PG_PASSWORD}}"
+        }
+      },
+      "sharing": {
+        "description": "复用已有的 PostgreSQL 实例时，为本项目单独建一个数据库与只对该数据库有权限的用户（数据库名、用户名经 DATABASE、USERNAME 注入），不与其他项目共用数据库；应用的表都建在该数据库的 public schema 中，集成测试另建以 it_ 开头的临时 schema 并在结束时删除。"
+      }
+    }
+  ],
+  "secrets": [
+    {
+      "name": "TEST_HOOKS_TOKEN",
+      "purpose": "开启测试造数入口 /api/test/**（设定局面、牌序、随机种子、积分/筹码，删除测试用户）的令牌：服务进程有该值时才注册这些路由，请求头 X-Test-Hooks-Token 须与之相等；端到端用例用它造数。只用于 dev 与 test 环境，正式运行不得提供。值为任意 32 字符以上的随机字符串，dev 与 test 分开提供。",
+      "environments": [
+        "dev",
+        "test"
+      ],
+      "required": true
+    }
+  ]
+}
