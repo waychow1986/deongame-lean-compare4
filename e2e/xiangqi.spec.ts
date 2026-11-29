@@ -80,3 +80,24 @@ test('AC-11 与电脑对战：玩家执红先走，电脑自动应着，可认�
     await cleanup(prefix, [A.api]);
   }
 });
+
+test('AC-10 对手断线期间等待方离开、对局作废，断线方重新登录后大厅显示“对局已结束（对方离开）”', async ({ browser }) => {
+  const prefix = prefixFor('x3');
+  const A = await apiUser(prefix, 'a');
+  const B = await apiUser(prefix, 'b');
+  try {
+    // A、B 只通过接口进房，均无实时连接；B 视为断线，A 离开即对局作废
+    const created = await A.api.post('/api/rooms', { data: { game: 'xiangqi', mode: 'pvp' } });
+    expect(created.status()).toBe(201);
+    const id = (await created.json()).room.id;
+    expect((await B.api.post(`/api/rooms/${id}/join`, { data: {} })).ok()).toBeTruthy();
+    const left = await A.api.post(`/api/rooms/${id}/leave`, { data: {} });
+    expect((await left.json()).room.xiangqi.result).toMatchObject({ outcome: 'void', reason: 'opponent_left' });
+
+    const b = await loginPage(browser, B.username);
+    await expect(b).toHaveURL(/\/lobby$/);
+    await expect(b.getByRole('status').filter({ hasText: '对方离开' })).toBeVisible();
+  } finally {
+    await cleanup(prefix, [A.api, B.api]);
+  }
+});

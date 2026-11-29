@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S13",
+  "result": "done",
+  "summary": "根因：①登录接口 POST /api/auth/login 调用 meOf 时读取并清除了一次性通知 lastNotice，登录页丢弃该响应，进入大厅时 GET /api/me 已读不到，故断线方看不到“对局已结束（对方离开）”——改为登录不读取通知、由 GET /api/me 读取（与技术方案一致）；②牌桌座位用户名与“房主/电脑”标识放在同一单行 112px 省略号容器里，长用户名被截断且标识被裁掉——改为用户名可换行、标识单独一行，牌桌下方留出间距，并一并放宽顶栏用户名的桌面宽度上限（同类截断）；复现测试修改前均失败（集成 S13 用例 lastNotice 为 null；端到端 AC-10 对方离开用例找不到提示；端到端 LF-009 用例报座位名裁剪/省略号/房主超出，顶栏检查在旧 180px 上限下失败），修改后均通过；实际运行：全量单元测试 35/35 通过（约 1 秒）、全量集成测试 22/22 通过（含新增 1 项，约 6 秒）、lint 通过、新增的 2 个端到端用例通过（约 5 秒，含本机构建）；未运行既有的端到端用例（由平台准备测试环境时执行）。",
+  "asks": [],
+  "outputs": [
+    "server/http/app.ts",
+    "web/src/pages/PokerRoom.tsx",
+    "web/src/styles.css",
+    "tests/integration/xiangqi.test.ts",
+    "e2e/xiangqi.spec.ts",
+    "e2e/poker.spec.ts",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

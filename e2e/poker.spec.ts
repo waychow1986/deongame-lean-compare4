@@ -61,3 +61,40 @@ test('AC-15/AC-16 负筹码余额可显示并继续参与；离开后再进余�
     await cleanup(prefix, [A.api]);
   }
 });
+
+test('LF-009 桌面宽度下牌桌座位的长用户名与“房主”标识不被截断', async ({ browser }) => {
+  const prefix = prefixFor('p3');
+  const A = await apiUser(prefix, 'owner'.padEnd(32 - prefix.length, 'w')); // 用户名为上限 32 个字符
+  expect(A.username.length).toBe(32);
+  try {
+    const a = await loginPage(browser, A.username);
+    await a.getByRole('button', { name: '德州扑克' }).click();
+    await a.getByRole('button', { name: '创建德州扑克房间' }).click();
+    const seat = a.getByRole('group', { name: `座位 0 ${A.username}` });
+    for (const width of [1440, 1366]) {
+      await a.setViewportSize({ width, height: 900 });
+      await expect(seat).toBeVisible();
+      await expect(seat.getByText('房主', { exact: true })).toBeVisible();
+      const clipped = await seat.evaluate((root) => {
+        const out: string[] = [];
+        const rootBox = root.getBoundingClientRect();
+        for (const el of Array.from(root.querySelectorAll<HTMLElement>('*'))) {
+          const cs = getComputedStyle(el);
+          if (cs.overflowX !== 'visible' && el.scrollWidth > el.clientWidth + 1) out.push(`溢出被裁剪：${el.textContent}`);
+          if (cs.textOverflow === 'ellipsis' && el.scrollWidth > el.clientWidth) out.push(`省略号：${el.textContent}`);
+          if (el.textContent?.trim() && el.children.length === 0) {
+            const b = el.getBoundingClientRect();
+            if (b.left < rootBox.left - 1 || b.right > rootBox.right + 1) out.push(`超出座位：${el.textContent}`);
+          }
+        }
+        return out;
+      });
+      expect(clipped, `宽度 ${width}`).toEqual([]);
+      await expect(seat).toContainText(A.username);
+      const topName = a.locator('.topbar-name');
+      expect(await topName.evaluate((el) => el.scrollWidth <= el.clientWidth), `顶栏用户名，宽度 ${width}`).toBe(true);
+    }
+  } finally {
+    await cleanup(prefix, [A.api]);
+  }
+});

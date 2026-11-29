@@ -94,11 +94,13 @@ export function PokerRoom({ room, act, error, backToLobby }: RoomProps) {
                 <div className="seat-box">
                   <span className={`avatar ${s.isBot ? 'bot' : ''}`} aria-hidden="true">{s.isBot ? '🤖' : s.username.slice(0, 1).toUpperCase()}</span>
                   <div className="seat-info">
-                    <div className="seat-name">
-                      {s.username}
-                      {s.isBot && <span className="tag bot">电脑</span>}
-                      {s.isOwner && <span className="tag">房主</span>}
-                    </div>
+                    <div className="seat-name">{s.username}</div>
+                    {(s.isBot || s.isOwner) && (
+                      <div className="seat-roles">
+                        {s.isBot && <span className="tag bot">电脑</span>}
+                        {s.isOwner && <span className="tag">房主</span>}
+                      </div>
+                    )}
                     <div className={`seat-chips ${s.chips < 0 ? 'neg' : ''}`}>筹码 {s.chips}</div>
                   </div>
                 </div>

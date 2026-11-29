@@ -170,7 +170,8 @@ export async function buildApp(opts: AppOptions): Promise<{ app: FastifyInstance
     await db.query('INSERT INTO sessions(token_hash, user_id) VALUES ($1,$2)', [tokenHash(token), rows[0].id]);
     const secure = req.protocol === 'https' ? '; Secure' : '';
     reply.header('set-cookie', `sid=${token}; HttpOnly; SameSite=Lax; Path=/${secure}`);
-    return { user: await meOf({ id: Number(rows[0].id), username: rows[0].username }) };
+    // 登录响应不读取通知：作废对局的通知留给进入大厅时的 GET /api/me 读取并显示（FR-041A、FR-042）
+    return { user: await meOf({ id: Number(rows[0].id), username: rows[0].username }, false) };
   });
 
   app.post('/api/auth/logout', async (req, reply) => {

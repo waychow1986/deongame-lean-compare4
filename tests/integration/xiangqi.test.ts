@@ -130,6 +130,19 @@ describe('象棋联机房间（AC-4、AC-10、AC-12）', () => {
     expect(me.lastNotice).toEqual({ kind: 'xiangqi_void_opponent_left', roomId: id });
     expect((await b.c.get('/api/me')).body.lastNotice).toBeNull();
   });
+
+  it('S13 复现：断线方重新登录后进入大厅（GET /api/me）仍能收到“对方离开”通知', async () => {
+    const a = await newUser(h.base, 'xa');
+    const b = await newUser(h.base, 'xb');
+    const id = (await a.c.post('/api/rooms', { game: 'xiangqi', mode: 'pvp' })).body.room.id;
+    await b.c.post(`/api/rooms/${id}/join`);
+    await a.c.post(`/api/rooms/${id}/leave`);
+    const relogin = await b.c.post('/api/auth/login', { username: b.name, password: 'pw-123456' });
+    expect(relogin.status).toBe(200);
+    const me = (await b.c.get('/api/me')).body;
+    expect(me.lastNotice).toEqual({ kind: 'xiangqi_void_opponent_left', roomId: id });
+    expect((await b.c.get('/api/me')).body.lastNotice).toBeNull();
+  });
 });
 
 describe('人机对战（AC-11）', () => {

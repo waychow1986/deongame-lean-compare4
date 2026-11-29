@@ -83,7 +83,7 @@ h2 { font-size: 16px; margin-bottom: 10px; }
 .brand-mark { display: inline-flex; width: 30px; height: 30px; border-radius: 8px; background: var(--primary); align-items: center; justify-content: center; font-weight: 800; }
 .brand-mark.big { width: 64px; height: 64px; font-size: 32px; border-radius: 16px; }
 .topbar-user { display: flex; align-items: center; gap: 10px; font-size: 14px; }
-.topbar-name { font-weight: 600; max-width: 180px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.topbar-name { font-weight: 600; max-width: 420px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* ---------- 登录 ---------- */
 .login-page { min-height: 100vh; display: grid; grid-template-columns: 1.1fr 1fr; }
@@ -138,7 +138,7 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
 
 /* ---------- 房间通用 ---------- */
 .room-main { flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 18px 24px; }
-.center-card { max-width: 420px; margin: 60px auto; text-align: center; }
+.center-card { max-width: 180px; margin: 60px auto; text-align: center; }
 .room-title { display: flex; flex-direction: column; gap: 2px; margin-bottom: 12px; }
 .room-title h1 { font-size: 18px; }
 .status-box { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px; background: #faf8f3; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; }
@@ -198,7 +198,7 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
 .pk-layout { display: grid; grid-template-columns: 1fr 300px; gap: 20px; align-items: start; }
 .pk-side { display: flex; flex-direction: column; gap: 14px; }
 .pk-table-wrap { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.pk-table { position: relative; height: 540px; margin-top: 36px; }
+.pk-table { position: relative; height: 540px; margin-top: 36px; margin-bottom: 48px; }
 .felt { position: absolute; inset: 70px 90px; border-radius: 200px; background: radial-gradient(ellipse at center, #2a8c5c, #17603d 75%); box-shadow: inset 0 0 0 10px #5b3a1e, inset 0 0 0 13px #8a5a2e, 0 10px 30px rgba(0, 0, 0, 0.25); display: flex; align-items: center; justify-content: center; }
 .table-center { display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .pot { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
@@ -223,7 +223,9 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
 .seat.mine .seat-box { background: #fffaf3; }
 .seat.dim { opacity: 0.6; }
 .seat-info { min-width: 0; }
-.seat-name { font-weight: 700; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 112px; }
+.seat-name { font-weight: 700; font-size: 13px; line-height: 1.25; overflow-wrap: anywhere; }
+.seat-roles { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 1px; }
+.seat-roles .tag { margin-left: 0; }
 .seat-chips { font-size: 12px; color: #374151; font-weight: 600; }
 .seat-tags { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; min-height: 18px; }
 .seat-bet { font-size: 12px; font-weight: 700; color: #fde68a; background: rgba(0, 0, 0, 0.55); padding: 2px 8px; border-radius: 999px; }
@@ -264,6 +266,7 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
   .game-tabs { grid-template-columns: 1fr; }
   .topbar { padding: 0 12px; }
   .topbar-user .pill { display: none; }
+  .topbar-name { max-width: 180px; }
   .lobby, .room-main { padding: 14px; }
   .pk-table { height: 460px; }
   .felt { inset: 60px 20px; }
@@ -272,7 +275,7 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
   .seat.p6, .seat.p7, .seat.p8 { left: 85%; }
   .seat.p4 { left: 32%; }
   .seat.p5 { left: 68%; }
-  .seat-name { max-width: 60px; }
+  .seat-name { font-size: 12px; }
   .seat-box { padding: 4px 6px; }
   .seat .avatar { display: none; }
   .community .pcard { width: 32px; height: 46px; }
