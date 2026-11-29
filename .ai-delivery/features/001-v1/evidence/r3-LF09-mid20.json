@@ -1,0 +1,6831 @@
+{
+ "tag": "mid20",
+ "roomId": "6488f2de-cb83-4759-a27a-1373ed3c3501",
+ "steps": [
+  "own UI login -> https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/6488f2de-cb83-4759-a27a-1373ed3c3501",
+  "p1 UI login -> https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/6488f2de-cb83-4759-a27a-1373ed3c3501",
+  "owner clicked start",
+  "seat 3 call 200",
+  "seat 4 call 200",
+  "seat 5 call 200",
+  "seat 0 call 200",
+  "p1 UI 跟注 10",
+  "seat 2 check 200",
+  "p1 UI 过牌",
+  "seat 2 check 200",
+  "seat 3 check 200",
+  "seat 4 check 200",
+  "seat 5 check 200",
+  "seat 0 check 200",
+  "p1 UI 过牌",
+  "seat 2 check 200",
+  "seat 3 check 200",
+  "seat 4 check 200",
+  "seat 5 check 200",
+  "seat 0 check 200",
+  "p1 UI 过牌",
+  "seat 2 check 200",
+  "seat 3 check 200",
+  "seat 4 check 200",
+  "seat 5 check 200",
+  "seat 0 check 200",
+  "hand settled [{\"seat\":0,\"username\":\"g3r3_7ssv_own_mmmmmm\",\"delta\":-20},{\"seat\":1,\"username\":\"g3r3_7ssv_p1_mmmmmmm\",\"delta\":-20},{\"seat\":2,\"username\":\"g3r3_7ssv_p2_mmmmmmm\",\"delta\":-20},{\"seat\":3,\"username\":\"g3r3_7ssv_p3_mmmmmmm\",\"delta\":160},{\"seat\":4,\"username\":\"g3r3_7ssv_p4_mmmmmmm\",\"delta\":-20},{\"seat\":5,\"username\":\"g3r3_7ssv_p5_mmmmmmm\",\"delta\":-20},{\"seat\":6,\"username\":\"电脑 1\",\"delta\":-20},{\"seat\":7,\"username\":\"电脑 2\",\"delta\":-20},{\"seat\":8,\"username\":\"电脑 3\",\"delta\":-20}]"
+ ],
+ "measures": {
+  "waiting-1440-own": {
+   "viewport": [
+    1440,
+    900
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 67,
+   "seats": [
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 476,
+      "y": 533,
+      "r": 644,
+      "b": 681
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 533,
+      "r": 560,
+      "b": 571
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 476,
+      "y": 575,
+      "r": 644,
+      "b": 659
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 525,
+      "y": 582,
+      "r": 633,
+      "b": 652
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 525,
+      "y": 582,
+      "r": 633,
+      "b": 615
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 525,
+      "y": 616,
+      "r": 633,
+      "b": 635
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 525,
+      "y": 635,
+      "r": 633,
+      "b": 652
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 663,
+      "r": 560,
+      "b": 681
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 175,
+      "y": 500,
+      "r": 343,
+      "b": 627
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 259,
+      "y": 500,
+      "r": 259,
+      "b": 538
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 175,
+      "y": 542,
+      "r": 343,
+      "b": 605
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 224,
+      "y": 549,
+      "r": 332,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 224,
+      "y": 549,
+      "r": 332,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 224,
+      "y": 581,
+      "r": 332,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 259,
+      "y": 609,
+      "r": 259,
+      "b": 627
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000 已断线",
+     "rect": {
+      "x": 104,
+      "y": 327,
+      "r": 272,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 188,
+      "y": 327,
+      "r": 188,
+      "b": 365
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 104,
+      "y": 369,
+      "r": 272,
+      "b": 432
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 153,
+      "y": 376,
+      "r": 261,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 153,
+      "y": 376,
+      "r": 261,
+      "b": 408
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 153,
+      "y": 408,
+      "r": 261,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 164,
+      "y": 436,
+      "r": 213,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000 已断线",
+     "rect": {
+      "x": 139,
+      "y": 138,
+      "r": 307,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 223,
+      "y": 138,
+      "r": 223,
+      "b": 176
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 139,
+      "y": 180,
+      "r": 307,
+      "b": 243
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 188,
+      "y": 187,
+      "r": 296,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 188,
+      "y": 187,
+      "r": 296,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 188,
+      "y": 219,
+      "r": 296,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 198,
+      "y": 247,
+      "r": 247,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000 已断线",
+     "rect": {
+      "x": 348,
+      "y": 89,
+      "r": 516,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 432,
+      "y": 89,
+      "r": 432,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 348,
+      "y": 131,
+      "r": 516,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 397,
+      "y": 138,
+      "r": 505,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 397,
+      "y": 138,
+      "r": 505,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 397,
+      "y": 170,
+      "r": 505,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 408,
+      "y": 198,
+      "r": 457,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000 已断线",
+     "rect": {
+      "x": 604,
+      "y": 89,
+      "r": 772,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 688,
+      "y": 89,
+      "r": 688,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 604,
+      "y": 131,
+      "r": 772,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 653,
+      "y": 138,
+      "r": 761,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 653,
+      "y": 138,
+      "r": 761,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 653,
+      "y": 170,
+      "r": 761,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 663,
+      "y": 198,
+      "r": 712,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "🤖 电脑 1 电脑 筹码 1000 移除电脑",
+     "rect": {
+      "x": 813,
+      "y": 122,
+      "r": 981,
+      "b": 281
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 897,
+      "y": 122,
+      "r": 897,
+      "b": 160
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 813,
+      "y": 164,
+      "r": 981,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 862,
+      "y": 171,
+      "r": 919,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 862,
+      "y": 171,
+      "r": 919,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 862,
+      "y": 188,
+      "r": 919,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 862,
+      "y": 207,
+      "r": 919,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 897,
+      "y": 235,
+      "r": 897,
+      "b": 253
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "🤖 电脑 2 电脑 筹码 1000 移除电脑",
+     "rect": {
+      "x": 848,
+      "y": 311,
+      "r": 1016,
+      "b": 470
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 932,
+      "y": 311,
+      "r": 932,
+      "b": 349
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 848,
+      "y": 353,
+      "r": 1016,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 897,
+      "y": 360,
+      "r": 953,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 897,
+      "y": 360,
+      "r": 953,
+      "b": 376
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 897,
+      "y": 377,
+      "r": 953,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 897,
+      "y": 396,
+      "r": 953,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 932,
+      "y": 424,
+      "r": 932,
+      "b": 442
+     }
+    },
+    {
+     "cls": "seat p8   ",
+     "text": "🤖 电脑 3 电脑 筹码 1000 移除电脑",
+     "rect": {
+      "x": 777,
+      "y": 484,
+      "r": 945,
+      "b": 643
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 861,
+      "y": 484,
+      "r": 861,
+      "b": 522
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 777,
+      "y": 526,
+      "r": 945,
+      "b": 593
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 826,
+      "y": 533,
+      "r": 882,
+      "b": 586
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 826,
+      "y": 533,
+      "r": 882,
+      "b": 549
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 826,
+      "y": 550,
+      "r": 882,
+      "b": 569
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 826,
+      "y": 569,
+      "r": 882,
+      "b": 586
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 861,
+      "y": 597,
+      "r": 861,
+      "b": 615
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 等待开始 ",
+     "rect": {
+      "x": 1036,
+      "y": 74,
+      "r": 1336,
+      "b": 306
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 本手结束后在这里显示底池分配与输赢。",
+     "rect": {
+      "x": 1036,
+      "y": 320,
+      "r": 1336,
+      "b": 423
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 104,
+     "y": 74,
+     "r": 1016,
+     "b": 782
+    }
+   }
+  },
+  "turn-1440-own": {
+   "viewport": [
+    1440,
+    900
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 76,
+   "seats": [
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000 庄 本手投入 20",
+     "rect": {
+      "x": 476,
+      "y": 519,
+      "r": 644,
+      "b": 695
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 519,
+      "r": 560,
+      "b": 557
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 476,
+      "y": 561,
+      "r": 644,
+      "b": 645
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 525,
+      "y": 568,
+      "r": 633,
+      "b": 638
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 525,
+      "y": 568,
+      "r": 633,
+      "b": 601
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 525,
+      "y": 602,
+      "r": 633,
+      "b": 621
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 525,
+      "y": 621,
+      "r": 633,
+      "b": 638
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 546,
+      "y": 649,
+      "r": 575,
+      "b": 670
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 519,
+      "y": 674,
+      "r": 601,
+      "b": 695
+     }
+    },
+    {
+     "cls": "seat p1 acting  ",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000 小盲 本手投入 10",
+     "rect": {
+      "x": 175,
+      "y": 487,
+      "r": 343,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 228,
+      "y": 487,
+      "r": 290,
+      "b": 525
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 175,
+      "y": 529,
+      "r": 343,
+      "b": 592
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 224,
+      "y": 536,
+      "r": 332,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 224,
+      "y": 536,
+      "r": 332,
+      "b": 568
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 224,
+      "y": 568,
+      "r": 332,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "小盲",
+     "rect": {
+      "x": 240,
+      "y": 596,
+      "r": 278,
+      "b": 615
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 10",
+     "rect": {
+      "x": 218,
+      "y": 619,
+      "r": 300,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000 大盲 已断线 本手投入 20",
+     "rect": {
+      "x": 104,
+      "y": 314,
+      "r": 272,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 157,
+      "y": 314,
+      "r": 219,
+      "b": 352
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 104,
+      "y": 356,
+      "r": 272,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 153,
+      "y": 363,
+      "r": 261,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 153,
+      "y": 363,
+      "r": 261,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 153,
+      "y": 396,
+      "r": 261,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "大盲 已断线",
+     "rect": {
+      "x": 144,
+      "y": 424,
+      "r": 233,
+      "b": 443
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 147,
+      "y": 447,
+      "r": 229,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 139,
+      "y": 125,
+      "r": 307,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 192,
+      "y": 125,
+      "r": 254,
+      "b": 163
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 139,
+      "y": 167,
+      "r": 307,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 188,
+      "y": 174,
+      "r": 296,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 188,
+      "y": 174,
+      "r": 296,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 188,
+      "y": 207,
+      "r": 296,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 198,
+      "y": 235,
+      "r": 247,
+      "b": 254
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 182,
+      "y": 258,
+      "r": 264,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 348,
+      "y": 76,
+      "r": 516,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 401,
+      "y": 76,
+      "r": 463,
+      "b": 114
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 348,
+      "y": 118,
+      "r": 516,
+      "b": 182
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 397,
+      "y": 125,
+      "r": 505,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 397,
+      "y": 125,
+      "r": 505,
+      "b": 158
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 397,
+      "y": 158,
+      "r": 505,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 408,
+      "y": 186,
+      "r": 457,
+      "b": 205
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 391,
+      "y": 209,
+      "r": 473,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 604,
+      "y": 76,
+      "r": 772,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 657,
+      "y": 76,
+      "r": 719,
+      "b": 114
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 604,
+      "y": 118,
+      "r": 772,
+      "b": 182
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 653,
+      "y": 125,
+      "r": 761,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 653,
+      "y": 125,
+      "r": 761,
+      "b": 158
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 653,
+      "y": 158,
+      "r": 761,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 663,
+      "y": 186,
+      "r": 712,
+      "b": 205
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 647,
+      "y": 209,
+      "r": 729,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "🤖 电脑 1 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 813,
+      "y": 124,
+      "r": 981,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 866,
+      "y": 124,
+      "r": 928,
+      "b": 162
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 813,
+      "y": 166,
+      "r": 981,
+      "b": 233
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 862,
+      "y": 173,
+      "r": 919,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 862,
+      "y": 173,
+      "r": 919,
+      "b": 189
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 862,
+      "y": 190,
+      "r": 919,
+      "b": 209
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 862,
+      "y": 209,
+      "r": 919,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 897,
+      "y": 237,
+      "r": 897,
+      "b": 255
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 856,
+      "y": 259,
+      "r": 938,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "🤖 电脑 2 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 848,
+      "y": 313,
+      "r": 1016,
+      "b": 469
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 901,
+      "y": 313,
+      "r": 963,
+      "b": 351
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 848,
+      "y": 355,
+      "r": 1016,
+      "b": 422
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 897,
+      "y": 362,
+      "r": 953,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 897,
+      "y": 362,
+      "r": 953,
+      "b": 378
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 897,
+      "y": 379,
+      "r": 953,
+      "b": 398
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 897,
+      "y": 398,
+      "r": 953,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 932,
+      "y": 426,
+      "r": 932,
+      "b": 444
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 891,
+      "y": 448,
+      "r": 973,
+      "b": 469
+     }
+    },
+    {
+     "cls": "seat p8   ",
+     "text": "🤖 电脑 3 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 777,
+      "y": 485,
+      "r": 945,
+      "b": 642
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 830,
+      "y": 485,
+      "r": 892,
+      "b": 523
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 777,
+      "y": 527,
+      "r": 945,
+      "b": 595
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 826,
+      "y": 534,
+      "r": 882,
+      "b": 588
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 826,
+      "y": 534,
+      "r": 882,
+      "b": 551
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 826,
+      "y": 552,
+      "r": 882,
+      "b": 571
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 826,
+      "y": 571,
+      "r": 882,
+      "b": 588
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 861,
+      "y": 599,
+      "r": 861,
+      "b": 617
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 820,
+      "y": 621,
+      "r": 902,
+      "b": 642
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 翻牌前 轮",
+     "rect": {
+      "x": 1036,
+      "y": 74,
+      "r": 1336,
+      "b": 282
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 本手结束后在这里显示底池分配与输赢。",
+     "rect": {
+      "x": 1036,
+      "y": 296,
+      "r": 1336,
+      "b": 399
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 104,
+     "y": 74,
+     "r": 1016,
+     "b": 842
+    }
+   }
+  },
+  "turn-1440-p1": {
+   "viewport": [
+    1440,
+    900
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 76,
+   "seats": [
+    {
+     "cls": "seat p8   ",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000 庄 本手投入 20",
+     "rect": {
+      "x": 777,
+      "y": 476,
+      "r": 945,
+      "b": 651
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 830,
+      "y": 476,
+      "r": 892,
+      "b": 514
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 777,
+      "y": 518,
+      "r": 945,
+      "b": 601
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 826,
+      "y": 525,
+      "r": 934,
+      "b": 594
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 826,
+      "y": 525,
+      "r": 934,
+      "b": 557
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 826,
+      "y": 558,
+      "r": 934,
+      "b": 577
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 826,
+      "y": 577,
+      "r": 934,
+      "b": 594
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 846,
+      "y": 605,
+      "r": 875,
+      "b": 626
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 820,
+      "y": 630,
+      "r": 902,
+      "b": 651
+     }
+    },
+    {
+     "cls": "seat p0 acting  mine",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000 小盲 本手投入 10",
+     "rect": {
+      "x": 476,
+      "y": 530,
+      "r": 644,
+      "b": 684
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 530,
+      "r": 560,
+      "b": 568
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 476,
+      "y": 572,
+      "r": 644,
+      "b": 636
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 525,
+      "y": 579,
+      "r": 633,
+      "b": 629
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 525,
+      "y": 579,
+      "r": 633,
+      "b": 612
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 525,
+      "y": 612,
+      "r": 633,
+      "b": 629
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "小盲",
+     "rect": {
+      "x": 541,
+      "y": 640,
+      "r": 579,
+      "b": 659
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 10",
+     "rect": {
+      "x": 519,
+      "y": 663,
+      "r": 601,
+      "b": 684
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000 大盲 已断线 本手投入 20",
+     "rect": {
+      "x": 175,
+      "y": 487,
+      "r": 343,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 228,
+      "y": 487,
+      "r": 290,
+      "b": 525
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 175,
+      "y": 529,
+      "r": 343,
+      "b": 592
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 224,
+      "y": 536,
+      "r": 332,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 224,
+      "y": 536,
+      "r": 332,
+      "b": 568
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 224,
+      "y": 568,
+      "r": 332,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "大盲 已断线",
+     "rect": {
+      "x": 215,
+      "y": 596,
+      "r": 304,
+      "b": 615
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 218,
+      "y": 619,
+      "r": 300,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 104,
+      "y": 314,
+      "r": 272,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 157,
+      "y": 314,
+      "r": 219,
+      "b": 352
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 104,
+      "y": 356,
+      "r": 272,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 153,
+      "y": 363,
+      "r": 261,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 153,
+      "y": 363,
+      "r": 261,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 153,
+      "y": 396,
+      "r": 261,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 164,
+      "y": 424,
+      "r": 213,
+      "b": 443
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 147,
+      "y": 447,
+      "r": 229,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 139,
+      "y": 125,
+      "r": 307,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 192,
+      "y": 125,
+      "r": 254,
+      "b": 163
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 139,
+      "y": 167,
+      "r": 307,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 188,
+      "y": 174,
+      "r": 296,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 188,
+      "y": 174,
+      "r": 296,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 188,
+      "y": 207,
+      "r": 296,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 198,
+      "y": 235,
+      "r": 247,
+      "b": 254
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 182,
+      "y": 258,
+      "r": 264,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 348,
+      "y": 76,
+      "r": 516,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 401,
+      "y": 76,
+      "r": 463,
+      "b": 114
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 348,
+      "y": 118,
+      "r": 516,
+      "b": 182
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 397,
+      "y": 125,
+      "r": 505,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 397,
+      "y": 125,
+      "r": 505,
+      "b": 158
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 397,
+      "y": 158,
+      "r": 505,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 408,
+      "y": 186,
+      "r": 457,
+      "b": 205
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 391,
+      "y": 209,
+      "r": 473,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "🤖 电脑 1 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 604,
+      "y": 75,
+      "r": 772,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 657,
+      "y": 75,
+      "r": 719,
+      "b": 113
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 604,
+      "y": 117,
+      "r": 772,
+      "b": 184
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 653,
+      "y": 124,
+      "r": 709,
+      "b": 177
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 653,
+      "y": 124,
+      "r": 709,
+      "b": 140
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 653,
+      "y": 141,
+      "r": 709,
+      "b": 160
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 653,
+      "y": 160,
+      "r": 709,
+      "b": 177
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 688,
+      "y": 188,
+      "r": 688,
+      "b": 206
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 647,
+      "y": 210,
+      "r": 729,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "🤖 电脑 2 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 813,
+      "y": 124,
+      "r": 981,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 866,
+      "y": 124,
+      "r": 928,
+      "b": 162
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 813,
+      "y": 166,
+      "r": 981,
+      "b": 233
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 862,
+      "y": 173,
+      "r": 919,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 862,
+      "y": 173,
+      "r": 919,
+      "b": 189
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 862,
+      "y": 190,
+      "r": 919,
+      "b": 209
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 862,
+      "y": 209,
+      "r": 919,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 897,
+      "y": 237,
+      "r": 897,
+      "b": 255
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 856,
+      "y": 259,
+      "r": 938,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "🤖 电脑 3 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 848,
+      "y": 313,
+      "r": 1016,
+      "b": 469
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 901,
+      "y": 313,
+      "r": 963,
+      "b": 351
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 848,
+      "y": 355,
+      "r": 1016,
+      "b": 422
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 897,
+      "y": 362,
+      "r": 953,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 897,
+      "y": 362,
+      "r": 953,
+      "b": 378
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 897,
+      "y": 379,
+      "r": 953,
+      "b": 398
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 897,
+      "y": 398,
+      "r": 953,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 932,
+      "y": 426,
+      "r": 932,
+      "b": 444
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 891,
+      "y": 448,
+      "r": 973,
+      "b": 469
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 翻牌前 轮",
+     "rect": {
+      "x": 1036,
+      "y": 74,
+      "r": 1336,
+      "b": 282
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 本手结束后在这里显示底池分配与输赢。",
+     "rect": {
+      "x": 1036,
+      "y": 296,
+      "r": 1336,
+      "b": 399
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 104,
+     "y": 74,
+     "r": 1016,
+     "b": 842
+    }
+   }
+  },
+  "turn-1366-own": {
+   "viewport": [
+    1366,
+    768
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 76,
+   "seats": [
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000 庄 本手投入 20",
+     "rect": {
+      "x": 439,
+      "y": 519,
+      "r": 607,
+      "b": 695
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 523,
+      "y": 519,
+      "r": 523,
+      "b": 557
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 439,
+      "y": 561,
+      "r": 607,
+      "b": 645
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 488,
+      "y": 568,
+      "r": 596,
+      "b": 638
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 488,
+      "y": 568,
+      "r": 596,
+      "b": 601
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 488,
+      "y": 602,
+      "r": 596,
+      "b": 621
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 488,
+      "y": 621,
+      "r": 596,
+      "b": 638
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 509,
+      "y": 649,
+      "r": 538,
+      "b": 670
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 482,
+      "y": 674,
+      "r": 564,
+      "b": 695
+     }
+    },
+    {
+     "cls": "seat p1 acting  ",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000 小盲 本手投入 10",
+     "rect": {
+      "x": 138,
+      "y": 487,
+      "r": 306,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 191,
+      "y": 487,
+      "r": 253,
+      "b": 525
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 138,
+      "y": 529,
+      "r": 306,
+      "b": 592
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 187,
+      "y": 536,
+      "r": 295,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 187,
+      "y": 536,
+      "r": 295,
+      "b": 568
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 187,
+      "y": 568,
+      "r": 295,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "小盲",
+     "rect": {
+      "x": 203,
+      "y": 596,
+      "r": 241,
+      "b": 615
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 10",
+     "rect": {
+      "x": 181,
+      "y": 619,
+      "r": 263,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000 大盲 已断线 本手投入 20",
+     "rect": {
+      "x": 67,
+      "y": 314,
+      "r": 235,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 120,
+      "y": 314,
+      "r": 182,
+      "b": 352
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 67,
+      "y": 356,
+      "r": 235,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 116,
+      "y": 363,
+      "r": 224,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 116,
+      "y": 363,
+      "r": 224,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 116,
+      "y": 396,
+      "r": 224,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "大盲 已断线",
+     "rect": {
+      "x": 107,
+      "y": 424,
+      "r": 196,
+      "b": 443
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 110,
+      "y": 447,
+      "r": 192,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 102,
+      "y": 125,
+      "r": 270,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 155,
+      "y": 125,
+      "r": 217,
+      "b": 163
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 102,
+      "y": 167,
+      "r": 270,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 151,
+      "y": 174,
+      "r": 259,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 151,
+      "y": 174,
+      "r": 259,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 151,
+      "y": 207,
+      "r": 259,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 161,
+      "y": 235,
+      "r": 210,
+      "b": 254
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 145,
+      "y": 258,
+      "r": 227,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 311,
+      "y": 76,
+      "r": 479,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 364,
+      "y": 76,
+      "r": 426,
+      "b": 114
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 311,
+      "y": 118,
+      "r": 479,
+      "b": 182
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 360,
+      "y": 125,
+      "r": 468,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 360,
+      "y": 125,
+      "r": 468,
+      "b": 158
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 360,
+      "y": 158,
+      "r": 468,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 371,
+      "y": 186,
+      "r": 420,
+      "b": 205
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 354,
+      "y": 209,
+      "r": 436,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 567,
+      "y": 76,
+      "r": 735,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 620,
+      "y": 76,
+      "r": 682,
+      "b": 114
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 567,
+      "y": 118,
+      "r": 735,
+      "b": 182
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 616,
+      "y": 125,
+      "r": 724,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 616,
+      "y": 125,
+      "r": 724,
+      "b": 158
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 616,
+      "y": 158,
+      "r": 724,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 626,
+      "y": 186,
+      "r": 675,
+      "b": 205
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 610,
+      "y": 209,
+      "r": 692,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "🤖 电脑 1 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 776,
+      "y": 124,
+      "r": 944,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 829,
+      "y": 124,
+      "r": 891,
+      "b": 162
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 776,
+      "y": 166,
+      "r": 944,
+      "b": 233
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 825,
+      "y": 173,
+      "r": 882,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 825,
+      "y": 173,
+      "r": 882,
+      "b": 189
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 825,
+      "y": 190,
+      "r": 882,
+      "b": 209
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 825,
+      "y": 209,
+      "r": 882,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 860,
+      "y": 237,
+      "r": 860,
+      "b": 255
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 819,
+      "y": 259,
+      "r": 901,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "🤖 电脑 2 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 811,
+      "y": 313,
+      "r": 979,
+      "b": 469
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 864,
+      "y": 313,
+      "r": 926,
+      "b": 351
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 811,
+      "y": 355,
+      "r": 979,
+      "b": 422
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 860,
+      "y": 362,
+      "r": 916,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 860,
+      "y": 362,
+      "r": 916,
+      "b": 378
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 860,
+      "y": 379,
+      "r": 916,
+      "b": 398
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 860,
+      "y": 398,
+      "r": 916,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 895,
+      "y": 426,
+      "r": 895,
+      "b": 444
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 854,
+      "y": 448,
+      "r": 936,
+      "b": 469
+     }
+    },
+    {
+     "cls": "seat p8   ",
+     "text": "🤖 电脑 3 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 740,
+      "y": 485,
+      "r": 908,
+      "b": 642
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 793,
+      "y": 485,
+      "r": 855,
+      "b": 523
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 740,
+      "y": 527,
+      "r": 908,
+      "b": 595
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 789,
+      "y": 534,
+      "r": 845,
+      "b": 588
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 789,
+      "y": 534,
+      "r": 845,
+      "b": 551
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 789,
+      "y": 552,
+      "r": 845,
+      "b": 571
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 789,
+      "y": 571,
+      "r": 845,
+      "b": 588
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 824,
+      "y": 599,
+      "r": 824,
+      "b": 617
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 783,
+      "y": 621,
+      "r": 865,
+      "b": 642
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 翻牌前 轮",
+     "rect": {
+      "x": 999,
+      "y": 74,
+      "r": 1299,
+      "b": 282
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 本手结束后在这里显示底池分配与输赢。",
+     "rect": {
+      "x": 999,
+      "y": 296,
+      "r": 1299,
+      "b": 399
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 67,
+     "y": 74,
+     "r": 979,
+     "b": 842
+    }
+   }
+  },
+  "turn-1366-p1": {
+   "viewport": [
+    1366,
+    768
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 76,
+   "seats": [
+    {
+     "cls": "seat p8   ",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000 庄 本手投入 20",
+     "rect": {
+      "x": 740,
+      "y": 476,
+      "r": 908,
+      "b": 651
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 793,
+      "y": 476,
+      "r": 855,
+      "b": 514
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 740,
+      "y": 518,
+      "r": 908,
+      "b": 601
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 1000",
+     "rect": {
+      "x": 789,
+      "y": 525,
+      "r": 897,
+      "b": 594
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 789,
+      "y": 525,
+      "r": 897,
+      "b": 557
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 789,
+      "y": 558,
+      "r": 897,
+      "b": 577
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 789,
+      "y": 577,
+      "r": 897,
+      "b": 594
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 809,
+      "y": 605,
+      "r": 838,
+      "b": 626
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 783,
+      "y": 630,
+      "r": 865,
+      "b": 651
+     }
+    },
+    {
+     "cls": "seat p0 acting  mine",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000 小盲 本手投入 10",
+     "rect": {
+      "x": 439,
+      "y": 530,
+      "r": 607,
+      "b": 684
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 523,
+      "y": 530,
+      "r": 523,
+      "b": 568
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 439,
+      "y": 572,
+      "r": 607,
+      "b": 636
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 488,
+      "y": 579,
+      "r": 596,
+      "b": 629
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 488,
+      "y": 579,
+      "r": 596,
+      "b": 612
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 488,
+      "y": 612,
+      "r": 596,
+      "b": 629
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "小盲",
+     "rect": {
+      "x": 504,
+      "y": 640,
+      "r": 542,
+      "b": 659
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 10",
+     "rect": {
+      "x": 482,
+      "y": 663,
+      "r": 564,
+      "b": 684
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000 大盲 已断线 本手投入 20",
+     "rect": {
+      "x": 138,
+      "y": 487,
+      "r": 306,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 191,
+      "y": 487,
+      "r": 253,
+      "b": 525
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 138,
+      "y": 529,
+      "r": 306,
+      "b": 592
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 187,
+      "y": 536,
+      "r": 295,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 187,
+      "y": 536,
+      "r": 295,
+      "b": 568
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 187,
+      "y": 568,
+      "r": 295,
+      "b": 585
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "大盲 已断线",
+     "rect": {
+      "x": 178,
+      "y": 596,
+      "r": 267,
+      "b": 615
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 181,
+      "y": 619,
+      "r": 263,
+      "b": 640
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 67,
+      "y": 314,
+      "r": 235,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 120,
+      "y": 314,
+      "r": 182,
+      "b": 352
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 67,
+      "y": 356,
+      "r": 235,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 116,
+      "y": 363,
+      "r": 224,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 116,
+      "y": 363,
+      "r": 224,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 116,
+      "y": 396,
+      "r": 224,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 127,
+      "y": 424,
+      "r": 176,
+      "b": 443
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 110,
+      "y": 447,
+      "r": 192,
+      "b": 468
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 102,
+      "y": 125,
+      "r": 270,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 155,
+      "y": 125,
+      "r": 217,
+      "b": 163
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 102,
+      "y": 167,
+      "r": 270,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 151,
+      "y": 174,
+      "r": 259,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 151,
+      "y": 174,
+      "r": 259,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 151,
+      "y": 207,
+      "r": 259,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 161,
+      "y": 235,
+      "r": 210,
+      "b": 254
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 145,
+      "y": 258,
+      "r": 227,
+      "b": 279
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000 已断线 本手投入 20",
+     "rect": {
+      "x": 311,
+      "y": 76,
+      "r": 479,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 364,
+      "y": 76,
+      "r": 426,
+      "b": 114
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 311,
+      "y": 118,
+      "r": 479,
+      "b": 182
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 1000",
+     "rect": {
+      "x": 360,
+      "y": 125,
+      "r": 468,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 360,
+      "y": 125,
+      "r": 468,
+      "b": 158
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 360,
+      "y": 158,
+      "r": 468,
+      "b": 175
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 371,
+      "y": 186,
+      "r": 420,
+      "b": 205
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 354,
+      "y": 209,
+      "r": 436,
+      "b": 230
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "🤖 电脑 1 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 567,
+      "y": 75,
+      "r": 735,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 620,
+      "y": 75,
+      "r": 682,
+      "b": 113
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 567,
+      "y": 117,
+      "r": 735,
+      "b": 184
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 1000",
+     "rect": {
+      "x": 616,
+      "y": 124,
+      "r": 672,
+      "b": 177
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 616,
+      "y": 124,
+      "r": 672,
+      "b": 140
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 616,
+      "y": 141,
+      "r": 672,
+      "b": 160
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 616,
+      "y": 160,
+      "r": 672,
+      "b": 177
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 651,
+      "y": 188,
+      "r": 651,
+      "b": 206
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 610,
+      "y": 210,
+      "r": 692,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "🤖 电脑 2 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 776,
+      "y": 124,
+      "r": 944,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 829,
+      "y": 124,
+      "r": 891,
+      "b": 162
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 776,
+      "y": 166,
+      "r": 944,
+      "b": 233
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 1000",
+     "rect": {
+      "x": 825,
+      "y": 173,
+      "r": 882,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 825,
+      "y": 173,
+      "r": 882,
+      "b": 189
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 825,
+      "y": 190,
+      "r": 882,
+      "b": 209
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 825,
+      "y": 209,
+      "r": 882,
+      "b": 226
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 860,
+      "y": 237,
+      "r": 860,
+      "b": 255
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 819,
+      "y": 259,
+      "r": 901,
+      "b": 280
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "🤖 电脑 3 电脑 筹码 1000 本手投入 20",
+     "rect": {
+      "x": 811,
+      "y": 313,
+      "r": 979,
+      "b": 469
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 864,
+      "y": 313,
+      "r": 926,
+      "b": 351
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 811,
+      "y": 355,
+      "r": 979,
+      "b": 422
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 1000",
+     "rect": {
+      "x": 860,
+      "y": 362,
+      "r": 916,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 860,
+      "y": 362,
+      "r": 916,
+      "b": 378
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 860,
+      "y": 379,
+      "r": 916,
+      "b": 398
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1000",
+     "rect": {
+      "x": 860,
+      "y": 398,
+      "r": 916,
+      "b": 415
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 895,
+      "y": 426,
+      "r": 895,
+      "b": 444
+     }
+    },
+    {
+     "cls": "seat-bet",
+     "text": "本手投入 20",
+     "rect": {
+      "x": 854,
+      "y": 448,
+      "r": 936,
+      "b": 469
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 翻牌前 轮",
+     "rect": {
+      "x": 999,
+      "y": 74,
+      "r": 1299,
+      "b": 282
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 本手结束后在这里显示底池分配与输赢。",
+     "rect": {
+      "x": 999,
+      "y": 296,
+      "r": 1299,
+      "b": 399
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 67,
+     "y": 74,
+     "r": 979,
+     "b": 842
+    }
+   }
+  },
+  "result-1440-own": {
+   "viewport": [
+    1440,
+    900
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 67,
+   "seats": [
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 980 庄",
+     "rect": {
+      "x": 476,
+      "y": 532,
+      "r": 644,
+      "b": 682
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 532,
+      "r": 560,
+      "b": 570
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 476,
+      "y": 574,
+      "r": 644,
+      "b": 657
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 525,
+      "y": 581,
+      "r": 633,
+      "b": 650
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 525,
+      "y": 581,
+      "r": 633,
+      "b": 613
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 525,
+      "y": 614,
+      "r": 633,
+      "b": 633
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 525,
+      "y": 633,
+      "r": 633,
+      "b": 650
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 546,
+      "y": 661,
+      "r": 575,
+      "b": 682
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "4 ♥ J ♠ G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 175,
+      "y": 500,
+      "r": 343,
+      "b": 627
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "4 ♥ J ♠",
+     "rect": {
+      "x": 228,
+      "y": 500,
+      "r": 290,
+      "b": 538
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 175,
+      "y": 542,
+      "r": 343,
+      "b": 605
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 224,
+      "y": 549,
+      "r": 332,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 224,
+      "y": 549,
+      "r": 332,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 224,
+      "y": 581,
+      "r": 332,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 259,
+      "y": 609,
+      "r": 259,
+      "b": 627
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "K ♣ 8 ♦ G g3r3_7ssv_p2_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 104,
+      "y": 327,
+      "r": 272,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♣ 8 ♦",
+     "rect": {
+      "x": 157,
+      "y": 327,
+      "r": 219,
+      "b": 365
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 104,
+      "y": 369,
+      "r": 272,
+      "b": 432
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 153,
+      "y": 376,
+      "r": 261,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 153,
+      "y": 376,
+      "r": 261,
+      "b": 408
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 153,
+      "y": 408,
+      "r": 261,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 164,
+      "y": 436,
+      "r": 213,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "K ♥ 9 ♣ G g3r3_7ssv_p3_mmmmmmm 筹码 1160 已断线",
+     "rect": {
+      "x": 139,
+      "y": 138,
+      "r": 307,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♥ 9 ♣",
+     "rect": {
+      "x": 192,
+      "y": 138,
+      "r": 254,
+      "b": 176
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 139,
+      "y": 180,
+      "r": 307,
+      "b": 243
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 188,
+      "y": 187,
+      "r": 296,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 188,
+      "y": 187,
+      "r": 296,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1160",
+     "rect": {
+      "x": 188,
+      "y": 219,
+      "r": 296,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 198,
+      "y": 247,
+      "r": 247,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "A ♠ Q ♣ G g3r3_7ssv_p4_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 348,
+      "y": 89,
+      "r": 516,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♠ Q ♣",
+     "rect": {
+      "x": 401,
+      "y": 89,
+      "r": 463,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 348,
+      "y": 131,
+      "r": 516,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 397,
+      "y": 138,
+      "r": 505,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 397,
+      "y": 138,
+      "r": 505,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 397,
+      "y": 170,
+      "r": 505,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 408,
+      "y": 198,
+      "r": 457,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "2 ♠ 7 ♠ G g3r3_7ssv_p5_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 604,
+      "y": 89,
+      "r": 772,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "2 ♠ 7 ♠",
+     "rect": {
+      "x": 657,
+      "y": 89,
+      "r": 719,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 604,
+      "y": 131,
+      "r": 772,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 653,
+      "y": 138,
+      "r": 761,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 653,
+      "y": 138,
+      "r": 761,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 653,
+      "y": 170,
+      "r": 761,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 663,
+      "y": 198,
+      "r": 712,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "K ♦ 4 ♣ 🤖 电脑 1 电脑 筹码 980 移除电脑",
+     "rect": {
+      "x": 813,
+      "y": 122,
+      "r": 981,
+      "b": 281
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♦ 4 ♣",
+     "rect": {
+      "x": 866,
+      "y": 122,
+      "r": 928,
+      "b": 160
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 813,
+      "y": 164,
+      "r": 981,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 862,
+      "y": 171,
+      "r": 912,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 862,
+      "y": 171,
+      "r": 912,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 862,
+      "y": 188,
+      "r": 912,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 862,
+      "y": 207,
+      "r": 912,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 897,
+      "y": 235,
+      "r": 897,
+      "b": 253
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "A ♥ Q ♦ 🤖 电脑 2 电脑 筹码 980 移除电脑",
+     "rect": {
+      "x": 848,
+      "y": 311,
+      "r": 1016,
+      "b": 470
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♥ Q ♦",
+     "rect": {
+      "x": 901,
+      "y": 311,
+      "r": 963,
+      "b": 349
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 848,
+      "y": 353,
+      "r": 1016,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 897,
+      "y": 360,
+      "r": 946,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 897,
+      "y": 360,
+      "r": 946,
+      "b": 376
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 897,
+      "y": 377,
+      "r": 946,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 897,
+      "y": 396,
+      "r": 946,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 932,
+      "y": 424,
+      "r": 932,
+      "b": 442
+     }
+    },
+    {
+     "cls": "seat p8   ",
+     "text": "6 ♠ 5 ♥ 🤖 电脑 3 电脑 筹码 980 移除电脑",
+     "rect": {
+      "x": 777,
+      "y": 484,
+      "r": 945,
+      "b": 643
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "6 ♠ 5 ♥",
+     "rect": {
+      "x": 830,
+      "y": 484,
+      "r": 892,
+      "b": 522
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 777,
+      "y": 526,
+      "r": 945,
+      "b": 593
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 826,
+      "y": 533,
+      "r": 875,
+      "b": 586
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 826,
+      "y": 533,
+      "r": 875,
+      "b": 549
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 826,
+      "y": 550,
+      "r": 875,
+      "b": 569
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 826,
+      "y": 569,
+      "r": 875,
+      "b": 586
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 861,
+      "y": 597,
+      "r": 861,
+      "b": 615
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 本手结束 ",
+     "rect": {
+      "x": 1036,
+      "y": 74,
+      "r": 1336,
+      "b": 306
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 第 1 手 底池 180： 赢家 g3r3_7ssv_p3_mmmmmmm（顺子） g3r",
+     "rect": {
+      "x": 1036,
+      "y": 320,
+      "r": 1336,
+      "b": 857
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 104,
+     "y": 74,
+     "r": 1016,
+     "b": 842
+    }
+   }
+  },
+  "result-1440-p1": {
+   "viewport": [
+    1440,
+    900
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 67,
+   "seats": [
+    {
+     "cls": "seat p8   ",
+     "text": "5 ♣ 2 ♣ G g3r3_7ssv_own_mmmmmm 房主 筹码 980 庄",
+     "rect": {
+      "x": 777,
+      "y": 488,
+      "r": 945,
+      "b": 639
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "5 ♣ 2 ♣",
+     "rect": {
+      "x": 830,
+      "y": 488,
+      "r": 892,
+      "b": 526
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 777,
+      "y": 530,
+      "r": 945,
+      "b": 614
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 826,
+      "y": 537,
+      "r": 934,
+      "b": 607
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 826,
+      "y": 537,
+      "r": 934,
+      "b": 570
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 826,
+      "y": 571,
+      "r": 934,
+      "b": 590
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 826,
+      "y": 590,
+      "r": 934,
+      "b": 607
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 846,
+      "y": 618,
+      "r": 875,
+      "b": 639
+     }
+    },
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 476,
+      "y": 543,
+      "r": 644,
+      "b": 671
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 543,
+      "r": 560,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 476,
+      "y": 585,
+      "r": 644,
+      "b": 649
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 525,
+      "y": 592,
+      "r": 633,
+      "b": 642
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 525,
+      "y": 592,
+      "r": 633,
+      "b": 625
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 525,
+      "y": 625,
+      "r": 633,
+      "b": 642
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 560,
+      "y": 653,
+      "r": 560,
+      "b": 671
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "K ♣ 8 ♦ G g3r3_7ssv_p2_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 175,
+      "y": 499,
+      "r": 343,
+      "b": 628
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♣ 8 ♦",
+     "rect": {
+      "x": 228,
+      "y": 499,
+      "r": 290,
+      "b": 537
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 175,
+      "y": 541,
+      "r": 343,
+      "b": 605
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 224,
+      "y": 548,
+      "r": 332,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 224,
+      "y": 548,
+      "r": 332,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 224,
+      "y": 581,
+      "r": 332,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 235,
+      "y": 609,
+      "r": 284,
+      "b": 628
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "K ♥ 9 ♣ G g3r3_7ssv_p3_mmmmmmm 筹码 1160 已断线",
+     "rect": {
+      "x": 104,
+      "y": 327,
+      "r": 272,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♥ 9 ♣",
+     "rect": {
+      "x": 157,
+      "y": 327,
+      "r": 219,
+      "b": 365
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 104,
+      "y": 369,
+      "r": 272,
+      "b": 432
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 153,
+      "y": 376,
+      "r": 261,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 153,
+      "y": 376,
+      "r": 261,
+      "b": 408
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1160",
+     "rect": {
+      "x": 153,
+      "y": 408,
+      "r": 261,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 164,
+      "y": 436,
+      "r": 213,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "A ♠ Q ♣ G g3r3_7ssv_p4_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 139,
+      "y": 138,
+      "r": 307,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♠ Q ♣",
+     "rect": {
+      "x": 192,
+      "y": 138,
+      "r": 254,
+      "b": 176
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 139,
+      "y": 180,
+      "r": 307,
+      "b": 243
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 188,
+      "y": 187,
+      "r": 296,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 188,
+      "y": 187,
+      "r": 296,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 188,
+      "y": 219,
+      "r": 296,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 198,
+      "y": 247,
+      "r": 247,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "2 ♠ 7 ♠ G g3r3_7ssv_p5_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 348,
+      "y": 89,
+      "r": 516,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "2 ♠ 7 ♠",
+     "rect": {
+      "x": 401,
+      "y": 89,
+      "r": 463,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 348,
+      "y": 131,
+      "r": 516,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 397,
+      "y": 138,
+      "r": 505,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 397,
+      "y": 138,
+      "r": 505,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 397,
+      "y": 170,
+      "r": 505,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 408,
+      "y": 198,
+      "r": 457,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "K ♦ 4 ♣ 🤖 电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 604,
+      "y": 88,
+      "r": 772,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♦ 4 ♣",
+     "rect": {
+      "x": 657,
+      "y": 88,
+      "r": 719,
+      "b": 126
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 604,
+      "y": 130,
+      "r": 772,
+      "b": 197
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 653,
+      "y": 137,
+      "r": 702,
+      "b": 190
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 653,
+      "y": 137,
+      "r": 702,
+      "b": 153
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 653,
+      "y": 154,
+      "r": 702,
+      "b": 173
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 653,
+      "y": 173,
+      "r": 702,
+      "b": 190
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 688,
+      "y": 201,
+      "r": 688,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "A ♥ Q ♦ 🤖 电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 813,
+      "y": 136,
+      "r": 981,
+      "b": 267
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♥ Q ♦",
+     "rect": {
+      "x": 866,
+      "y": 136,
+      "r": 928,
+      "b": 174
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 813,
+      "y": 178,
+      "r": 981,
+      "b": 245
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 862,
+      "y": 185,
+      "r": 912,
+      "b": 238
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 862,
+      "y": 185,
+      "r": 912,
+      "b": 201
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 862,
+      "y": 202,
+      "r": 912,
+      "b": 221
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 862,
+      "y": 221,
+      "r": 912,
+      "b": 238
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 897,
+      "y": 249,
+      "r": 897,
+      "b": 267
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "6 ♠ 5 ♥ 🤖 电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 848,
+      "y": 325,
+      "r": 1016,
+      "b": 456
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "6 ♠ 5 ♥",
+     "rect": {
+      "x": 901,
+      "y": 325,
+      "r": 963,
+      "b": 363
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 848,
+      "y": 367,
+      "r": 1016,
+      "b": 434
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 897,
+      "y": 374,
+      "r": 946,
+      "b": 427
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 897,
+      "y": 374,
+      "r": 946,
+      "b": 390
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 897,
+      "y": 391,
+      "r": 946,
+      "b": 410
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 897,
+      "y": 410,
+      "r": 946,
+      "b": 427
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 932,
+      "y": 438,
+      "r": 932,
+      "b": 456
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 本手结束 ",
+     "rect": {
+      "x": 1036,
+      "y": 74,
+      "r": 1336,
+      "b": 258
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 第 1 手 底池 180： 赢家 g3r3_7ssv_p3_mmmmmmm（顺子） g3r",
+     "rect": {
+      "x": 1036,
+      "y": 272,
+      "r": 1336,
+      "b": 809
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 104,
+     "y": 74,
+     "r": 1016,
+     "b": 842
+    }
+   }
+  },
+  "result-1366-own": {
+   "viewport": [
+    1366,
+    768
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 67,
+   "seats": [
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 980 庄",
+     "rect": {
+      "x": 439,
+      "y": 532,
+      "r": 607,
+      "b": 682
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 523,
+      "y": 532,
+      "r": 523,
+      "b": 570
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 439,
+      "y": 574,
+      "r": 607,
+      "b": 657
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 488,
+      "y": 581,
+      "r": 596,
+      "b": 650
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 488,
+      "y": 581,
+      "r": 596,
+      "b": 613
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 488,
+      "y": 614,
+      "r": 596,
+      "b": 633
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 488,
+      "y": 633,
+      "r": 596,
+      "b": 650
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 509,
+      "y": 661,
+      "r": 538,
+      "b": 682
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "4 ♥ J ♠ G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 138,
+      "y": 500,
+      "r": 306,
+      "b": 627
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "4 ♥ J ♠",
+     "rect": {
+      "x": 191,
+      "y": 500,
+      "r": 253,
+      "b": 538
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 138,
+      "y": 542,
+      "r": 306,
+      "b": 605
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 187,
+      "y": 549,
+      "r": 295,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 187,
+      "y": 549,
+      "r": 295,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 187,
+      "y": 581,
+      "r": 295,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 222,
+      "y": 609,
+      "r": 222,
+      "b": 627
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "K ♣ 8 ♦ G g3r3_7ssv_p2_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 67,
+      "y": 327,
+      "r": 235,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♣ 8 ♦",
+     "rect": {
+      "x": 120,
+      "y": 327,
+      "r": 182,
+      "b": 365
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 67,
+      "y": 369,
+      "r": 235,
+      "b": 432
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 116,
+      "y": 376,
+      "r": 224,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 116,
+      "y": 376,
+      "r": 224,
+      "b": 408
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 116,
+      "y": 408,
+      "r": 224,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 127,
+      "y": 436,
+      "r": 176,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "K ♥ 9 ♣ G g3r3_7ssv_p3_mmmmmmm 筹码 1160 已断线",
+     "rect": {
+      "x": 102,
+      "y": 138,
+      "r": 270,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♥ 9 ♣",
+     "rect": {
+      "x": 155,
+      "y": 138,
+      "r": 217,
+      "b": 176
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 102,
+      "y": 180,
+      "r": 270,
+      "b": 243
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 151,
+      "y": 187,
+      "r": 259,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 151,
+      "y": 187,
+      "r": 259,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1160",
+     "rect": {
+      "x": 151,
+      "y": 219,
+      "r": 259,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 161,
+      "y": 247,
+      "r": 210,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "A ♠ Q ♣ G g3r3_7ssv_p4_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 311,
+      "y": 89,
+      "r": 479,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♠ Q ♣",
+     "rect": {
+      "x": 364,
+      "y": 89,
+      "r": 426,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 311,
+      "y": 131,
+      "r": 479,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 360,
+      "y": 138,
+      "r": 468,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 360,
+      "y": 138,
+      "r": 468,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 360,
+      "y": 170,
+      "r": 468,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 371,
+      "y": 198,
+      "r": 420,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "2 ♠ 7 ♠ G g3r3_7ssv_p5_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 567,
+      "y": 89,
+      "r": 735,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "2 ♠ 7 ♠",
+     "rect": {
+      "x": 620,
+      "y": 89,
+      "r": 682,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 567,
+      "y": 131,
+      "r": 735,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 616,
+      "y": 138,
+      "r": 724,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 616,
+      "y": 138,
+      "r": 724,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 616,
+      "y": 170,
+      "r": 724,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 626,
+      "y": 198,
+      "r": 675,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "K ♦ 4 ♣ 🤖 电脑 1 电脑 筹码 980 移除电脑",
+     "rect": {
+      "x": 776,
+      "y": 122,
+      "r": 944,
+      "b": 281
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♦ 4 ♣",
+     "rect": {
+      "x": 829,
+      "y": 122,
+      "r": 891,
+      "b": 160
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 776,
+      "y": 164,
+      "r": 944,
+      "b": 231
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 825,
+      "y": 171,
+      "r": 875,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 825,
+      "y": 171,
+      "r": 875,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 825,
+      "y": 188,
+      "r": 875,
+      "b": 207
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 825,
+      "y": 207,
+      "r": 875,
+      "b": 224
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 860,
+      "y": 235,
+      "r": 860,
+      "b": 253
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "A ♥ Q ♦ 🤖 电脑 2 电脑 筹码 980 移除电脑",
+     "rect": {
+      "x": 811,
+      "y": 311,
+      "r": 979,
+      "b": 470
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♥ Q ♦",
+     "rect": {
+      "x": 864,
+      "y": 311,
+      "r": 926,
+      "b": 349
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 811,
+      "y": 353,
+      "r": 979,
+      "b": 420
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 860,
+      "y": 360,
+      "r": 909,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 860,
+      "y": 360,
+      "r": 909,
+      "b": 376
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 860,
+      "y": 377,
+      "r": 909,
+      "b": 396
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 860,
+      "y": 396,
+      "r": 909,
+      "b": 413
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 895,
+      "y": 424,
+      "r": 895,
+      "b": 442
+     }
+    },
+    {
+     "cls": "seat p8   ",
+     "text": "6 ♠ 5 ♥ 🤖 电脑 3 电脑 筹码 980 移除电脑",
+     "rect": {
+      "x": 740,
+      "y": 484,
+      "r": 908,
+      "b": 643
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "6 ♠ 5 ♥",
+     "rect": {
+      "x": 793,
+      "y": 484,
+      "r": 855,
+      "b": 522
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 740,
+      "y": 526,
+      "r": 908,
+      "b": 593
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 789,
+      "y": 533,
+      "r": 838,
+      "b": 586
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 789,
+      "y": 533,
+      "r": 838,
+      "b": 549
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 789,
+      "y": 550,
+      "r": 838,
+      "b": 569
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 789,
+      "y": 569,
+      "r": 838,
+      "b": 586
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 824,
+      "y": 597,
+      "r": 824,
+      "b": 615
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 本手结束 ",
+     "rect": {
+      "x": 999,
+      "y": 74,
+      "r": 1299,
+      "b": 306
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 第 1 手 底池 180： 赢家 g3r3_7ssv_p3_mmmmmmm（顺子） g3r",
+     "rect": {
+      "x": 999,
+      "y": 320,
+      "r": 1299,
+      "b": 857
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 67,
+     "y": 74,
+     "r": 979,
+     "b": 842
+    }
+   }
+  },
+  "result-1366-p1": {
+   "viewport": [
+    1366,
+    768
+   ],
+   "hScroll": false,
+   "sideFound": true,
+   "seatCount": 67,
+   "seats": [
+    {
+     "cls": "seat p8   ",
+     "text": "5 ♣ 2 ♣ G g3r3_7ssv_own_mmmmmm 房主 筹码 980 庄",
+     "rect": {
+      "x": 740,
+      "y": 488,
+      "r": 908,
+      "b": 639
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "5 ♣ 2 ♣",
+     "rect": {
+      "x": 793,
+      "y": 488,
+      "r": 855,
+      "b": 526
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 740,
+      "y": 530,
+      "r": 908,
+      "b": 614
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_own_mmmmmm 房主 筹码 980",
+     "rect": {
+      "x": 789,
+      "y": 537,
+      "r": 897,
+      "b": 607
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_own_mmmmmm",
+     "rect": {
+      "x": 789,
+      "y": 537,
+      "r": 897,
+      "b": 570
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "房主",
+     "rect": {
+      "x": 789,
+      "y": 571,
+      "r": 897,
+      "b": 590
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 789,
+      "y": 590,
+      "r": 897,
+      "b": 607
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "庄",
+     "rect": {
+      "x": 809,
+      "y": 618,
+      "r": 838,
+      "b": 639
+     }
+    },
+    {
+     "cls": "seat p0   mine",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 439,
+      "y": 543,
+      "r": 607,
+      "b": 671
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "",
+     "rect": {
+      "x": 523,
+      "y": 543,
+      "r": 523,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 439,
+      "y": 585,
+      "r": 607,
+      "b": 649
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p1_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 488,
+      "y": 592,
+      "r": 596,
+      "b": 642
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p1_mmmmmmm",
+     "rect": {
+      "x": 488,
+      "y": 592,
+      "r": 596,
+      "b": 625
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 488,
+      "y": 625,
+      "r": 596,
+      "b": 642
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 523,
+      "y": 653,
+      "r": 523,
+      "b": 671
+     }
+    },
+    {
+     "cls": "seat p1   ",
+     "text": "K ♣ 8 ♦ G g3r3_7ssv_p2_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 138,
+      "y": 499,
+      "r": 306,
+      "b": 628
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♣ 8 ♦",
+     "rect": {
+      "x": 191,
+      "y": 499,
+      "r": 253,
+      "b": 537
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 138,
+      "y": 541,
+      "r": 306,
+      "b": 605
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p2_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 187,
+      "y": 548,
+      "r": 295,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p2_mmmmmmm",
+     "rect": {
+      "x": 187,
+      "y": 548,
+      "r": 295,
+      "b": 581
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 187,
+      "y": 581,
+      "r": 295,
+      "b": 598
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 198,
+      "y": 609,
+      "r": 247,
+      "b": 628
+     }
+    },
+    {
+     "cls": "seat p2   ",
+     "text": "K ♥ 9 ♣ G g3r3_7ssv_p3_mmmmmmm 筹码 1160 已断线",
+     "rect": {
+      "x": 67,
+      "y": 327,
+      "r": 235,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♥ 9 ♣",
+     "rect": {
+      "x": 120,
+      "y": 327,
+      "r": 182,
+      "b": 365
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 67,
+      "y": 369,
+      "r": 235,
+      "b": 432
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p3_mmmmmmm 筹码 1160",
+     "rect": {
+      "x": 116,
+      "y": 376,
+      "r": 224,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p3_mmmmmmm",
+     "rect": {
+      "x": 116,
+      "y": 376,
+      "r": 224,
+      "b": 408
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 1160",
+     "rect": {
+      "x": 116,
+      "y": 408,
+      "r": 224,
+      "b": 425
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 127,
+      "y": 436,
+      "r": 176,
+      "b": 455
+     }
+    },
+    {
+     "cls": "seat p3   ",
+     "text": "A ♠ Q ♣ G g3r3_7ssv_p4_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 102,
+      "y": 138,
+      "r": 270,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♠ Q ♣",
+     "rect": {
+      "x": 155,
+      "y": 138,
+      "r": 217,
+      "b": 176
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 102,
+      "y": 180,
+      "r": 270,
+      "b": 243
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p4_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 151,
+      "y": 187,
+      "r": 259,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p4_mmmmmmm",
+     "rect": {
+      "x": 151,
+      "y": 187,
+      "r": 259,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 151,
+      "y": 219,
+      "r": 259,
+      "b": 236
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 161,
+      "y": 247,
+      "r": 210,
+      "b": 266
+     }
+    },
+    {
+     "cls": "seat p4   ",
+     "text": "2 ♠ 7 ♠ G g3r3_7ssv_p5_mmmmmmm 筹码 980 已断线",
+     "rect": {
+      "x": 311,
+      "y": 89,
+      "r": 479,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "2 ♠ 7 ♠",
+     "rect": {
+      "x": 364,
+      "y": 89,
+      "r": 426,
+      "b": 127
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "G g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 311,
+      "y": 131,
+      "r": 479,
+      "b": 194
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "g3r3_7ssv_p5_mmmmmmm 筹码 980",
+     "rect": {
+      "x": 360,
+      "y": 138,
+      "r": 468,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "g3r3_7ssv_p5_mmmmmmm",
+     "rect": {
+      "x": 360,
+      "y": 138,
+      "r": 468,
+      "b": 170
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 360,
+      "y": 170,
+      "r": 468,
+      "b": 187
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "已断线",
+     "rect": {
+      "x": 371,
+      "y": 198,
+      "r": 420,
+      "b": 217
+     }
+    },
+    {
+     "cls": "seat p5   ",
+     "text": "K ♦ 4 ♣ 🤖 电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 567,
+      "y": 88,
+      "r": 735,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "K ♦ 4 ♣",
+     "rect": {
+      "x": 620,
+      "y": 88,
+      "r": 682,
+      "b": 126
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 567,
+      "y": 130,
+      "r": 735,
+      "b": 197
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 1 电脑 筹码 980",
+     "rect": {
+      "x": 616,
+      "y": 137,
+      "r": 665,
+      "b": 190
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 1",
+     "rect": {
+      "x": 616,
+      "y": 137,
+      "r": 665,
+      "b": 153
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 616,
+      "y": 154,
+      "r": 665,
+      "b": 173
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 616,
+      "y": 173,
+      "r": 665,
+      "b": 190
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 651,
+      "y": 201,
+      "r": 651,
+      "b": 219
+     }
+    },
+    {
+     "cls": "seat p6   ",
+     "text": "A ♥ Q ♦ 🤖 电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 776,
+      "y": 136,
+      "r": 944,
+      "b": 267
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "A ♥ Q ♦",
+     "rect": {
+      "x": 829,
+      "y": 136,
+      "r": 891,
+      "b": 174
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 776,
+      "y": 178,
+      "r": 944,
+      "b": 245
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 2 电脑 筹码 980",
+     "rect": {
+      "x": 825,
+      "y": 185,
+      "r": 875,
+      "b": 238
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 2",
+     "rect": {
+      "x": 825,
+      "y": 185,
+      "r": 875,
+      "b": 201
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 825,
+      "y": 202,
+      "r": 875,
+      "b": 221
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 825,
+      "y": 221,
+      "r": 875,
+      "b": 238
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 860,
+      "y": 249,
+      "r": 860,
+      "b": 267
+     }
+    },
+    {
+     "cls": "seat p7   ",
+     "text": "6 ♠ 5 ♥ 🤖 电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 811,
+      "y": 325,
+      "r": 979,
+      "b": 456
+     }
+    },
+    {
+     "cls": "seat-cards",
+     "text": "6 ♠ 5 ♥",
+     "rect": {
+      "x": 864,
+      "y": 325,
+      "r": 926,
+      "b": 363
+     }
+    },
+    {
+     "cls": "seat-box",
+     "text": "🤖 电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 811,
+      "y": 367,
+      "r": 979,
+      "b": 434
+     }
+    },
+    {
+     "cls": "seat-info",
+     "text": "电脑 3 电脑 筹码 980",
+     "rect": {
+      "x": 860,
+      "y": 374,
+      "r": 909,
+      "b": 427
+     }
+    },
+    {
+     "cls": "seat-name",
+     "text": "电脑 3",
+     "rect": {
+      "x": 860,
+      "y": 374,
+      "r": 909,
+      "b": 390
+     }
+    },
+    {
+     "cls": "seat-roles",
+     "text": "电脑",
+     "rect": {
+      "x": 860,
+      "y": 391,
+      "r": 909,
+      "b": 410
+     }
+    },
+    {
+     "cls": "seat-chips ",
+     "text": "筹码 980",
+     "rect": {
+      "x": 860,
+      "y": 410,
+      "r": 909,
+      "b": 427
+     }
+    },
+    {
+     "cls": "seat-tags",
+     "text": "",
+     "rect": {
+      "x": 895,
+      "y": 438,
+      "r": 895,
+      "b": 456
+     }
+    }
+   ],
+   "cards": [
+    {
+     "cls": "card",
+     "text": "德州扑克 房主 g3r3_7ssv_own_mmmmmm · 9/9 人 第 1 手 · 本手结束 ",
+     "rect": {
+      "x": 999,
+      "y": 74,
+      "r": 1299,
+      "b": 258
+     }
+    },
+    {
+     "cls": "card",
+     "text": "本手结果 第 1 手 底池 180： 赢家 g3r3_7ssv_p3_mmmmmmm（顺子） g3r",
+     "rect": {
+      "x": 999,
+      "y": 272,
+      "r": 1299,
+      "b": 809
+     }
+    }
+   ],
+   "seatCardOverlaps": [],
+   "seatSeatOverlaps": [],
+   "sideTextOverflow": [],
+   "table": {
+    "cls": "pk-table-wrap",
+    "rect": {
+     "x": 67,
+     "y": 74,
+     "r": 979,
+     "b": 842
+    }
+   }
+  }
+ }
+}
