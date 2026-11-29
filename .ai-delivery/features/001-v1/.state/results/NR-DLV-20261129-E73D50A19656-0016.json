@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S9",
+  "result": "done",
+  "summary": "本批 AC-1～AC-16 全部实现（Fastify+Socket.IO+PostgreSQL 服务端、揭棋与德州扑克规则引擎、两个电脑对手、React 前端、Dockerfile，LF-001～LF-009 截图自查并按观感差距修正座位分布与底池显示）；实际运行：lint 与构建通过；单元测试 31 项全部通过（约 1 秒）；集成测试 13 项（真实 dev PostgreSQL）全部通过（约 6 秒）；本批新写的端到端用例 6 个在本机 localhost 全部通过（约 4 秒，首轮因本机旧服务进程托管旧静态文件全部超时，修正静态托管并重启后通过）；修复“进行中底池误分边池”的复现测试修改前 2 项失败、修改后通过；没有既有端到端用例需要运行，测试环境上的 functionalTests 与 H-1（测试机密是否注入服务容器）由平台在准备测试环境时执行与验证。",
+  "asks": [],
+  "outputs": [
+    "package.json",
+    "package-lock.json",
+    "Dockerfile",
+    "shared/types.ts",
+    "server",
+    "web",
+    "tests",
+    "e2e",
+    "playwright.config.ts",
+    ".ai-delivery/features/001-v1/reports/implementation.md",
+    ".ai-delivery/features/001-v1/reports/screenshots"
+  ]
+}
