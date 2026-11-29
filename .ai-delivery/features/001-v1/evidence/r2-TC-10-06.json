@@ -1,0 +1,54 @@
+{
+  "users": {
+    "A": "g3r2_qigk_vA",
+    "B": "g3r2_qigk_vB",
+    "room": "c0ba4fa5-47ce-4101-8431-5f8d57fc7758"
+  },
+  "disconnectShown": {
+    "ms": 7,
+    "status": "你执红方 轮到红方 对手已断线"
+  },
+  "A_afterLeave_text": "D\nDeonGame\nG\ng3r2_qigk_vA\n积分 1000\n筹码 1000\n将\ng3r2_qigk_vB\n黑方\n已断线\n楚 河\n汉 界\n将\n卒\n马\n帅\n帅\ng3r2_qigk_vA\n我\n红方\n联机对战 · 揭棋\n房主 g3r2_qigk_vA\n你执红方\n对局已结束\n已走 2 步 · 300 步判和\n上一步：黑方 a6 → a5，翻开为「卒」\n被吃棋子\n红方\n无\n黑方\n无\n规则提示\n暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后按真实身份走，相（象）、仕（士）可以过河。\n点选己方棋子，圆点标出可走位置。\n—\n对局作废\n\n原因：对方离开\n\n积分不变\n\n返回大厅",
+  "A_me": {
+    "id": 273,
+    "username": "g3r2_qigk_vA",
+    "xiangqiRating": 1000,
+    "chips": 1000,
+    "currentRoom": null,
+    "lastNotice": null
+  },
+  "B_urlAfterLogin": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/lobby",
+  "B_text_has_对方离开": true,
+  "B_text_head": "D\nDeonGame\nG\ng3r2_qigk_vB\n积分 1000\n筹码 1000\n游戏大厅\n上一局象棋对局已结束（对方离开房间），对局作废，积分不变。\nG\n用户名：g3r2_qigk_vB\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000\n玩法提示\n除将帅外棋子随机盖放，暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后的相（象）、仕（士）可以过河。\n胜 +10 分，负 −10 分（最低 0 分），和棋不变。\n帅\n中国象棋（盲棋）\n揭棋 · 联机 / 人机\n♠\n德州扑克\n无限注 · 2～9 人\n象棋房间\n创建象棋房间\n与电脑对战\n创建者\t人数\t状态\t操作\nGg3r2_8cs3_A\t2/2\t对局中\t加入\nGg3r1_hjfh_lst22\t2/2\t等待中\t加入\nGg3r1_u73_d3B4\t1/2\t等待中\t加入\nGg3r1_u73_d1A1\t2/2\t对局中\t加入\nGg3r1_u73_d2A2\t2/2\t等待中\t加入\nGg3r1_i31h_lA5\t2/2\t等待中\t加入\nGg3r1_i31h_mA3\t2/2\t等待中\t加入\nGg3r1_i31",
+  "B_alerts": [],
+  "B_statusRoles": [
+    "上一局象棋对局已结束（对方离开房间），对局作废，积分不变。"
+  ],
+  "net": [
+    {
+      "url": "/api/auth/login",
+      "status": 200,
+      "body": "{\"user\":{\"id\":274,\"username\":\"g3r2_qigk_vB\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}}"
+    },
+    {
+      "url": "/api/me",
+      "status": 200,
+      "body": "{\"id\":274,\"username\":\"g3r2_qigk_vB\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":{\"kind\":\"xiangqi_void_opponent_left\",\"roomId\":\"c0ba4fa5-47ce-4101-8431-5f8d57fc7758\"}}"
+    },
+    {
+      "url": "/api/me",
+      "status": 200,
+      "body": "{\"id\":274,\"username\":\"g3r2_qigk_vB\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}"
+    }
+  ],
+  "B_me_after": {
+    "id": 274,
+    "username": "g3r2_qigk_vB",
+    "xiangqiRating": 1000,
+    "chips": 1000,
+    "currentRoom": null,
+    "lastNotice": null
+  },
+  "B_newRoomUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/6dfd83f4-525d-4d80-b1cd-62df761136ab",
+  "B_newRoomStatus": "你执红方 等待对手加入"
+}

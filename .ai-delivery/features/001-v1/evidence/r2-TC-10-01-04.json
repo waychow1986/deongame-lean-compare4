@@ -1,0 +1,103 @@
+{
+  "timing": [
+    {
+      "label": "1 red reveal a3-a4",
+      "from": "a3",
+      "to": "a4",
+      "ms_incl_click": 206,
+      "watcherCell": "a4 红车",
+      "fromEmptyOnWatcher": true,
+      "watcherStatus": "你执黑方 轮到黑方"
+    },
+    {
+      "label": "2 black reveal a6-a5",
+      "from": "a6",
+      "to": "a5",
+      "ms_incl_click": 221,
+      "watcherCell": "a5 黑卒",
+      "fromEmptyOnWatcher": true,
+      "watcherStatus": "你执红方 轮到红方"
+    },
+    {
+      "label": "3 red b2 captures hidden b9",
+      "from": "b2",
+      "to": "b9",
+      "ms_incl_click": 204,
+      "watcherCell": "b9 红车",
+      "fromEmptyOnWatcher": true,
+      "watcherStatus": "你执黑方 轮到黑方"
+    },
+    {
+      "label": "4 black reveal c6-c5",
+      "from": "c6",
+      "to": "c5",
+      "ms_incl_click": 262,
+      "watcherCell": "c5 黑炮",
+      "fromEmptyOnWatcher": true,
+      "watcherStatus": "你执红方 轮到红方"
+    },
+    {
+      "label": "5 red g3-g4 (via API concurrent)",
+      "ms": 7,
+      "watcherCell": "g4 红仕"
+    },
+    {
+      "label": "6 black reveal e6-e5",
+      "from": "e6",
+      "to": "e5",
+      "ms_incl_click": 265,
+      "watcherCell": "e5 黑象",
+      "fromEmptyOnWatcher": true,
+      "watcherStatus": "你执红方 轮到红方"
+    }
+  ],
+  "users": {
+    "A": "g3r2_hrck_sA",
+    "B": "g3r2_hrck_sB",
+    "room": "b54e3646-1776-49a7-8a69-12cf16f73fed"
+  },
+  "offTurnUI": {
+    "a6": "a6 黑方暗子",
+    "a5": "a5 空",
+    "statusB": "你执黑方 轮到红方"
+  },
+  "offTurnAPI": {
+    "status": 409,
+    "body": {
+      "code": {
+        "code": "NOT_YOUR_TURN",
+        "message": "还没轮到你走"
+      }
+    }
+  },
+  "secondMoveA": {
+    "status": 409,
+    "body": {
+      "code": {
+        "code": "NOT_YOUR_TURN",
+        "message": "还没轮到你走"
+      }
+    }
+  },
+  "concurrent": [
+    200,
+    409
+  ],
+  "afterConcurrent": {},
+  "TC1003_disconnectShown": {
+    "ms": 4,
+    "status": "你执红方 轮到红方 对手已断线"
+  },
+  "TC1003_after60s": "你执红方 轮到红方 对手已断线",
+  "TC1003_i4_after_move": "i4 红兵",
+  "TC1003_status_after_move": "你执红方 轮到黑方 对手已断线",
+  "TC1004_url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/b54e3646-1776-49a7-8a69-12cf16f73fed",
+  "TC1004_status": "你执黑方 轮到黑方",
+  "TC1004_i4": "i4 红兵",
+  "TC1004_sync": {
+    "ms_incl_click": 202,
+    "cell": "g5 黑马"
+  },
+  "TC1004_A_status": "你执红方 轮到红方",
+  "TC1004_A_main_has_断线": false
+}

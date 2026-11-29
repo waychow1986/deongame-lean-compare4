@@ -1,0 +1,37 @@
+{
+  "users": {
+    "A": "g3r2_c05n_rA",
+    "B": "g3r2_c05n_rB",
+    "room": "3c3cec00-6df0-48c0-af40-70f671814b97"
+  },
+  "A_status_before": "你执红方 轮到红方 对手已断线",
+  "A_dialogText": "：黑方 a6 → a5，翻开为「士」\n被吃棋子\n红方\n无\n黑方\n无\n规则提示\n暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后按真实身份走，相（象）、仕（士）可以过河。\n点选己方棋子，圆点标出可走位置。\n负\n黑方胜\n\n原因：认输\n\n积分 -10\n\n返回大厅",
+  "A_me": {
+    "id": 277,
+    "username": "g3r2_c05n_rA",
+    "xiangqiRating": 990,
+    "chips": 1000,
+    "currentRoom": {
+      "id": "3c3cec00-6df0-48c0-af40-70f671814b97",
+      "game": "xiangqi",
+      "mode": "pvp",
+      "status": "finished"
+    },
+    "lastNotice": null
+  },
+  "B_url": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/3c3cec00-6df0-48c0-af40-70f671814b97",
+  "B_text": "D\nDeonGame\nG\ng3r2_c05n_rB\n积分 1010\n筹码 1000\n帅\ng3r2_c05n_rA\n红方\n楚 河\n汉 界\n帅\n相\n士\n将\n将\ng3r2_c05n_rB\n我\n黑方\n联机对战 · 揭棋\n房主 g3r2_c05n_rA\n你执黑方\n对局已结束\n已走 2 步 · 300 步判和\n上一步：黑方 a6 → a5，翻开为「士」\n被吃棋子\n红方\n无\n黑方\n无\n规则提示\n暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后按真实身份走，相（象）、仕（士）可以过河。\n点选己方棋子，圆点标出可走位置。\n胜\n黑方胜\n\n原因：认输\n\n积分 +10\n\n返回大厅",
+  "B_me": {
+    "id": 278,
+    "username": "g3r2_c05n_rB",
+    "xiangqiRating": 1010,
+    "chips": 1000,
+    "currentRoom": {
+      "id": "3c3cec00-6df0-48c0-af40-70f671814b97",
+      "game": "xiangqi",
+      "mode": "pvp",
+      "status": "finished"
+    },
+    "lastNotice": null
+  }
+}

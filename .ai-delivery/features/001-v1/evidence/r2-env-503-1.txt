@@ -1,0 +1,15 @@
+Sun Nov 29 06:17:36 UTC 2026
+GET https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login
+HTTP/2 503 
+content-length: 98
+content-type: text/plain
+date: Sun, 29 Nov 2026 06:17:36 GMT
+
+upstream connect error or disconnect/reset before headers. reset reason: remote connection failure
+GET /api/me
+HTTP/2 503 
+content-length: 98
+content-type: text/plain
+date: Sun, 29 Nov 2026 06:17:36 GMT
+
+upstream connect error or disconnect/reset before headers. reset reason: remote connection failure

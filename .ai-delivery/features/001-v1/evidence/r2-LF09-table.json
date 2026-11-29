@@ -1,0 +1,870 @@
+{
+  "names": [
+    "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+    "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+    "g3r2_5i3v_ownr15"
+  ],
+  "reg_g3r2_5i3v_owner_xxxxxxxxxxxxxxxx": 201,
+  "reg_g3r2_5i3v_player_yyyyyyyyyyyyyyy": 201,
+  "reg_g3r2_5i3v_ownr15": 201,
+  "lobbyScan": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1023,
+          19,
+          210,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "用户名：g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          227,
+          141,
+          198,
+          38
+        ]
+      }
+    ],
+    "badgeChecks": [],
+    "hScroll": false
+  },
+  "ownerAria": "  - status \"底池\": 底池 0\n    - heading \"德州扑克\" [level=1]\n    - status \"牌局状态\": 第 1 手 · 等待开始\n    - button \"开始下一手\"\n    - button \"添加电脑\"\n    - button \"离开房间\"\n      - heading \"本手结果\" [level=2]",
+  "scanWaiting_owner": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1023,
+          19,
+          210,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          582,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          187,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          862,
+          195,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          525,
+          616,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanWaiting_p32": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          862,
+          177,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1034,
+          19,
+          200,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          592,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          195,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          862,
+          211,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanWaiting_q15": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          177,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          862,
+          187,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1120,
+          19,
+          114,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          600,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          188,
+          211,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanHand1440_owner": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1023,
+          19,
+          210,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          581,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1068,
+          202,
+          236,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          174,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          862,
+          182,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          525,
+          614,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanHand1440_p32": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          862,
+          176,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "等待 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          667,
+          766,
+          330,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1068,
+          202,
+          236,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1034,
+          19,
+          200,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          579,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          182,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          862,
+          209,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanHand1440_q15": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          176,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "等待 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          667,
+          766,
+          330,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1068,
+          202,
+          236,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          862,
+          174,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1120,
+          19,
+          114,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          587,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          188,
+          209,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanHand1366_owner": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          949,
+          19,
+          210,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          488,
+          581,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1018,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1031,
+          202,
+          236,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          151,
+          174,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          825,
+          182,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          488,
+          614,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanHand1366_p32": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          825,
+          176,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "等待 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          630,
+          766,
+          330,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1018,
+          119,
+          262,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1031,
+          202,
+          236,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          960,
+          19,
+          200,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          488,
+          579,
+          108,
+          33
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          151,
+          182,
+          106,
+          16
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          825,
+          209,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "scanHand390_p32": {
+    "ellipsisTruncated": [
+      {
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "cls": "topbar-name"
+      }
+    ],
+    "nameChecks": [
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          277,
+          152,
+          90,
+          45
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "等待 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          33,
+          767,
+          324,
+          42
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "房主 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx · 3/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          33,
+          889,
+          324,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "text": "轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          46,
+          954,
+          252,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": true,
+        "clipped": null,
+        "rect": [
+          198,
+          19,
+          180,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "text": "g3r2_5i3v_player_yyyyyyyyyyyyyyy",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          150,
+          503,
+          90,
+          30
+        ]
+      },
+      {
+        "name": "g3r2_5i3v_ownr15",
+        "text": "g3r2_5i3v_ownr15",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          23,
+          158,
+          90,
+          30
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          277,
+          198,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "ownerAriaHand": "  - status \"底池\": 底池 30\n  - button \"弃牌\"\n  - button \"跟注 20\"\n  - spinbutton \"加注到\": \"40\"\n  - button \"加注\"\n  - button \"全下\"\n    - heading \"德州扑克\" [level=1]\n    - status \"牌局状态\": 第 1 手 · 翻牌前 ·轮到 g3r2_5i3v_owner_xxxxxxxxxxxxxxxx\n    - button \"离开房间\"\n      - heading \"本手结果\" [level=2]"
+}

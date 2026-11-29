@@ -8,8 +8,9 @@
 
 ## 进度
 
-- 已验：全部 72 个场景（TC-01-01～TC-16-05、TC-LF-01、TC-LF-09）
-- 剩余：无
+- 当前轮次：第 2 轮（recheck：AC-10、LF-009）
+- 已验（第 2 轮）：AC-10（TC-10-01～TC-10-06）、LF-009（TC-LF-09）
+- 剩余（第 2 轮）：无
 - 下一步：提交结果信封（done）
 
 ## 判定条目清单
@@ -253,3 +254,55 @@ AC-3 汇总：达标（TC-LF-09 的不达标归在观感检查点 LF-009，不�
 - 结果信封（按验收标准与观感检查点）：AC-1～AC-9、AC-11～AC-16 达标（15 条）；AC-10 不达标（产品缺陷，TC-10-06 第 2 项）；LF-001～LF-008 达标（8 条）；LF-009 不达标（产品缺陷）。合计达标 23、不达标 2、无法验证 0。
 - 测试缺口：AC-1 的日志部分（见上，note 中写明，交 G4 确认）。
 - 清理：测试数据未删除（规则允许）；随机种子已设回 null（`evidence/pk-TC-14-10.json`、`evidence/TC-11-04.json` 结束时执行）。
+
+
+---
+
+# 第 2 轮（G3 recheck）
+
+- 候选：`7412ed41f3d5b4201e9babb5ed94333fb0e3a432`；测试环境同上。
+- 本轮只重验 recheck 中的两条：AC-10（上一轮不达标，TC-10-06 第 2 项）、LF-009（上一轮不达标）。其余验收标准与观感检查点沿用第 1 轮结论，不重做。
+- AC-10 的全部场景（TC-10-01～TC-10-06）本轮都重新亲手执行（修复改动了登录返回，涉及重新登录的 TC-10-04、TC-10-05 一并重验）。测试用户名前缀 `g3r2_`，每个场景用独立账号。临时脚本在仓库外 `/tmp/qa`，不保留。
+- 实现报告“S13 缺陷修复”一节已读：两项修复，均无新的“实现中自定的事项”与“冒烟用例更新”。
+
+## 第 2 轮 · AC-10（高风险，界面亲手验证）
+
+| 编号 | 考什么 | 结论 | 证据与看到的现象 |
+|---|---|---|---|
+| TC-10-01 | 走子 5 秒内同步 | 达标 | 两个上下文不刷新，界面点击交替 6 步（a3→a4 翻开“车”、a6→a5 翻开“卒”、b2→b9 翻开“车”并吃黑暗子“士”、c6→c5、g3→g4、e6→e5）：对方画面目标点位更新用时 204～265 毫秒（含点击），原点位变空、轮到哪方同时更新；被吃棋子区出现亮明的“士”（`evidence/r2-TC-10-01-04.json` 的 `timing`；`evidence/r2-TC-10-01-a-B-after-a3a4.png`、`evidence/r2-TC-10-01-b-B-after-capture.png` 看右侧“被吃棋子 · 黑方 士”与“上一步：红方 b2→b9，翻开为「车」，吃掉「士」”、`evidence/r2-TC-10-01-c-A-final.png`、`evidence/r2-TC-10-01-d-B-final.png`）。 |
+| TC-10-02 | 不轮到不能走；重复提交只走一次；等待中不能走 | 达标 | ① 轮到红方时 B 在界面点 a6→a5：a6 仍为暗子、a5 仍空，状态“轮到红方”（`evidence/r2-TC-10-02-a-B-offturn-ui.png`）；接口再试 409 `NOT_YOUR_TURN`。② A 走 a3→a4 后立即再走 409 `NOT_YOUR_TURN`。③ A 并发两次 g3→g4：一个 200、一个 409；之后步数按一步计（第 7 步后画面“已走 7 步”，7 = 6 次界面走子 + 1 次并发走子），见 `evidence/r2-TC-10-03-b-A-moved-during-disconnect.png`（`evidence/r2-TC-10-01-04.json` 的 `offTurnUI`、`offTurnAPI`、`secondMoveA`、`concurrent`）。④ C 在自己等待中的房间界面点 a3→a4：棋盘不变、状态“等待对手加入”；接口 409 `GAME_NOT_ACTIVE`，房间仍 `waiting`（`evidence/r2-TC-10-02-b-C-waiting-room-move.png`、`evidence/r2-TC-10-02-c.json`）。 |
+| TC-10-03 | 断线显示与对局保留（LF-008） | 达标 | B 关闭上下文后 A 的“对局状态”约 1 秒内显示“对手已断线”，B 名旁有“已断线”标识（`evidence/r2-TC-10-03-a-A-opponent-disconnected.png`）；观察 60 秒（测试自选，W-4 以内）后仍为“轮到红方 · 对手已断线”，未自动结束；A 在界面走 i3→i4 被接受，翻开“兵”，状态转为“轮到黑方”（`evidence/r2-TC-10-03-b-A-moved-during-disconnect.png`；`evidence/r2-TC-10-01-04.json` 的 `TC1003_*`）。 |
+| TC-10-04 | 断线方重新登录回到对局 | 达标 | B 在新上下文登录后直接进入原房间，“你执黑方 · 轮到黑方”，“上一步：红方 i3→i4，翻开为「兵」”（断线期间 A 的那步）（`evidence/r2-TC-10-04-a-B-back-in-game.png`）；B 走 g6→g5 后 A 202 毫秒内看到，A 的状态变为“轮到红方”、“已断线”字样消失（`evidence/r2-TC-10-04-b-A-sees-B-move.png`；json `TC1004_*`）。 |
+| TC-10-05 | 对手断线时等待方认输 | 达标 | A 画面显示对手已断线后点“认输”，弹窗“负 · 黑方胜 · 原因：认输 · 积分 -10”（`evidence/r2-TC-10-05-a-A-resigned.png`）；接口 A 积分 990；B 新上下文登录后回到该房间，弹窗“胜 · 黑方胜 · 原因：认输 · 积分 +10”，顶栏积分 1010（`evidence/r2-TC-10-05-b-B-after-relogin.png`、`evidence/r2-TC-10-05.json`）。 |
+| TC-10-06 | 对手断线时等待方离开：作废 | 达标 | ① A 画面显示“对手已断线”后点“离开房间”，弹窗“对局作废 · 原因：对方离开 · 积分不变”，A 积分 1000（`evidence/r2-TC-10-06-a-A-sees-disconnected.png`、`evidence/r2-TC-10-06-b-A-left-void.png`）。② B 新上下文登录后落在大厅（不回到旧对局），大厅标题下方提示条“上一局象棋对局已结束（对方离开房间），对局作废，积分不变。”，登录后立即与 2 秒后截图都可见；B 积分 1000（`evidence/r2-TC-10-06-c-B-relogin-immediate.png`、`evidence/r2-TC-10-06-d-B-relogin-after2s.png`）。网络：登录返回 `lastNotice:null`，进入大厅的第一次 `/api/me` 返回 `lastNotice:{kind:"xiangqi_void_opponent_left"}`，之后的 `/api/me` 为 null（一次性）（`evidence/r2-TC-10-06.json` 的 `net`，会话 Cookie 未记录）。③ B 点“创建象棋房间”成功进入新房间“等待对手加入”（`evidence/r2-TC-10-06-e-B-new-room.png`）。 |
+
+AC-10 第 2 轮汇总：**达标**（6 个场景全部达标；上一轮不达标的 TC-10-06 第 2 项已修复）。
+
+## 第 2 轮 · 测试环境中断（记录）
+
+- 约 06:11Z～06:20Z 测试环境所有请求返回 503 “upstream connect error or disconnect/reset before headers. reset reason: remote connection failure”（`evidence/r2-env-503-1.txt`、轮询记录 `evidence/r2-env-503-poll.txt`），06:20:01Z 恢复 200；恢复后此前创建的账号与积分仍在。中断发生在 TC-10-02 第 4 项执行完之后、LF-009 开始之前，未影响任何已判条目；原因不推断，供技术负责人参考。
+
+## 第 2 轮 · LF-009（TC-LF-09，按 G2 I7；风险低，本轮逐页亲手检查，未抽查）
+
+| 编号 | 考什么 | 结论 | 证据与看到的现象 |
+|---|---|---|---|
+| TC-LF-09（LF-009） | 整体像正式产品 | **不达标** | **上一轮的问题已修复**：3 人牌桌（房主用户名 32 字符、另一人 32 字符、一人 16 字符）在 1440 与 1366 下，座位用户名完整换行显示、无省略号，“房主”标识在每个视角都可见；顶栏 32 字符用户名完整显示（`evidence/r2-LF09-c-table-hand-1440-p32.png`、`evidence/r2-LF09-d-table-hand-1366-owner.png`、`evidence/r2-LF09-b-table-waiting-1440-owner.png`；页面数据检查 `evidence/r2-LF09-table.json`：无 text-overflow 省略、无被裁剪的名字与标识）。**但第 ④ 条“文字与控件没有相互重叠或被截断”仍不满足，新看到两处：** ① 9 人满座牌桌（6 名真人 + 3 名电脑），一手牌结束、右侧“本手结果”面板展开后，右侧中部座位“电脑 3”的座位框压在“本手结果”面板的左边框上（用户名为普通长度 13 字符时即出现）：1440（`evidence/r2-LF09-m-9seat-result-1440-p1.png`，放大见 `evidence/r2-LF09-n-1440-result-zoom-seat-panel.png`）、1366（`evidence/r2-LF09-m-9seat-result-1366-p1.png`，放大见 `evidence/r2-LF09-o-1366-result-zoom-seat-panel.png`）；一手进行中两者的角已相接（`evidence/r2-LF09-j-9seat-short-hand-1440-p1.png`、`evidence/r2-LF09-l-1440-short-zoom-seat-panel.png`）。② 9 人满座且用户名为 32 字符（上限内）时，右侧信息卡中的“轮到 g3r2_1pj1_p3_mmm…”超出状态框与卡片右边界，“房主 g3r2_1pj1_own_mmm…”也伸出卡片右边；同时“电脑 3”座位框压在“本手结果”卡片左边（1440：`evidence/r2-LF09-g-9seat-hand-1440-p1.png`，放大见 `evidence/r2-LF09-i-1440-p1-zoom-right.png`；1366：`evidence/r2-LF09-g-9seat-hand-1366-owner.png` 中“电脑 2”座位压到卡片左边、“轮到…”伸出卡片；页面数据 `evidence/r2-LF09-9seat.json` 中该元素 `overflowing:true`）。其余三条迹象满足：登录页、大厅、象棋棋盘、结果弹窗、牌桌样式统一，棋盘与牌桌为图形，无调试信息/原始数据/占位/乱码（`evidence/r2-LF09-p-login-1440.png`、`evidence/r2-LF09-q-lobby-1440.png`、`evidence/r2-LF09-r-aiboard-1440.png`、`evidence/r2-LF09-s-ai-result-1440.png`、`evidence/r2-TC-10-06-d-B-relogin-after2s.png`）。整体判定：不像空壳，具备同类产品主要元素。因第 ④ 条不满足，按 G2 I7 判不达标。归类：产品缺陷。 |
+
+390 宽度（手机不专门适配，Q4/I4，不计入本条判定，仅记录）：登录、大厅无横向滚动（`evidence/r2-LF09-p-login-390.png`、`evidence/r2-LF09-q-lobby-390.png`）；9 人牌桌在 390 下座位框彼此重叠、压住公共牌区（`evidence/r2-LF09-k-9seat-short-390-p1.png`、`evidence/r2-LF09-h-9seat-hand-390-p1.png`）；3 人桌座位不重叠，顶栏长用户名在窄屏按实现报告所述以省略号截断（`evidence/r2-LF09-e-table-hand-390-p32.png`）。
+
+观察（不判定）：象棋棋盘上位于河界两岸的棋子会部分遮住“楚 河 / 汉 界”装饰字（`evidence/r2-TC-10-04-b-A-sees-B-move.png`），属于棋盘装饰而非信息文字或控件，本轮不据此判定；第 1 轮的棋盘同样如此。
+
+## 第 2 轮 · 未申报的自定事项
+
+本轮重验中没有看到新的未申报自定事项（S13 修复两项都对应已申报的缺陷）。第 1 轮记录的一项（已结束房间在列表中按“等待中”列出）本轮仍可见（`evidence/r2-TC-10-06-d-B-relogin-after2s.png` 中多行“2/2 等待中”），沿用第 1 轮的记录。
+
+## 第 2 轮 · 冒烟
+
+- 候选：不挑，理由同第 1 轮（`functionalTests` 只有一条运行整套端到端用例的命令，没有能单独运行的短用例命令）。
+- 实现报告“冒烟用例更新”：S13 一节写“无”，批次 1 两节也为“无”，无需确认。
+
+## 第 2 轮 · 汇总
+
+- 重验 2 条：AC-10 **达标**（TC-10-01～06 全部达标）；LF-009 **不达标**（产品缺陷：9 人牌桌座位框与右侧面板重叠；32 字符用户名在右侧信息卡越界）。
+- 沿用第 1 轮：AC-1～AC-9、AC-11～AC-16 达标；LF-001～LF-008 达标。
+- 合计（结果信封）：达标 24、不达标 1（LF-009）、无法验证 0。测试缺口说明沿用第 1 轮（AC-1 日志部分，写在 AC-1 的 note 中交 G4 确认）。

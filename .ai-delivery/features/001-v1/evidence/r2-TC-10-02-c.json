@@ -1,0 +1,19 @@
+{
+  "user": "g3r2_9o1k_wC",
+  "room": "db96cb26-5a87-48f0-9783-f3f687005a97",
+  "ui": {
+    "a3": "a3 红方暗子",
+    "a4": "a4 空",
+    "status": "你执红方 等待对手加入"
+  },
+  "api": {
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "GAME_NOT_ACTIVE",
+        "message": "对局未开始或已结束"
+      }
+    }
+  },
+  "roomStatus": "waiting"
+}

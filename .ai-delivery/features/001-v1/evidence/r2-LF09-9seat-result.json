@@ -1,0 +1,20 @@
+{
+  "names": [
+    "g3r2_nuig_own",
+    "g3r2_nuig_p1",
+    "g3r2_nuig_p2",
+    "g3r2_nuig_p3",
+    "g3r2_nuig_p4",
+    "g3r2_nuig_p5"
+  ],
+  "room": "90f334d2-afd8-41a7-b280-d2eb05298455",
+  "actions": [
+    "g3r2_nuig_p3 fold",
+    "g3r2_nuig_p4 fold",
+    "g3r2_nuig_p5 fold",
+    "g3r2_nuig_own fold",
+    "g3r2_nuig_p1 fold",
+    "g3r2_nuig_p2 fold"
+  ],
+  "finalStatus": "第 1 手 · 本手结束"
+}
