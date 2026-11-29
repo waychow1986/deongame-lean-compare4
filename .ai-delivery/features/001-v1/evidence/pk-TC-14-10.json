@@ -1,0 +1,95 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "seed 4242: bot action sequence identical before showdown",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  },
+  {
+   "seed": 4242,
+   "runs": [
+    {
+     "swap": false,
+     "myHole": [
+      "2h",
+      "3s"
+     ],
+     "seq": [
+      "[\"preflop\",[],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"flop\",[\"3d\",\"3c\",\"4s\"],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,20,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"river\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,40,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"river\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,40,\"active\"],[1,60,\"active\"],[2,60,\"active\"]]]",
+      "[\"settled\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,0,\"active\"],[1,0,\"active\"],[2,0,\"active\"]]]"
+     ],
+     "botActionsVisible": 7
+    },
+    {
+     "swap": true,
+     "myHole": [
+      "Ad",
+      "Ac"
+     ],
+     "seq": [
+      "[\"preflop\",[],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"flop\",[\"3d\",\"3c\",\"4s\"],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,20,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"river\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,40,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"river\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,40,\"active\"],[1,60,\"active\"],[2,60,\"active\"]]]",
+      "[\"settled\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,0,\"active\"],[1,0,\"active\"],[2,0,\"active\"]]]"
+     ],
+     "botActionsVisible": 7
+    }
+   ]
+  },
+  {
+   "check": "seed 777: bot action sequence identical before showdown",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  },
+  {
+   "seed": 777,
+   "runs": [
+    {
+     "swap": false,
+     "myHole": [
+      "2h",
+      "3s"
+     ],
+     "seq": [
+      "[\"preflop\",[],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"flop\",[\"3d\",\"3c\",\"4s\"],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"flop\",[\"3d\",\"3c\",\"4s\"],[[0,20,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,40,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,40,\"active\"],[1,60,\"active\"],[2,60,\"active\"]]]",
+      "[\"river\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,60,\"active\"],[1,60,\"active\"],[2,60,\"active\"]]]",
+      "[\"settled\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,0,\"active\"],[1,0,\"active\"],[2,0,\"active\"]]]"
+     ],
+     "botActionsVisible": 7
+    },
+    {
+     "swap": true,
+     "myHole": [
+      "Ad",
+      "Ac"
+     ],
+     "seq": [
+      "[\"preflop\",[],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"flop\",[\"3d\",\"3c\",\"4s\"],[[0,20,\"active\"],[1,20,\"active\"],[2,20,\"active\"]]]",
+      "[\"flop\",[\"3d\",\"3c\",\"4s\"],[[0,20,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,40,\"active\"],[1,40,\"active\"],[2,40,\"active\"]]]",
+      "[\"turn\",[\"3d\",\"3c\",\"4s\",\"4h\"],[[0,40,\"active\"],[1,60,\"active\"],[2,60,\"active\"]]]",
+      "[\"river\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,60,\"active\"],[1,60,\"active\"],[2,60,\"active\"]]]",
+      "[\"settled\",[\"3d\",\"3c\",\"4s\",\"4h\",\"4d\"],[[0,0,\"active\"],[1,0,\"active\"],[2,0,\"active\"]]]"
+     ],
+     "botActionsVisible": 7
+    }
+   ]
+  }
+ ]
+}

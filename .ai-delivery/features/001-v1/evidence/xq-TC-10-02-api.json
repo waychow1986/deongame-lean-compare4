@@ -1,0 +1,93 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "black moves on red turn",
+   "got": [
+    409,
+    "NOT_YOUR_TURN",
+    true
+   ],
+   "expected": [
+    409,
+    "NOT_YOUR_TURN",
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "move": "red a3->a4",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "cannon",
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "red second move",
+   "got": [
+    409,
+    "NOT_YOUR_TURN"
+   ],
+   "expected": [
+    409,
+    "NOT_YOUR_TURN"
+   ],
+   "PASS": true
+  },
+  {
+   "move": "black a6->a5",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "elephant",
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 2,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "double submit: ply/turn",
+   "got": [
+    "200,409",
+    3,
+    "black"
+   ],
+   "expected": [
+    "200,409",
+    3,
+    "black"
+   ],
+   "PASS": true
+  },
+  {
+   "doubleCodes": [
+    200,
+    null,
+    409,
+    "NOT_YOUR_TURN"
+   ]
+  },
+  {
+   "check": "waiting room move",
+   "got": [
+    409,
+    "GAME_NOT_ACTIVE",
+    "waiting",
+    0
+   ],
+   "expected": [
+    409,
+    "GAME_NOT_ACTIVE",
+    "waiting",
+    0
+   ],
+   "PASS": true
+  }
+ ]
+}

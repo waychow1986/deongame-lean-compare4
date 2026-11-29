@@ -1,0 +1,88 @@
+{
+ "pass": false,
+ "log": [
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "allin",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "check": "hand1 A,B",
+   "got": [
+    2000,
+    -700
+   ],
+   "expected": [
+    2000,
+    -700
+   ],
+   "PASS": true
+  },
+  {
+   "check": "hand1 B committed 1000",
+   "got": 0,
+   "expected": 1000,
+   "PASS": false
+  },
+  {
+   "check": "hand2 B dealt & active",
+   "got": [
+    2,
+    "active"
+   ],
+   "expected": [
+    2,
+    "active"
+   ],
+   "PASS": true
+  },
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "allin",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "check": "hand(call then allin) B delta -1000, A +1000",
+   "got": [
+    1000,
+    -1000,
+    true
+   ],
+   "expected": [
+    1000,
+    -1000,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "BafterHand2": -1690
+  },
+  {
+   "check": "balance 0: dealt & options",
+   "got": [
+    2,
+    "active"
+   ],
+   "expected": [
+    2,
+    "active"
+   ],
+   "PASS": true
+  }
+ ]
+}

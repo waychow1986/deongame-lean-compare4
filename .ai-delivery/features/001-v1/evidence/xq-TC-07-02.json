@@ -1,0 +1,142 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "move": "red b2->b4",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "rook",
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d9->d8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red b4->c5",
+   "expect": "reject",
+   "got": "rejected 422 ILLEGAL_MOVE",
+   "stateUnchanged": true,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red b4->b7",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": "cannon",
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d8->d9",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red b0->c2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "cannon",
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d9->d8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red c2->e1",
+   "expect": "reject",
+   "got": "rejected 422 ILLEGAL_MOVE",
+   "stateUnchanged": true,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red c2->e2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d8->d9",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red a0->a1",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "horse",
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d9->d8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red a1->a2",
+   "expect": "reject",
+   "got": "rejected 422 ILLEGAL_MOVE",
+   "stateUnchanged": true,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red a1->b3",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  }
+ ]
+}

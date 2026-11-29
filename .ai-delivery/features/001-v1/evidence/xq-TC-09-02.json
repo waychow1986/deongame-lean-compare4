@@ -1,0 +1,74 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "move": "red e1->e2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "finished",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": {
+    "outcome": "red_win",
+    "reason": "stalemate",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "result",
+   "got": {
+    "outcome": "red_win",
+    "reason": "stalemate",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "expected": {
+    "outcome": "red_win",
+    "reason": "stalemate",
+    "ratingChanges": {
+     "red": 10,
+     "black": -10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "move": "red e1->e2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "control status",
+   "got": "playing",
+   "expected": "playing",
+   "PASS": true
+  },
+  {
+   "move": "black d9->d8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 2,
+   "result": null,
+   "PASS": true
+  }
+ ]
+}

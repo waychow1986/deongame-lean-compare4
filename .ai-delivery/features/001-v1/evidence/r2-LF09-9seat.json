@@ -1,0 +1,2548 @@
+{
+  "names": [
+    "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+    "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+    "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+    "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+    "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+    "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm"
+  ],
+  "room": "149a9fbb-f51c-43f3-93f6-f4cd738fdae1",
+  "botClicks": [
+    201,
+    201,
+    201
+  ],
+  "scan_1440_owner": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          926,
+          19,
+          307,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          572,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/9 人",
+        "overflowing": true,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          54
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          224,
+          528,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          124,
+          355,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          179,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          552,
+          766,
+          445,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1068,
+          220,
+          311,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          397,
+          130,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          653,
+          130,
+          108,
+          49
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          525,
+          622,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          862,
+          202,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          926,
+          391,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          826,
+          564,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "overlap_1440_owner": {
+    "rects": [
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          0,
+          0,
+          1440,
+          900
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          476,
+          565,
+          644,
+          665
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          175,
+          521,
+          343,
+          600
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          75,
+          348,
+          243,
+          428
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          139,
+          172,
+          307,
+          252
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          348,
+          123,
+          516,
+          203
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          604,
+          123,
+          772,
+          203
+        ]
+      },
+      {
+        "t": "电脑 1",
+        "r": [
+          813,
+          178,
+          981,
+          245
+        ]
+      },
+      {
+        "t": "电脑 2",
+        "r": [
+          877,
+          367,
+          1045,
+          434
+        ]
+      },
+      {
+        "t": "电脑 3",
+        "r": [
+          777,
+          540,
+          945,
+          607
+        ]
+      },
+      {
+        "t": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "r": [
+          104,
+          710,
+          1016,
+          842
+        ]
+      },
+      {
+        "t": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "r": [
+          1036,
+          74,
+          1336,
+          336
+        ]
+      },
+      {
+        "t": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          1055,
+          185,
+          1317,
+          267
+        ]
+      }
+    ],
+    "ov": [
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          476,
+          565,
+          644,
+          665
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          175,
+          521,
+          343,
+          600
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          75,
+          348,
+          243,
+          428
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          139,
+          172,
+          307,
+          252
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          348,
+          123,
+          516,
+          203
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          604,
+          123,
+          772,
+          203
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "电脑 1",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          813,
+          178,
+          981,
+          245
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "电脑 2",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          877,
+          367,
+          1045,
+          434
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "电脑 3",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          777,
+          540,
+          945,
+          607
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          104,
+          710,
+          1016,
+          842
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          1036,
+          74,
+          1336,
+          336
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          1055,
+          185,
+          1317,
+          267
+        ]
+      ],
+      [
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          1036,
+          74,
+          1336,
+          336
+        ],
+        [
+          1055,
+          185,
+          1317,
+          267
+        ]
+      ]
+    ]
+  },
+  "scan_1440_p1": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          826,
+          529,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/9 人",
+        "overflowing": true,
+        "clipped": null,
+        "rect": [
+          1055,
+          119,
+          262,
+          54
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          923,
+          19,
+          311,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          525,
+          571,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          224,
+          528,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          124,
+          368,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          552,
+          766,
+          445,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1068,
+          220,
+          311,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          188,
+          179,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          397,
+          130,
+          108,
+          49
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          826,
+          579,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          653,
+          154,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          862,
+          202,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          926,
+          391,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "overlap_1440_p1": {
+    "rects": [
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          0,
+          0,
+          1440,
+          900
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          777,
+          522,
+          945,
+          622
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          476,
+          564,
+          644,
+          644
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          175,
+          521,
+          343,
+          600
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          75,
+          361,
+          243,
+          441
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          139,
+          172,
+          307,
+          252
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          348,
+          123,
+          516,
+          203
+        ]
+      },
+      {
+        "t": "电脑 1",
+        "r": [
+          604,
+          130,
+          772,
+          197
+        ]
+      },
+      {
+        "t": "电脑 2",
+        "r": [
+          813,
+          178,
+          981,
+          245
+        ]
+      },
+      {
+        "t": "电脑 3",
+        "r": [
+          877,
+          367,
+          1045,
+          434
+        ]
+      },
+      {
+        "t": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "r": [
+          104,
+          710,
+          1016,
+          842
+        ]
+      },
+      {
+        "t": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "r": [
+          1036,
+          74,
+          1336,
+          336
+        ]
+      },
+      {
+        "t": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          1055,
+          185,
+          1317,
+          267
+        ]
+      }
+    ],
+    "ov": [
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          777,
+          522,
+          945,
+          622
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          476,
+          564,
+          644,
+          644
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          175,
+          521,
+          343,
+          600
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          75,
+          361,
+          243,
+          441
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          139,
+          172,
+          307,
+          252
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          348,
+          123,
+          516,
+          203
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 1",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          604,
+          130,
+          772,
+          197
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 2",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          813,
+          178,
+          981,
+          245
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 3",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          877,
+          367,
+          1045,
+          434
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          104,
+          710,
+          1016,
+          842
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          1036,
+          74,
+          1336,
+          336
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1440,
+          900
+        ],
+        [
+          1055,
+          185,
+          1317,
+          267
+        ]
+      ],
+      [
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          1036,
+          74,
+          1336,
+          336
+        ],
+        [
+          1055,
+          185,
+          1317,
+          267
+        ]
+      ]
+    ]
+  },
+  "scan_1366_owner": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          852,
+          19,
+          307,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          488,
+          572,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/9 人",
+        "overflowing": true,
+        "clipped": null,
+        "rect": [
+          1018,
+          119,
+          262,
+          54
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          187,
+          528,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          87,
+          355,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          151,
+          179,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          515,
+          766,
+          445,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1031,
+          220,
+          311,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          360,
+          130,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          616,
+          130,
+          108,
+          49
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          488,
+          622,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          825,
+          202,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          889,
+          391,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          789,
+          564,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "overlap_1366_owner": {
+    "rects": [
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          0,
+          0,
+          1366,
+          860
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          439,
+          565,
+          607,
+          665
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          138,
+          521,
+          306,
+          600
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          38,
+          348,
+          206,
+          428
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          102,
+          172,
+          270,
+          252
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          311,
+          123,
+          479,
+          203
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          567,
+          123,
+          735,
+          203
+        ]
+      },
+      {
+        "t": "电脑 1",
+        "r": [
+          776,
+          178,
+          944,
+          245
+        ]
+      },
+      {
+        "t": "电脑 2",
+        "r": [
+          840,
+          367,
+          1008,
+          434
+        ]
+      },
+      {
+        "t": "电脑 3",
+        "r": [
+          740,
+          540,
+          908,
+          607
+        ]
+      },
+      {
+        "t": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "r": [
+          67,
+          710,
+          979,
+          842
+        ]
+      },
+      {
+        "t": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "r": [
+          999,
+          74,
+          1299,
+          336
+        ]
+      },
+      {
+        "t": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          1018,
+          185,
+          1280,
+          267
+        ]
+      }
+    ],
+    "ov": [
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          439,
+          565,
+          607,
+          665
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          138,
+          521,
+          306,
+          600
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          38,
+          348,
+          206,
+          428
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          102,
+          172,
+          270,
+          252
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          311,
+          123,
+          479,
+          203
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          567,
+          123,
+          735,
+          203
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "电脑 1",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          776,
+          178,
+          944,
+          245
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "电脑 2",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          840,
+          367,
+          1008,
+          434
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "电脑 3",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          740,
+          540,
+          908,
+          607
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          67,
+          710,
+          979,
+          842
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          999,
+          74,
+          1299,
+          336
+        ]
+      ],
+      [
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          1018,
+          185,
+          1280,
+          267
+        ]
+      ],
+      [
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          999,
+          74,
+          1299,
+          336
+        ],
+        [
+          1018,
+          185,
+          1280,
+          267
+        ]
+      ]
+    ]
+  },
+  "scan_1366_p1": {
+    "ellipsisTruncated": [],
+    "nameChecks": [
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          789,
+          529,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/9 人",
+        "overflowing": true,
+        "clipped": null,
+        "rect": [
+          1018,
+          119,
+          262,
+          54
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          849,
+          19,
+          311,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          488,
+          571,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          187,
+          528,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          87,
+          368,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          515,
+          766,
+          445,
+          21
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          1031,
+          220,
+          311,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          151,
+          179,
+          108,
+          49
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          360,
+          130,
+          108,
+          49
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          789,
+          579,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          616,
+          154,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          825,
+          202,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          889,
+          391,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "overlap_1366_p1": {
+    "rects": [
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          0,
+          0,
+          1366,
+          860
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          740,
+          522,
+          908,
+          622
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          439,
+          564,
+          607,
+          644
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          138,
+          521,
+          306,
+          600
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          38,
+          361,
+          206,
+          441
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          102,
+          172,
+          270,
+          252
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          311,
+          123,
+          479,
+          203
+        ]
+      },
+      {
+        "t": "电脑 1",
+        "r": [
+          567,
+          130,
+          735,
+          197
+        ]
+      },
+      {
+        "t": "电脑 2",
+        "r": [
+          776,
+          178,
+          944,
+          245
+        ]
+      },
+      {
+        "t": "电脑 3",
+        "r": [
+          840,
+          367,
+          1008,
+          434
+        ]
+      },
+      {
+        "t": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "r": [
+          67,
+          710,
+          979,
+          842
+        ]
+      },
+      {
+        "t": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "r": [
+          999,
+          74,
+          1299,
+          336
+        ]
+      },
+      {
+        "t": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          1018,
+          185,
+          1280,
+          267
+        ]
+      }
+    ],
+    "ov": [
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          740,
+          522,
+          908,
+          622
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          439,
+          564,
+          607,
+          644
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          138,
+          521,
+          306,
+          600
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          38,
+          361,
+          206,
+          441
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          102,
+          172,
+          270,
+          252
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          311,
+          123,
+          479,
+          203
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 1",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          567,
+          130,
+          735,
+          197
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 2",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          776,
+          178,
+          944,
+          245
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 3",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          840,
+          367,
+          1008,
+          434
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          67,
+          710,
+          979,
+          842
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          999,
+          74,
+          1299,
+          336
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          1366,
+          860
+        ],
+        [
+          1018,
+          185,
+          1280,
+          267
+        ]
+      ],
+      [
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          999,
+          74,
+          1299,
+          336
+        ],
+        [
+          1018,
+          185,
+          1280,
+          267
+        ]
+      ]
+    ]
+  },
+  "scan_390": {
+    "ellipsisTruncated": [
+      {
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "cls": "topbar-name"
+      }
+    ],
+    "nameChecks": [
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          287,
+          460,
+          90,
+          45
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "text": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/9 人",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          33,
+          910,
+          337,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": true,
+        "clipped": null,
+        "rect": [
+          198,
+          19,
+          180,
+          18
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          156,
+          495,
+          90,
+          45
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          25,
+          458,
+          90,
+          45
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          25,
+          324,
+          90,
+          45
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          15,
+          767,
+          355,
+          63
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "text": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          46,
+          993,
+          311,
+          36
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          25,
+          163,
+          90,
+          45
+        ]
+      },
+      {
+        "name": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "text": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "overflowing": false,
+        "clipped": null,
+        "rect": [
+          89,
+          122,
+          90,
+          45
+        ]
+      }
+    ],
+    "badgeChecks": [
+      {
+        "text": "房主",
+        "clipped": null,
+        "rect": [
+          287,
+          506,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          224,
+          143,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          287,
+          184,
+          34,
+          19
+        ]
+      },
+      {
+        "text": "电脑",
+        "clipped": null,
+        "rect": [
+          287,
+          345,
+          34,
+          19
+        ]
+      }
+    ],
+    "hScroll": false
+  },
+  "overlap_390": {
+    "rects": [
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          0,
+          0,
+          390,
+          1240
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        "r": [
+          280,
+          455,
+          384,
+          547
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          149,
+          490,
+          253,
+          562
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          18,
+          453,
+          122,
+          525
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          18,
+          319,
+          122,
+          391
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          18,
+          158,
+          122,
+          230
+        ]
+      },
+      {
+        "t": "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          82,
+          117,
+          186,
+          189
+        ]
+      },
+      {
+        "t": "电脑 1",
+        "r": [
+          217,
+          122,
+          321,
+          184
+        ]
+      },
+      {
+        "t": "电脑 2",
+        "r": [
+          280,
+          163,
+          384,
+          225
+        ]
+      },
+      {
+        "t": "电脑 3",
+        "r": [
+          280,
+          324,
+          384,
+          386
+        ]
+      },
+      {
+        "t": "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        "r": [
+          14,
+          626,
+          389,
+          845
+        ]
+      },
+      {
+        "t": "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "r": [
+          14,
+          865,
+          389,
+          1109
+        ]
+      },
+      {
+        "t": "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        "r": [
+          33,
+          958,
+          370,
+          1040
+        ]
+      }
+    ],
+    "ov": [
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          280,
+          455,
+          384,
+          547
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          149,
+          490,
+          253,
+          562
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p2_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          18,
+          453,
+          122,
+          525
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          18,
+          319,
+          122,
+          391
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          18,
+          158,
+          122,
+          230
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          82,
+          117,
+          186,
+          189
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 1",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          217,
+          122,
+          321,
+          184
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 2",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          280,
+          163,
+          384,
+          225
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "电脑 3",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          280,
+          324,
+          384,
+          386
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "等待 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm 行动…",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          14,
+          626,
+          389,
+          845
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          14,
+          865,
+          389,
+          1109
+        ]
+      ],
+      [
+        "g3r2_1pj1_p1_mmmmmmmmmmmmmmmmmmm",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          0,
+          0,
+          390,
+          1240
+        ],
+        [
+          33,
+          958,
+          370,
+          1040
+        ]
+      ],
+      [
+        "g3r2_1pj1_p4_mmmmmmmmmmmmmmmmmmm",
+        "g3r2_1pj1_p5_mmmmmmmmmmmmmmmmmmm",
+        [
+          18,
+          158,
+          122,
+          230
+        ],
+        [
+          82,
+          117,
+          186,
+          189
+        ]
+      ],
+      [
+        "电脑 1",
+        "电脑 2",
+        [
+          217,
+          122,
+          321,
+          184
+        ],
+        [
+          280,
+          163,
+          384,
+          225
+        ]
+      ],
+      [
+        "房主 g3r2_1pj1_own_mmmmmmmmmmmmmmmmmm · 9/",
+        "轮到 g3r2_1pj1_p3_mmmmmmmmmmmmmmmmmmm",
+        [
+          14,
+          865,
+          389,
+          1109
+        ],
+        [
+          33,
+          958,
+          370,
+          1040
+        ]
+      ]
+    ]
+  }
+}

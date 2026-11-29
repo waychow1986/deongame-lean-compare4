@@ -1,0 +1,22 @@
+{
+ "hook_zero": 200,
+ "prof_zero": "G\n用户名：g3r1_dnok_L1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：0\n0\n筹码余额\n筹码余额：0\n0",
+ "me_zero": {
+  "id": 29,
+  "username": "g3r1_dnok_L1",
+  "xiangqiRating": 0,
+  "chips": 0,
+  "currentRoom": null,
+  "lastNotice": null
+ },
+ "hook_neg500": 200,
+ "prof_neg500": "G\n用户名：g3r1_dnok_L1\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：0\n0\n筹码余额\n筹码余额：-500\n-500",
+ "me_neg500": {
+  "id": 29,
+  "username": "g3r1_dnok_L1",
+  "xiangqiRating": 0,
+  "chips": -500,
+  "currentRoom": null,
+  "lastNotice": null
+ }
+}

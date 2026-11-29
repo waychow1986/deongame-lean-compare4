@@ -1,0 +1,89 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "alone start",
+   "got": [
+    409,
+    "NOT_ENOUGH_PLAYERS"
+   ],
+   "expected": [
+    409,
+    "NOT_ENOUGH_PLAYERS"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "bot added",
+   "got": [
+    201,
+    true,
+    1000,
+    true
+   ],
+   "expected": [
+    201,
+    true,
+    1000,
+    true
+   ],
+   "PASS": true
+  },
+  {
+   "check": "start with bot",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  },
+  {
+   "check": "add/remove in hand",
+   "got": [
+    409,
+    "HAND_IN_PROGRESS",
+    409,
+    "HAND_IN_PROGRESS"
+   ],
+   "expected": [
+    409,
+    "HAND_IN_PROGRESS",
+    409,
+    "HAND_IN_PROGRESS"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "non-owner add/remove",
+   "got": [
+    403,
+    "NOT_OWNER",
+    403,
+    "NOT_OWNER"
+   ],
+   "expected": [
+    403,
+    "NOT_OWNER",
+    403,
+    "NOT_OWNER"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "owner remove between hands",
+   "got": [
+    200,
+    false
+   ],
+   "expected": [
+    200,
+    false
+   ],
+   "PASS": true
+  },
+  {
+   "check": "A,B start",
+   "got": 200,
+   "expected": 200,
+   "PASS": true
+  }
+ ]
+}

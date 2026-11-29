@@ -1,0 +1,80 @@
+{
+ "uiOffTurn": {
+  "unchanged": true,
+  "alerts": "",
+  "bStatus": "你执黑方\n轮到红方"
+ },
+ "afterA3": {
+  "redHiddenLeft": 14,
+  "anyHiddenWithType": false
+ },
+ "capA": "被吃棋子\n红方\n无\n黑方\n炮",
+ "capB": "被吃棋子\n红方\n无\n黑方\n炮",
+ "capApi": [
+  {
+   "side": "black",
+   "type": "cannon",
+   "wasHidden": true
+  }
+ ],
+ "timing": [
+  {
+   "move": "a3->a4",
+   "oppMs": 303,
+   "oppCell": "a4 红兵",
+   "moverCell": "a4 红兵",
+   "oppStatus": "你执黑方 轮到黑方"
+  },
+  {
+   "move": "a6->a5",
+   "oppMs": 303,
+   "oppCell": "a5 黑车",
+   "moverCell": "a5 黑车",
+   "oppStatus": "你执红方 轮到红方"
+  },
+  {
+   "move": "b2->b9",
+   "oppMs": 307,
+   "oppCell": "b9 红车",
+   "moverCell": "b9 红车",
+   "oppStatus": "你执黑方 轮到黑方"
+  },
+  {
+   "move": "i6->i5",
+   "oppMs": 299,
+   "oppCell": "i5 黑士",
+   "moverCell": "i5 黑士",
+   "oppStatus": "你执红方 轮到红方"
+  },
+  {
+   "move": "i3->i4",
+   "oppMs": 310,
+   "oppCell": "i4 红兵",
+   "moverCell": "i4 红兵",
+   "oppStatus": "你执黑方 轮到黑方"
+  },
+  {
+   "move": "g6->g5",
+   "oppMs": 312,
+   "oppCell": "g5 黑卒",
+   "moverCell": "g5 黑卒",
+   "oppStatus": "你执红方 轮到红方"
+  }
+ ],
+ "final": {
+  "hiddenA": 23,
+  "hiddenWithTypeA": 0,
+  "hiddenWithTypeB": 0
+ },
+ "mateDialog_red": "胜\n红方胜\n\n原因：将死\n\n积分 +10\n\n返回大厅",
+ "mateDialog_black": "负\n红方胜\n\n原因：将死\n\n积分 -10\n\n返回大厅",
+ "leaveDialogF": "胜\n黑方胜\n\n原因：离开房间\n\n积分 +10\n\n返回大厅",
+ "leaveEurl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/9b791178-adfb-4c9c-a094-9afec7223959",
+ "leaveRatings": [
+  990,
+  1010
+ ],
+ "aiLeaveUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/54de26cb-91c3-44ca-833c-257e49369125",
+ "aiLeaveText": "D\nDeonGame\nG\ng3r1_i31h_aiL7\n积分 990\n筹码 1000\n将\n电脑\n电脑\n黑方\n楚 河\n汉 界\n将\n兵\n帅\n士\n帅\ng3r1_i31h_aiL7\n我\n红方\n人机对战 · 揭棋\n房主 g3r1_i31h_aiL7\n你执红方\n对局已结束\n已走 2 步 · 300 步判和\n上一步：黑方 h7 → h0，翻开为「士」，吃掉「相」\n被吃棋子\n红方\n相\n黑方\n无\n规则提示\n暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后按真实身份走，相（象）、仕（士）可以过河。\n点选己方棋子，圆点标出可走位置。\n负\n黑方胜\n\n原因：离开房间\n\n积分 -10\n\n返回大厅",
+ "aiLeaveRating": 990
+}

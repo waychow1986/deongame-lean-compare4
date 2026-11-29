@@ -1,0 +1,119 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "move": "red a1->a2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 299,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "after 299 status/ply",
+   "got": [
+    "playing",
+    299
+   ],
+   "expected": [
+    "playing",
+    299
+   ],
+   "PASS": true
+  },
+  {
+   "move": "black i8->h8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "finished",
+   "turnAfter": "red",
+   "ply": 300,
+   "result": {
+    "outcome": "draw",
+    "reason": "move_limit",
+    "ratingChanges": {
+     "red": 0,
+     "black": 0
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "after 300 result",
+   "got": {
+    "outcome": "draw",
+    "reason": "move_limit",
+    "ratingChanges": {
+     "red": 0,
+     "black": 0
+    }
+   },
+   "expected": {
+    "outcome": "draw",
+    "reason": "move_limit",
+    "ratingChanges": {
+     "red": 0,
+     "black": 0
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "ratings",
+   "got": [
+    1000,
+    1000
+   ],
+   "expected": [
+    1000,
+    1000
+   ],
+   "PASS": true
+  },
+  {
+   "move": "black b9->b0",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "finished",
+   "turnAfter": "red",
+   "ply": 300,
+   "result": {
+    "outcome": "black_win",
+    "reason": "checkmate",
+    "ratingChanges": {
+     "red": -10,
+     "black": 10
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "300th mate result",
+   "got": {
+    "outcome": "black_win",
+    "reason": "checkmate",
+    "ratingChanges": {
+     "red": -10,
+     "black": 10
+    }
+   },
+   "expected": {
+    "outcome": "black_win",
+    "reason": "checkmate",
+    "ratingChanges": {
+     "red": -10,
+     "black": 10
+    }
+   },
+   "PASS": true
+  }
+ ]
+}

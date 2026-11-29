@@ -1,0 +1,142 @@
+{
+ "rid": "8d8a0626-b672-4d66-b42f-7e5ead1bc57d",
+ "aloneMsg": "至少需要 2 名入座玩家（可添加电脑补位） / status:第 1 手 · 等待开始",
+ "botGroups": [
+  "座位 0 g3r1_bzev_uA1",
+  "座位 1 电脑 1（电脑）"
+ ],
+ "Blist": "创建者\t人数\t状态\t操作\nGg3r1_bzev_uA1\t2/9\t等待中\t加入\nGg3r1_9fnq_s2O9\t2/9\t等待中\t加入\nGg3r1_9fnq_s2P06\t2/9\t等待中\t加入\nGg3r1_9fnq_b10P05\t3/9\t等待中\t加入\nGg3r1_9fnq_b10P04\t3/9\t等待中\t加入\nGg3r1_9fnq_b10P03\t3/9\t等待中\t加入\nGg3r1_9fnq_b10P02\t3/9\t等待中\t加入\nGg3r1_9fnq_b9P01\t3/9\t等待中\t加入\nGg3r1_8x8w_cap3P04\t2/9\t等待中\t加入\nGg3r1_8x8w_cap2P01\t3/9\t等待中\t加入\nGg3r1_8eoo_lv2P026\t1/9\t等待中\t加入\nGg3r1_8eoo_lvP023\t2/9\t等待中\t加入\nGg3r1_8eoo_s1P020\t3/9\t等待中\t加入\nGg3r1_8eoo_nwP018\t2/9\t等待中\t加入\nGg3r1_8eoo_capP015\t3/9\t等待中\t加入\nGg3r1_8eoo_n1P013\t2/9\t等待中\t加入\nGg3r1_8eoo_h8P09\t4/9\t等待中\t加入\nGg3r1_8eoo_h7fP05\t4/9\t等待中\t加入\nGg3r1_8eoo_h7P03\t2/9\t等待中\t加入\nGg3r1_8eoo_h6P01\t2/9\t等待中\t加入\nGg3r1_6uee_r5P05\t3/9\t等待中\t加入\nGg3r1_6uee_t3P01\t9/9\t等待中\t加入\nGg3r1_5fdi_r5P024\t3/9\t等待中\t加入\nGg3r1_5fdi_r4P021\t3/9\t等待中\t加入\nGg3r1_5fdi_r2P019\t3/9\t等待中\t加入\nGg3r1_5fdi_r1P016\t2/9\t等待中\t加入\nGg3r1_5fdi_t4P010\t3/9\t对局中\t加入\nGg3r1_5fdi_t3P06\t9/9\t等待中\t加入\nGg3r1_5fdi_t2P04\t2/9\t对局中\t加入\nGg3r1_5fdi_t1P01\t3/9\t等待中\t加入\nGg3r1_d3gl_E6\t1/9\t等待中\t加入\nGg3r1_c6ha_C3\t1/9\t等待中\t加入",
+ "AseesBms": 5,
+ "BseesCms": 28,
+ "mine_A": "10\n♦\nQ\n♠",
+ "groups_A": [
+  "座位 0 g3r1_bzev_uA1 :: G g3r1_bzev_uA1房主 筹码 1000 庄",
+  "座位 1 电脑 1（电脑） :: 🤖 电脑 1电脑 筹码 1000 小盲 本手投入 10",
+  "座位 2 g3r1_bzev_uB2 :: G g3r1_bzev_uB2 筹码 1000 大盲 本手投入 20",
+  "座位 3 g3r1_bzev_uC3 :: G g3r1_bzev_uC3 筹码 -700"
+ ],
+ "backs_A": 6,
+ "mine_B": "5\n♠\n4\n♦",
+ "groups_B": [
+  "座位 0 g3r1_bzev_uA1 :: G g3r1_bzev_uA1房主 筹码 1000 庄",
+  "座位 1 电脑 1（电脑） :: 🤖 电脑 1电脑 筹码 1000 小盲 本手投入 10",
+  "座位 2 g3r1_bzev_uB2 :: G g3r1_bzev_uB2 筹码 1000 大盲 本手投入 20",
+  "座位 3 g3r1_bzev_uC3 :: G g3r1_bzev_uC3 筹码 -700"
+ ],
+ "backs_B": 6,
+ "mine_C": "J\n♣\nK\n♣",
+ "groups_C": [
+  "座位 0 g3r1_bzev_uA1 :: G g3r1_bzev_uA1房主 筹码 1000 庄",
+  "座位 1 电脑 1（电脑） :: 🤖 电脑 1电脑 筹码 1000 小盲 本手投入 10",
+  "座位 2 g3r1_bzev_uB2 :: G g3r1_bzev_uB2 筹码 1000 大盲 本手投入 20",
+  "座位 3 g3r1_bzev_uC3 :: G g3r1_bzev_uC3 筹码 -700"
+ ],
+ "backs_C": 6,
+ "status": "第 1 手 · 翻牌前\n轮到 g3r1_bzev_uC3",
+ "flopStatusB": "第 1 手 · 翻牌\n轮到 g3r1_bzev_uB2",
+ "communityB": "2\n♠\n9\n♣\nJ\n♥",
+ "potB": "底池 80",
+ "lobbyMidHandA": 1000,
+ "phaseBeforeDisc": "flop",
+ "Bcards": [
+  "5s",
+  "4d"
+ ],
+ "discMs": 15,
+ "turnIsB": true,
+ "unchangedAfter60s": true,
+ "BseatStill": "active",
+ "Aseesstatus": "第 1 手 · 翻牌\n轮到 g3r1_bzev_uB2",
+ "BurlAfterLogin": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/8d8a0626-b672-4d66-b42f-7e5ead1bc57d",
+ "BmineAfter": "5\n♠\n4\n♦",
+ "BcardsApiAfter": [
+  "5s",
+  "4d"
+ ],
+ "result": {
+  "handNo": 1,
+  "pots": [
+   {
+    "amount": 80,
+    "winnerSeats": [
+     0
+    ],
+    "handName": "straight"
+   }
+  ],
+  "deltas": [
+   {
+    "seat": 0,
+    "username": "g3r1_bzev_uA1",
+    "delta": 60
+   },
+   {
+    "seat": 1,
+    "username": "电脑 1",
+    "delta": -20
+   },
+   {
+    "seat": 2,
+    "username": "g3r1_bzev_uB2",
+    "delta": -20
+   },
+   {
+    "seat": 3,
+    "username": "g3r1_bzev_uC3",
+    "delta": -20
+   }
+  ],
+  "showdown": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "Td",
+     "Qs"
+    ],
+    "handName": "straight"
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "7h",
+     "8h"
+    ],
+    "handName": "high_card"
+   },
+   {
+    "seat": 2,
+    "holeCards": [
+     "5s",
+     "4d"
+    ],
+    "handName": "high_card"
+   },
+   {
+    "seat": 3,
+    "holeCards": [
+     "Jc",
+     "Kc"
+    ],
+    "handName": "two_pair"
+   }
+  ]
+ },
+ "balanceCheck": {
+  "before": [
+   1000,
+   1000,
+   -700
+  ],
+  "after": [
+   1060,
+   980,
+   -720
+  ],
+  "deltas": [
+   60,
+   -20,
+   -20
+  ]
+ },
+ "resultRegion": "本手结果\n第 1 手\n底池 80： 赢家 g3r1_bzev_uA1（顺子）\ng3r1_bzev_uA1\n10♦\nQ♠\n顺子\n电脑 1\n7♥\n8♥\n高牌\ng3r1_bzev_uB2\n5♠\n4♦\n高牌\ng3r1_bzev_uC3\nJ♣\nK♣\n两对\ng3r1_bzev_uA1\n+60\n电脑 1\n-20\ng3r1_bzev_uB2\n-20\ng3r1_bzev_uC3\n-20"
+}

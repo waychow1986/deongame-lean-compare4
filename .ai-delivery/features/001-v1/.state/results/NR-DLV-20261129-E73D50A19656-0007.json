@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "按平台检查修正部署声明的错误日志识别规则：每条规则加上 kind（structured / pattern），structured 规则的 field、values、messageField 改为规则顶层字段；design.md 中对应描述同步修订，技术方案其余内容不变。",
+  "asks": [],
+  "outputs": [
+    "docs/deployment.json",
+    ".ai-delivery/features/001-v1/design.md"
+  ]
+}

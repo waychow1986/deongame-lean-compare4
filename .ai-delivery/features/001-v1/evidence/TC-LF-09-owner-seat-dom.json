@@ -1,0 +1,30 @@
+{
+ "owner": "g3r1_h26a_ownr1",
+ "group": "座位 0 g3r1_h26a_ownr1",
+ "leafs": [
+  {
+   "t": "G",
+   "w": 30,
+   "sw": 30,
+   "cw": 30,
+   "ov": "clip",
+   "vis": true
+  },
+  {
+   "t": "房主",
+   "w": 34,
+   "sw": 34,
+   "cw": 34,
+   "ov": "clip",
+   "vis": true
+  },
+  {
+   "t": "筹码 1000",
+   "w": 108,
+   "sw": 108,
+   "cw": 108,
+   "ov": "clip",
+   "vis": true
+  }
+ ]
+}

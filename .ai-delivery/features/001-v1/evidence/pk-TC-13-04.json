@@ -1,0 +1,41 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "C during hand",
+   "got": [
+    "waiting",
+    null,
+    0,
+    false,
+    1000
+   ],
+   "expected": [
+    "waiting",
+    null,
+    0,
+    false,
+    1000
+   ],
+   "PASS": true
+  },
+  {
+   "check": "C action rejected",
+   "got": true,
+   "expected": true,
+   "PASS": true
+  },
+  {
+   "check": "C next hand",
+   "got": [
+    true,
+    2
+   ],
+   "expected": [
+    true,
+    2
+   ],
+   "PASS": true
+  }
+ ]
+}

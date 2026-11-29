@@ -1,0 +1,65 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "list before",
+   "got": [
+    "g3r1_5fdi_t1P01",
+    1,
+    9,
+    "waiting"
+   ],
+   "expected": [
+    "g3r1_5fdi_t1P01",
+    1,
+    9,
+    "waiting"
+   ],
+   "PASS": true
+  },
+  {
+   "check": "list after",
+   "got": 3,
+   "expected": 3,
+   "PASS": true
+  },
+  {
+   "check": "seats",
+   "got": [
+    [
+     "g3r1_5fdi_t1P01",
+     1000,
+     true
+    ],
+    [
+     "g3r1_5fdi_t1B2",
+     1000,
+     false
+    ],
+    [
+     "g3r1_5fdi_t1C3",
+     1000,
+     false
+    ]
+   ],
+   "expected": [
+    [
+     "g3r1_5fdi_t1P01",
+     1000,
+     true
+    ],
+    [
+     "g3r1_5fdi_t1B2",
+     1000,
+     false
+    ],
+    [
+     "g3r1_5fdi_t1C3",
+     1000,
+     false
+    ]
+   ],
+   "PASS": true
+  }
+ ]
+}

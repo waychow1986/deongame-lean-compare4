@@ -1,0 +1,255 @@
+{
+ "mySide": "black",
+ "players": [
+  {
+   "side": "red",
+   "username": "g3r1_i31h_sA1",
+   "isAi": false,
+   "connected": true
+  },
+  {
+   "side": "black",
+   "username": "g3r1_i31h_sB2",
+   "isAi": false,
+   "connected": true
+  }
+ ],
+ "turn": "red",
+ "plyCount": 6,
+ "inCheck": null,
+ "board": [
+  {
+   "pos": "a0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "rook"
+  },
+  {
+   "pos": "b0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "horse"
+  },
+  {
+   "pos": "c0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "elephant"
+  },
+  {
+   "pos": "d0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "advisor"
+  },
+  {
+   "pos": "e0",
+   "side": "red",
+   "hidden": false,
+   "type": "king",
+   "positionType": null
+  },
+  {
+   "pos": "f0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "advisor"
+  },
+  {
+   "pos": "g0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "elephant"
+  },
+  {
+   "pos": "h0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "horse"
+  },
+  {
+   "pos": "i0",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "rook"
+  },
+  {
+   "pos": "h2",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "cannon"
+  },
+  {
+   "pos": "c3",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "pawn"
+  },
+  {
+   "pos": "e3",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "pawn"
+  },
+  {
+   "pos": "g3",
+   "side": "red",
+   "hidden": true,
+   "type": null,
+   "positionType": "pawn"
+  },
+  {
+   "pos": "a4",
+   "side": "red",
+   "hidden": false,
+   "type": "pawn",
+   "positionType": null
+  },
+  {
+   "pos": "i4",
+   "side": "red",
+   "hidden": false,
+   "type": "pawn",
+   "positionType": null
+  },
+  {
+   "pos": "a5",
+   "side": "black",
+   "hidden": false,
+   "type": "rook",
+   "positionType": null
+  },
+  {
+   "pos": "g5",
+   "side": "black",
+   "hidden": false,
+   "type": "pawn",
+   "positionType": null
+  },
+  {
+   "pos": "i5",
+   "side": "black",
+   "hidden": false,
+   "type": "advisor",
+   "positionType": null
+  },
+  {
+   "pos": "c6",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "pawn"
+  },
+  {
+   "pos": "e6",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "pawn"
+  },
+  {
+   "pos": "b7",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "cannon"
+  },
+  {
+   "pos": "h7",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "cannon"
+  },
+  {
+   "pos": "a9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "rook"
+  },
+  {
+   "pos": "b9",
+   "side": "red",
+   "hidden": false,
+   "type": "rook",
+   "positionType": null
+  },
+  {
+   "pos": "c9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "elephant"
+  },
+  {
+   "pos": "d9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "advisor"
+  },
+  {
+   "pos": "e9",
+   "side": "black",
+   "hidden": false,
+   "type": "king",
+   "positionType": null
+  },
+  {
+   "pos": "f9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "advisor"
+  },
+  {
+   "pos": "g9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "elephant"
+  },
+  {
+   "pos": "h9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "horse"
+  },
+  {
+   "pos": "i9",
+   "side": "black",
+   "hidden": true,
+   "type": null,
+   "positionType": "rook"
+  }
+ ],
+ "captured": [
+  {
+   "side": "black",
+   "type": "cannon",
+   "wasHidden": true
+  }
+ ],
+ "lastMove": {
+  "from": "g6",
+  "to": "g5",
+  "side": "black",
+  "revealed": "pawn",
+  "captured": null
+ },
+ "aiThinking": false,
+ "result": null
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S9",
+  "result": "done",
+  "summary": "已修复 S10 退回的 4 项：补日志不含口令/请求体的集成测试（新增 logging.test.ts，buildApp 增加 logStream 选项）、补帅将不出九宫/第 299 步不判和/第 300 步将死判胜/积分只结算一次的测试、排队命令遇到已关闭房间返回 404 不再写入成员、电脑行动写库失败后延迟重试（1 秒起翻倍至 15 秒）；两个缺陷的复现测试修改前失败（加入竞态 2 项失败，电脑重试 1 项失败）、修改后通过，新增测试另用变异检查确认能发现实现改坏；lint 与构建通过（约 9 秒），全量单元测试 35 项通过（约 1 秒），全量集成测试 21 项通过（约 6 秒）；本次没有新写或改动端到端用例，既有端到端用例未在会话中运行，交平台准备测试环境时执行。",
+  "asks": [],
+  "outputs": [
+    "server/http/app.ts",
+    "server/rooms/runtime.ts",
+    "tests/integration/harness.ts",
+    "tests/integration/logging.test.ts",
+    "tests/integration/xiangqi.test.ts",
+    "tests/integration/poker.test.ts",
+    "tests/unit/xiangqi.test.ts",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

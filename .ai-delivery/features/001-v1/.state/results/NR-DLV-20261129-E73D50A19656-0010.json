@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "按 G2 第 1 轮退回修订技术方案：超过每手 1000 上限的加注改为接受并按全下处理（不返回 INVALID_AMOUNT，错误码说明已改正）；界面不再显示“电脑思考中”，aiThinking/botThinking 只作测试观察点（I6）；随机种子改为按房间各自起随机源；I5、I8 的决定已记入开放决策。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/design.md",
+    "docs/dependencies.json",
+    ".ai-delivery/features/001-v1/runtime/deployment.json"
+  ]
+}

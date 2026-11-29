@@ -1,0 +1,112 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "move": "red c0->e2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": "elephant",
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d9->d8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red e2->c4",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d8->d9",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red c4->e6",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black d9->d8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red e6->e7",
+   "expect": "reject",
+   "got": "rejected 422 ILLEGAL_MOVE",
+   "stateUnchanged": true,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red e6->f7",
+   "expect": "reject",
+   "got": "rejected 422 ILLEGAL_MOVE",
+   "stateUnchanged": true,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red e6->g8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red e6->g8",
+   "expect": "reject",
+   "got": "rejected 422 ILLEGAL_MOVE",
+   "stateUnchanged": true,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black c5->e3",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "result": null,
+   "PASS": true
+  }
+ ]
+}

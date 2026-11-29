@@ -1,0 +1,142 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "phase": "preflop",
+   "seat": 1,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 2,
+   "action": "call",
+   "status": 200
+  },
+  {
+   "phase": "preflop",
+   "seat": 0,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "phase": "flop",
+   "seat": 2,
+   "action": "fold",
+   "status": 200
+  },
+  {
+   "phase": "flop",
+   "seat": 0,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "phase": "flop",
+   "seat": 1,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "phase": "turn",
+   "seat": 0,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "phase": "turn",
+   "seat": 1,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "phase": "river",
+   "seat": 0,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "phase": "river",
+   "seat": 1,
+   "action": "check",
+   "status": 200
+  },
+  {
+   "check": "deltas A+40 B-20 C-20",
+   "got": [
+    40,
+    -20,
+    -20
+   ],
+   "expected": [
+    40,
+    -20,
+    -20
+   ],
+   "PASS": true
+  },
+  {
+   "check": "table chips == account",
+   "got": [
+    1040,
+    970,
+    990
+   ],
+   "expected": [
+    1040,
+    970,
+    990
+   ],
+   "PASS": true
+  },
+  {
+   "lr": {
+    "handNo": 2,
+    "pots": [
+     {
+      "amount": 60,
+      "winnerSeats": [
+       0
+      ],
+      "handName": "three_of_a_kind"
+     }
+    ],
+    "deltas": [
+     {
+      "seat": 0,
+      "username": "g3r1_8eoo_s1P020",
+      "delta": 40
+     },
+     {
+      "seat": 1,
+      "username": "g3r1_8eoo_s1P121",
+      "delta": -20
+     },
+     {
+      "seat": 2,
+      "username": "g3r1_8eoo_s1P222",
+      "delta": -20
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "As",
+       "Ad"
+      ],
+      "handName": "three_of_a_kind"
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Kc",
+       "Kd"
+      ],
+      "handName": "one_pair"
+     }
+    ]
+   }
+  }
+ ]
+}

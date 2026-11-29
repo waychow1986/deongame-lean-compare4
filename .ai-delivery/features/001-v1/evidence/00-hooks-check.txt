@@ -1,0 +1,5 @@
+date: Sun Nov 29 05:34:30 UTC 2026
+PUT /api/test/rng-seed {seed:null} with X-Test-Hooks-Token header:
+HTTP 204
+same without header:
+{"error":{"code":"NOT_FOUND","message":"未找到"}} HTTP 404

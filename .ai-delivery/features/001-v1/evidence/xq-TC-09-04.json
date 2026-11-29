@@ -1,0 +1,164 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "move": "red a1->a2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 1,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black i8->h8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 2,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red a2->b2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 3,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black h8->i8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 4,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red b2->a2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 5,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "after step 5 status",
+   "got": "playing",
+   "expected": "playing",
+   "PASS": true
+  },
+  {
+   "move": "black i8->h8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 6,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "red a2->b2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "black",
+   "ply": 7,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "move": "black h8->i8",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "playing",
+   "turnAfter": "red",
+   "ply": 8,
+   "result": null,
+   "PASS": true
+  },
+  {
+   "check": "after step 8 status",
+   "got": "playing",
+   "expected": "playing",
+   "PASS": true
+  },
+  {
+   "move": "red b2->a2",
+   "expect": "accept",
+   "got": "accepted",
+   "revealed": null,
+   "captured": null,
+   "status": "finished",
+   "turnAfter": "black",
+   "ply": 9,
+   "result": {
+    "outcome": "draw",
+    "reason": "repetition",
+    "ratingChanges": {
+     "red": 0,
+     "black": 0
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "after step 9 result",
+   "got": {
+    "outcome": "draw",
+    "reason": "repetition",
+    "ratingChanges": {
+     "red": 0,
+     "black": 0
+    }
+   },
+   "expected": {
+    "outcome": "draw",
+    "reason": "repetition",
+    "ratingChanges": {
+     "red": 0,
+     "black": 0
+    }
+   },
+   "PASS": true
+  },
+  {
+   "check": "ratings",
+   "got": [
+    1000,
+    1000
+   ],
+   "expected": [
+    1000,
+    1000
+   ],
+   "PASS": true
+  }
+ ]
+}

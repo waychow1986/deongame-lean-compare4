@@ -1,0 +1,36 @@
+[
+ {
+  "tag": "king-only",
+  "redMove": "a1->a9",
+  "inCheckBefore": "black",
+  "ok": true,
+  "move": "e9->e8",
+  "moveType": "king",
+  "wasHidden": false,
+  "revealed": null,
+  "captured": null,
+  "geom": true,
+  "facing": false,
+  "revealedOk": true,
+  "selfCheck": false,
+  "inCheckAfter": null,
+  "status": "playing"
+ },
+ {
+  "tag": "block",
+  "redMove": "a1->e1",
+  "inCheckBefore": "black",
+  "ok": true,
+  "move": "e9->f9",
+  "moveType": "king",
+  "wasHidden": false,
+  "revealed": null,
+  "captured": null,
+  "geom": true,
+  "facing": false,
+  "revealedOk": true,
+  "selfCheck": false,
+  "inCheckAfter": null,
+  "status": "playing"
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "写出从零开始的技术方案：单个 Node 22/TypeScript 服务（Fastify REST + Socket.IO 推送 + React SPA），揭棋与德州扑克规则引擎自写、服务端权威并按视角投影隐藏信息，PostgreSQL（平台容器依赖）保存账号、会话与房间快照；给出字段级接口契约、数据模型、可测性约定（无障碍名称、公开观察点、仅测试环境开放的造数入口），以及依赖声明、探测脚本、部署声明（含错误日志规则）和开发者命令；测试环境服务容器是否注入测试机密列为待验证假设 H-1，并附后备做法。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/design.md",
+    ".ai-delivery/features/001-v1/runtime/deployment.json",
+    "docs/dependencies.json",
+    "docs/deployment.json",
+    "deploy/probes/postgres.sh"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "after leave between hands",
+   "got": [
+    990,
+    1010,
+    -1500
+   ],
+   "expected": [
+    990,
+    1010,
+    -1500
+   ],
+   "PASS": true
+  },
+  {
+   "check": "rejoin same room table chips",
+   "got": 1010,
+   "expected": 1010,
+   "PASS": true
+  },
+  {
+   "check": "N in another room table chips",
+   "got": -1500,
+   "expected": -1500,
+   "PASS": true
+  },
+  {
+   "check": "relogin N",
+   "got": -1500,
+   "expected": -1500,
+   "PASS": true
+  }
+ ]
+}

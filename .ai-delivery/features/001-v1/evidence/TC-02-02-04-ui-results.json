@@ -1,0 +1,38 @@
+{
+ "roomUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/62ab1692-c9eb-496f-9f63-7b02fe107706",
+ "Astatus": "你执红方\n等待对手加入",
+ "rid": "62ab1692-c9eb-496f-9f63-7b02fe107706",
+ "Amove": {
+  "error": {
+   "code": "GAME_NOT_ACTIVE",
+   "message": "对局未开始或已结束"
+  }
+ },
+ "Blist": "创建者\t人数\t状态\t操作\nGg3r1_c6ha_A1\t1/2\t等待中\t加入\nGg3r1_acdg_x1\t2/2\t对局中\t加入",
+ "Bstatus": "你执黑方\n轮到红方",
+ "Astatus2": "你执红方\n轮到红方",
+ "Clist": "创建者\t人数\t状态\t操作\nGg3r1_c6ha_A1\t2/2\t对局中\t加入\nGg3r1_acdg_x1\t2/2\t对局中\t加入",
+ "Calert": "房间已满",
+ "Curl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/lobby",
+ "CjoinApi": {
+  "error": {
+   "code": "ROOM_FULL",
+   "message": "房间已满"
+  }
+ },
+ "Cme": null,
+ "unchanged": true,
+ "pokerId": "abda6204-521f-47dc-85ce-d123221cb3db",
+ "unauth": {
+  "lobby": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+  "lobby_grid": 0,
+  "xiangqi": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+  "xiangqi_grid": 0,
+  "poker": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+  "poker_grid": 0,
+  "/api/me": "401 {\"error\":{\"code\":\"UNAUTHENTICATED\",\"message\":\"请先登录\"}}",
+  "/api/rooms?game=xiangqi": "401 {\"error\":{\"code\":\"UNAUTHENTICATED\",\"message\":\"请先登录\"}}",
+  "/api/rooms/62ab1692-c9eb-496f-9f63-7b02fe107706": "401 {\"error\":{\"code\":\"UNAUTHENTICATED\",\"message\":\"请先登录\"}}",
+  "/api/rooms/abda6204-521f-47dc-85ce-d123221cb3db": "401 {\"error\":{\"code\":\"UNAUTHENTICATED\",\"message\":\"请先登录\"}}"
+ }
+}

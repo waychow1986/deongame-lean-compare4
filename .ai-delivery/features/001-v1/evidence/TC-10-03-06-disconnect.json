@@ -1,0 +1,77 @@
+{
+ "TC-10-03-04": {
+  "closedAt": "4.8",
+  "discSec": 0.016,
+  "statusA": "你执红方\n轮到红方\n对手已断线",
+  "afterWindow": {
+   "status": "playing",
+   "result": null,
+   "turn": "red",
+   "blackConnected": false
+  },
+  "Amoved": {
+   "ply": 3,
+   "last": {
+    "from": "i3",
+    "to": "i4",
+    "side": "red",
+    "revealed": "pawn",
+    "captured": null
+   },
+   "turn": "black"
+  },
+  "BurlAfterLogin": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/086704d5-fbb4-49ed-9d04-70f01ef8efde",
+  "Bstatus": "你执黑方\n轮到黑方",
+  "Bi4": "i4 红兵",
+  "syncMs": 314,
+  "Astatus2": "你执红方\n轮到红方",
+  "AdiscGone": true
+ },
+ "TC-10-05": {
+  "discSec": 0.033,
+  "Adialog": "负\n黑方胜\n\n原因：认输\n\n积分 -10\n\n返回大厅",
+  "ratings": [
+   990,
+   1010
+  ],
+  "net": [
+   {
+    "url": "/api/auth/login",
+    "body": "{\"user\":{\"id\":167,\"username\":\"g3r1_u73_d2B5\",\"xiangqiRating\":1010,\"chips\":1000,\"currentRoom\":{\"id\":\"54914bd8-00b1-4ef9-b146-a6c0fa1cb33a\",\"game\":\"xiangqi\",\"mode\":\"pvp\",\"status\":\"finished\"},\"lastNotice\":null}}"
+   },
+   {
+    "url": "/api/me",
+    "body": "{\"id\":167,\"username\":\"g3r1_u73_d2B5\",\"xiangqiRating\":1010,\"chips\":1000,\"currentRoom\":{\"id\":\"54914bd8-00b1-4ef9-b146-a6c0fa1cb33a\",\"game\":\"xiangqi\",\"mode\":\"pvp\",\"status\":\"finished\"},\"lastNotice\":null}"
+   }
+  ],
+  "BurlAfterLogin": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/54914bd8-00b1-4ef9-b146-a6c0fa1cb33a",
+  "Btext": "D\nDeonGame\nG\ng3r1_u73_d2B5\n积分 1010\n筹码 1000\n帅\ng3r1_u73_d2A2\n红方\n楚 河\n汉 界\n帅\n车\n卒\n将\n将\ng3r1_u73_d2B5\n我\n黑方\n联机对战 · 揭棋\n房主 g3r1_u73_d2A2\n你执黑方\n对局已结束\n已走 2 步 · 300 步判和\n上一步：黑方 a6 → a5，翻开为「卒」\n被吃棋子\n红方\n无\n黑方\n无\n规则提示\n暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后按真实身份走，相（象）、仕（士）可以过河。\n点选己方棋子，圆点标出可走位置。\n胜\n黑方胜\n\n原因：认输\n\n积分 +10\n\n返回大厅"
+ },
+ "TC-10-06": {
+  "discSec": 0.015,
+  "AurlAfterLeave": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/858512de-9abb-4ad0-8dcb-ab8d75df4e7e",
+  "Atext": "D\nDeonGame\nG\ng3r1_u73_d3A3\n积分 1000\n筹码 1000\n将\ng3r1_u73_d3B4\n黑方\n已断线\n楚 河\n汉 界\n将\n卒\n相\n帅\n帅\ng3r1_u73_d3A3\n我\n红方\n联机对战 · 揭棋\n房主 g3r1_u73_d3A3\n你执红方\n对局已结束\n已走 2 步 · 300 步判和\n上一步：黑方 a6 → a5，翻开为「卒」\n被吃棋子\n红方\n无\n黑方\n无\n规则提示\n暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后按真实身份走，相（象）、仕（士）可以过河。\n点选己方棋子，圆点标出可走位置。\n—\n对局作废\n\n原因：对方离开\n\n积分不变\n\n返回大厅",
+  "ratingA": 1000,
+  "net": [
+   {
+    "url": "/api/auth/login",
+    "body": "{\"user\":{\"id\":166,\"username\":\"g3r1_u73_d3B4\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":{\"kind\":\"xiangqi_void_opponent_left\",\"roomId\":\"858512de-9abb-4ad0-8dcb-ab8d75df4e7e\"}}}"
+   },
+   {
+    "url": "/api/me",
+    "body": "{\"id\":166,\"username\":\"g3r1_u73_d3B4\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}"
+   },
+   {
+    "url": "/api/me",
+    "body": "{\"id\":166,\"username\":\"g3r1_u73_d3B4\",\"xiangqiRating\":1000,\"chips\":1000,\"currentRoom\":null,\"lastNotice\":null}"
+   }
+  ],
+  "BurlAfterLogin": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/lobby",
+  "Balerts": "",
+  "Btext": "D\nDeonGame\nG\ng3r1_u73_d3B4\n积分 1000\n筹码 1000\n游戏大厅\nG\n用户名：g3r1_u73_d3B4\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000\n玩法提示\n除将帅外棋子随机盖放，暗子第一步按所在位置的棋子走法走，走后翻开。\n翻开后的相（象）、仕（士）可以过河。\n胜 +10 分，负 −10 分（最低 0 分），和棋不变。\n帅\n中国象棋（盲棋）\n揭棋 · 联机 / 人机\n♠\n德州扑克\n无限注 · 2～9 人\n象棋房间\n创建象棋房间\n与电脑对战\n创建者\t人数\t状态\t操作\nGg3r1_u73_d1A1\t2/2\t",
+  "Bdialogs": "",
+  "bodyHasNotice": false,
+  "ratingB": 1000,
+  "BnewRoomUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/room/22d6f908-0e36-4c83-87b1-92d03f32b4a7"
+ }
+}

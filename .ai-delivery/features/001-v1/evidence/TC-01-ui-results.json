@@ -1,0 +1,55 @@
+{
+ "pwType": "password",
+ "regAlert": "注册成功，请登录",
+ "failAlert": "用户名或密码错误",
+ "failUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "lobbyUrl": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/lobby",
+ "profile": "G\n用户名：g3r1_azs8_ac11\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000",
+ "me": {
+  "id": 13,
+  "username": "g3r1_azs8_ac11",
+  "xiangqiRating": 1000,
+  "chips": 1000,
+  "currentRoom": null,
+  "lastNotice": null
+ },
+ "pwInNet": false,
+ "pageHasPw": false,
+ "profile2": "G\n用户名：g3r1_azs8_ac11\n欢迎回来，祝你好运！\n象棋积分\n象棋积分：1000\n1000\n筹码余额\n筹码余额：1000\n1000",
+ "mobileScrollW": [
+  390,
+  390
+ ],
+ "dup_same": "用户名已被占用",
+ "dup_spaces": "用户名已被占用",
+ "loginP1": 200,
+ "loginP2": 401,
+ "regUpper": 201,
+ "meUpper": {
+  "id": 16,
+  "username": "G3R1_AZS8_AC11",
+  "xiangqiRating": 1000,
+  "chips": 1000,
+  "currentRoom": null,
+  "lastNotice": null
+ },
+ "empty_u-empty_注册": "请输入用户名 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_u-empty_登录": "请输入用户名 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_p-empty_注册": "请输入密码 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_p-empty_登录": "请输入密码 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_both-empty_注册": "请输入用户名 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_both-empty_登录": "请输入用户名 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_u-spaces_注册": "请输入用户名 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "empty_u-spaces_登录": "请输入用户名 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "apiSpacesReg": {
+  "error": {
+   "code": "VALIDATION_FAILED",
+   "message": "请输入用户名",
+   "field": "username"
+  }
+ },
+ "loginZZ": 400,
+ "fail_case": "用户名或密码错误 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "fail_nouser": "用户名或密码错误 url=https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login",
+ "lobbyAfterFail": "https://cand-e73d50a19656.eastus2.cloudapp.azure.com/login"
+}

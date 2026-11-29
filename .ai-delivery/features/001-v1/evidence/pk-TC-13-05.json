@@ -1,0 +1,23 @@
+{
+ "pass": true,
+ "log": [
+  {
+   "check": "owner after A leaves",
+   "got": "g3r1_5fdi_t5P114",
+   "expected": "g3r1_5fdi_t5P114",
+   "PASS": true
+  },
+  {
+   "check": "B adds bot",
+   "got": 201,
+   "expected": 201,
+   "PASS": true
+  },
+  {
+   "check": "room in list after all humans left",
+   "got": false,
+   "expected": false,
+   "PASS": true
+  }
+ ]
+}
