@@ -17,24 +17,27 @@
     "errorLogRules": [
       {
         "name": "app-error",
+        "kind": "structured",
         "severity": "high",
-        "structured": {
-          "field": "level",
-          "values": ["error"],
-          "messageField": "msg"
-        }
+        "field": "level",
+        "values": [
+          "error"
+        ],
+        "messageField": "msg"
       },
       {
         "name": "app-fatal",
+        "kind": "structured",
         "severity": "high",
-        "structured": {
-          "field": "level",
-          "values": ["fatal"],
-          "messageField": "msg"
-        }
+        "field": "level",
+        "values": [
+          "fatal"
+        ],
+        "messageField": "msg"
       },
       {
         "name": "node-uncaught",
+        "kind": "pattern",
         "severity": "high",
         "pattern": "^(?<message>(?:TypeError|ReferenceError|RangeError|SyntaxError|Error): .+)$"
       }

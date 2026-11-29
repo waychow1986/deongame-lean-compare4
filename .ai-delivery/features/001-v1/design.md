@@ -518,9 +518,9 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 
 - 日志：pino JSON 行写 stdout，字段 `level`（字符串标签 `info`/`warn`/`error`/`fatal`）、`time`、`msg`、`reqId`、`roomId`（有时）。房间命令被拒（规则错误、4xx）为 `info`，不是错误。
 - 错误日志识别规则（`docs/deployment.json` 的 `operations.errorLogRules`）：
-  - `app-error`：`structured`，`field: "level"`，`values: ["error"]`，`messageField: "msg"`，`severity: high`。
-  - `app-fatal`：`structured`，`field: "level"`，`values: ["fatal"]`，`messageField: "msg"`，`severity: high`。
-  - `node-uncaught`：`pattern`，匹配 Node 未被 pino 捕获而直接打印到 stderr 的崩溃行 `^(?<message>(?:TypeError|ReferenceError|RangeError|SyntaxError|Error): .+)$`（pino 的 JSON 行以 `{` 开头，不会被误配），`severity: high`。
+  - `app-error`：`kind: "structured"`，`field: "level"`，`values: ["error"]`，`messageField: "msg"`，`severity: high`。
+  - `app-fatal`：`kind: "structured"`，`field: "level"`，`values: ["fatal"]`，`messageField: "msg"`，`severity: high`。
+  - `node-uncaught`：`kind: "pattern"`，`pattern` 匹配 Node 未被 pino 捕获而直接打印到 stderr 的崩溃行 `^(?<message>(?:TypeError|ReferenceError|RangeError|SyntaxError|Error): .+)$`（pino 的 JSON 行以 `{` 开头，不会被误配），`severity: high`。
 - 健康：`/healthz`（含数据库连通）。
 
 ## SLO、限制、扩缩容、重试与恢复
