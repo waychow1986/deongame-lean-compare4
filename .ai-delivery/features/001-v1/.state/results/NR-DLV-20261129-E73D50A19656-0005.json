@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S6",
+  "result": "done",
+  "summary": "按 PQ-001（对手断线期间等待方离开则对局作废、积分不变）与 PQ-002（保持每手 1000 投入上限，R5 检查改为全下投入不超过 1000 且底池按标准规则分配）的人工答案修订 spec.md，同步相关 FR、AC 覆盖表、行为模型、错误表与假设，当前无阻塞产品问题。",
+  "asks": [],
+  "outputs": [".ai-delivery/features/001-v1/spec.md"]
+}
