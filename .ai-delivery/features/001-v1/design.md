@@ -1,7 +1,7 @@
 # DeonGame 对战游戏大厅（V1）技术方案
 
 > 依据：已确认意图第 2 版（含 G1 问答）、规格 `spec.md`（含 PQ-001、PQ-002 的人工答案）、需求原文 `request.json`、仓库现状。
-> 项目还没有系统现状（`.ai-delivery/system-current.md` 不存在），仓库中除交付文档外没有任何代码、构建、CI 或部署脚本，本方案是从零开始的全部架构决定。`g2Decisions` 为空。
+> 项目还没有系统现状（`.ai-delivery/system-current.md` 不存在），仓库中除交付文档外没有任何代码、构建、CI 或部署脚本，本方案是从零开始的全部架构决定。本版为 G2 第 1 轮退回后的修订：按 `g2Decisions` I6（界面不显示“电脑思考中”，`aiThinking`/`botThinking` 只作测试观察点）、I5（登录失败次数限制不纳入）、I8（H-1 不成立时按后备做法）修订，并按 G2 意见改正“加注超过每手 1000 上限”的处理（超过即按全下，不报错）与随机种子的作用范围（按房间各自起随机源）。修订处见文末“本轮修订”。
 > 证据写法：“文档：…”指平台参考文档或第三方官方文档；“规格 FR-xxx”指规格条目。本方案没有做限时实验（理由见“技术上下文”）。
 
 ## 技术上下文（Technical Context）
@@ -77,7 +77,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 | TD-007 | 房间运行时在内存中，每个房间一个串行命令队列（同一房间的命令按到达顺序逐个执行）；每个被接受的命令与房间状态快照（`rooms.state`，JSONB）、积分/筹码变化在同一事务中提交，提交成功后再替换内存状态并推送；启动时加载所有未关闭房间 | 单实例下串行队列天然消除同房间并发竞争；写透快照使断线不限时、服务重启后仍可回到对局；事务保证“筹码不凭空产生或消失” | 纯内存（服务重启即丢对局，违背 FR-042、FR-069 的不限时保留）；每步只存走子日志再重放（实现与恢复更复杂） | `runtime/candidate.md`（单实例）；规格“业务不变量” | FR-041、FR-042、FR-047、FR-065、FR-069 |
 | TD-008 | 认证：服务端会话。登录成功生成 32 字节随机令牌，放在 Cookie `sid`（`HttpOnly`、`SameSite=Lax`、`Path=/`、无 `Max-Age` 即浏览器会话 Cookie；请求经 HTTPS 到达时（`X-Forwarded-Proto: https`，Fastify `trustProxy`）加 `Secure`）；数据库只存令牌的 SHA-256；服务端空闲 30 天失效 | 满足 A-02“浏览器关闭前保持”；令牌泄露面最小；不需要签名密钥，因而不需要应用机密 | JWT（需签名密钥与吊销机制）；`Secure` 恒开（本机 `http://localhost` 的 API 测试客户端可能不回传，增加测试差异） | 文档：Fastify `trustProxy`；规格 A-02 | FR-001、FR-005、FR-006、FR-008 |
 | TD-009 | 口令散列：Node `crypto.scrypt`（N=16384, r=8, p=1, 64 字节，16 字节随机盐），存为 `scrypt$N$r$p$salt$hash`；比较用 `timingSafeEqual` | 内置、无原生依赖；满足“口令以安全方式保存” | bcrypt/argon2（需原生编译依赖，镜像构建更复杂） | 文档：Node.js `crypto.scrypt` | FR-008、NFR-003 |
-| TD-010 | 揭棋规则引擎、象棋电脑、德州扑克引擎（发牌、下注轮、分池、牌型比较）、扑克电脑全部自写为纯函数模块，随机数通过注入的伪随机源（种子可设）获得 | 揭棋的“位置身份走法”“翻开后象士可过河”没有现成库支持；扑克的“每手投入上限 1000、余额可负”也与现成库不符；纯函数便于单元测试穷举规则 | 现成象棋库 + 改造（揭棋与过河规则需深改，不如自写）；`pokersolver` 等牌型库（只解决比牌，且本项目需完全掌控平分与零头分配） | 规格 FR-025～FR-036、FR-056～FR-066 | FR-022～FR-036、FR-056～FR-066 |
+| TD-010 | 揭棋规则引擎、象棋电脑、德州扑克引擎（发牌、下注轮、分池、牌型比较）、扑克电脑全部自写为纯函数模块，随机数通过注入的伪随机源（种子可设）获得；每个房间创建时各自起一个伪随机源（种子取自全局种子设定或 `crypto.randomInt`），该房间的洗牌与电脑选择只消耗本房间的随机源，不与其他房间共用随机流 | 揭棋的“位置身份走法”“翻开后象士可过河”没有现成库支持；扑克的“每手投入上限 1000、余额可负”也与现成库不符；纯函数便于单元测试穷举规则 | 现成象棋库 + 改造（揭棋与过河规则需深改，不如自写）；`pokersolver` 等牌型库（只解决比牌，且本项目需完全掌控平分与零头分配） | 规格 FR-025～FR-036、FR-056～FR-066 | FR-022～FR-036、FR-056～FR-066 |
 | TD-011 | 信息隐藏：引擎内部状态含全部真实身份；对外一律经“视角投影”输出（暗子 `type: null`；底牌只给本人，摊牌后给参与摊牌者）；象棋电脑与扑克电脑的决策函数**只接收投影后的公开视图**（扑克电脑另加自己的底牌），类型上拿不到完整状态 | 从结构上保证 FR-022、FR-045、FR-057、FR-066：真实身份既不会出现在接口与推送中，也不会被电脑利用 | 在完整状态上由电脑“自觉不看”（无法审查与测试） | 规格 FR-022、FR-045、FR-057 | FR-022、FR-033、FR-045、FR-057、FR-066 |
 | TD-012 | 测试造数入口：`/api/test/**`，仅当环境变量 `AIDH_SECRET_TEST_HOOKS_TOKEN` 非空时注册路由，且每个请求的 `X-Test-Hooks-Token` 头必须与之相等（`timingSafeEqual`）；否则这些路径返回 404。该机密在依赖声明中只声明 `dev`、`test` 两个环境 | 揭棋的将死、困毙、300 步判和、积分扣到 0、扑克平分与负余额等状态靠自然对局难以稳定造出；入口只在配置了测试机密的环境出现，正式运行不配置即不存在 | 无造数入口（上述验收只能靠单元测试，变成测试缺口）；环境变量布尔开关（任何能访问服务的人都能用，正式环境误开风险大） | `runtime/catalog-facts.md`（项目机密）；H-1 | AC-6～AC-9、AC-12、AC-14～AC-16 的可测性 |
 | TD-013 | 日志：pino JSON 行输出到 stdout，级别输出为字符串标签（`"level":"error"`），消息字段 `msg`；`redact` 屏蔽 `req.headers.cookie`、`req.headers["x-test-hooks-token"]`、`*.password`、`res.headers["set-cookie"]`；不记录请求体；未捕获异常与 5xx 以 `error` 级别记录，启动失败以 `fatal` 记录 | 平台只按声明的规则识别错误日志（`operations.errorLogRules`）；字符串标签便于逐字比较 | 文本日志 + 正则规则（易误报） | `runtime/candidate.md`；文档：pino `formatters`、`redact` | NFR-003、运维 |
@@ -217,7 +217,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 5. 提交成功后替换内存状态；向房间内每个真人的 `user:{id}` 频道推送其投影（事件 `room:state`）；房间列表可见信息变化时向 `lobby` 频道推送 `lobby:changed`。
 6. HTTP 响应返回该用户的投影。事务失败时内存不变、返回 500 `INTERNAL`，并以 `error` 级别记录。
 
-电脑行动（象棋电脑、扑克电脑）由房间运行时在轮到电脑时设定定时器（600 / 700 毫秒），到时把“电脑行动”作为一条命令放入同一队列，走同样的步骤 3～5。投影中的 `aiThinking` / `botThinking` 在定时器设定到电脑行动提交之间为 `true`。
+电脑行动（象棋电脑、扑克电脑）由房间运行时在轮到电脑时设定定时器（600 / 700 毫秒），到时把“电脑行动”作为一条命令放入同一队列，走同样的步骤 3～5。投影中的 `aiThinking` / `botThinking` 在定时器设定到电脑行动提交之间为 `true`。这两个字段只作测试观察点，界面不据此显示任何文字（G2 I6）。
 
 ### 在线状态与断线
 
@@ -244,7 +244,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 
 ### 下注规则要点（引擎）
 
-- 可行动作：`fold`（任何时候）、`check`（本轮需跟注额为 0）、`call`（需跟注额 > 0，跟注额被 1000 上限截断，截断即全下）、`raise`（`amount` = 本轮下注到的总额，须 ≥ `minRaiseTo` 且本手投入不超 1000；`amount` 使投入达到 1000 时即全下，A-25）、`allin`（把本手投入补到 1000，FR-062；若不足一个完整加注量，不重新开放已行动者的加注权，按标准规则）。
+- 可行动作：`fold`（任何时候）、`check`（本轮需跟注额为 0）、`call`（需跟注额 > 0，跟注额被 1000 上限截断，截断即全下）、`raise`（`amount` = 本轮下注到的总额；记本座位的上限下注额 `capTo = betThisStreet + (1000 − committedThisHand)`：`amount ≥ capTo` 时**接受并按全下处理**，本轮下注到 `capTo`、本手投入补到恰好 1000，不返回错误（Q2 “超过即视为全下”、A-25）；`amount < capTo` 时须 ≥ `minRaiseTo`，否则 422 `INVALID_AMOUNT`）、`allin`（把本手投入补到 1000，FR-062；若不足一个完整加注量，不重新开放已行动者的加注权，按标准规则）。
 - `minRaiseTo = currentBet + max(lastRaiseSize, 20)`；本轮所有未弃牌、未全下者都已行动且投入相等时进入下一阶段；未弃牌者中只剩一人未全下且其已跟齐时直接发完剩余公共牌并摊牌。
 - 分池：按未弃牌者的 `committedThisHand` 分层，弃牌者投入计入其所达各层；每层由达到该层的未弃牌者比牌，平分时零头按“庄位之后最先的获胜者”逐一分配（FR-060、FR-063、A-24）。
 
@@ -278,7 +278,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 | 409 | `NO_HAND_IN_PROGRESS` | 没有进行中的一手牌时下注 |
 | 422 | `ILLEGAL_MOVE` | 不符合揭棋规则的走子（含走后本方被将军、将帅照面）（FR-025、FR-028、FR-031、FR-032） |
 | 422 | `ILLEGAL_ACTION` | 当前不允许的扑克动作（如需跟注时过牌） |
-| 422 | `INVALID_AMOUNT` | 加注额小于最小加注或使本手投入超过 1000 以外的非法值 |
+| 422 | `INVALID_AMOUNT` | `raise` 缺少 `amount`、`amount` 不是正整数，或 `amount` 小于 `minRaiseTo` 且小于本座位上限下注额 `capTo`（见“下注规则要点”）。`amount` 超过每手 1000 上限**不是**错误：按全下处理（本手投入补到 1000），返回 200 |
 | 415 | `UNSUPPORTED_MEDIA_TYPE` | 见上 |
 | 500 | `INTERNAL` | 未预期错误（以 `error` 级别记录日志） |
 
@@ -367,7 +367,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
            committedThisHand: number, betThisStreet: number,
            status: "waiting" | "active" | "folded" | "allin" | "left",
            holeCards: string[] | null}],  // 本人两张；摊牌后参与摊牌者公开；其他情况 null
-  myOptions: null | {canFold, canCheck, canCall, callAmount, canRaise, minRaiseTo, maxRaiseTo, canAllIn},
+  myOptions: null | {canFold, canCheck, canCall, callAmount, canRaise, minRaiseTo, maxRaiseTo, canAllIn},  // maxRaiseTo = capTo；raise 的 amount 超过它时按全下处理
   botThinking: boolean,
   lastResult: null | {handNo, pots: [{amount, winnerSeats: number[], handName: string | null}],
                       deltas: [{seat, username, delta: number}], showdown: [{seat, holeCards: string[], handName}]}
@@ -394,7 +394,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 | `PUT /api/test/users/{username}/balances` | `{xiangqiRating?: integer ≥ 0, chips?: integer}` | 设定积分/筹码（造“积分不足 10”“余额为负”） | 200 `Me`（不含 currentRoom） |
 | `PUT /api/test/rooms/{id}/xiangqi/position` | `{turn: "red"|"black", plyCount?: integer, pieces: [{pos, side, type: PieceType, hidden: boolean}]}` | 替换进行中对局的局面（暗子须位于本方开局点位，其位置身份由点位决定；每方恰有一个将/帅且为明子）；清空重复局面计数；不允许时 422 `VALIDATION_FAILED` | 200 `{room}`（按红方视角投影） |
 | `PUT /api/test/rooms/{id}/poker/next-deck` | `{cards: string[]}`（不重复的牌，前缀即可） | 下一手按此顺序发牌：从庄位后第一个参与者起按座号递增每人第一张，再每人第二张，然后翻牌 3、转牌 1、河牌 1（不烧牌）；不足部分随机 | 204 |
-| `PUT /api/test/rng-seed` | `{seed: integer}` | 设定之后新开象棋对局洗牌、象棋电脑与扑克电脑的伪随机种子（使人机对局可重复） | 204 |
+| `PUT /api/test/rng-seed` | `{seed: integer}` 或 `{seed: null}` | 设定全局种子：此后**每个新创建的房间**各自以该种子起一个独立的伪随机源（象棋开局洗牌、象棋电脑、扑克洗牌与扑克电脑都只用本房间的随机源）；其他房间的进行不消耗它，因此同样操作序列的两个房间得到相同的随机结果，与环境中同时进行的其他对局无关。已存在的房间不受影响。传 `{seed: null}` 恢复为每房间随机种子 | 204 |
 | `DELETE /api/test/users?prefix=e2e_xxx` | — | 删除用户名以该前缀开头（前缀至少 6 字符）的用户及其会话、房间成员；其所在房间无真人后关闭 | 200 `{deleted: number}` |
 
 理由（为可测性增加的能力）：将死、困毙、300 步判和、积分扣到 0、牌力相同平分、全下后的分池等验收状态无法靠自然对局稳定出现（暗子与牌序随机）；这些入口只在配置了测试机密的环境存在，正式运行不配置该机密即不存在。
@@ -428,7 +428,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 | 全局 | 提示（房间已满、已在房间中、房间已不存在等） | `alert` | 文本含提示内容 |
 | 象棋 | 棋盘 | `grid` | “棋盘” |
 | 象棋 | 每个点位 | `gridcell` | “{坐标} {内容}”，内容为“空”/“红方暗子”/“黑方暗子”/“红帅”“红仕”“红相”“红马”“红车”“红炮”“红兵”/“黑将”“黑士”“黑象”“黑马”“黑车”“黑炮”“黑卒”，例如 “b0 红方暗子”；点击起点再点击终点完成走子；选中的点位 `aria-selected=true` |
-| 象棋 | 对局状态 | `status` | “对局状态”；文本含“你执红方/你执黑方”“轮到红方/轮到黑方”“电脑思考中”“对手已断线”“将军” |
+| 象棋 | 对局状态 | `status` | “对局状态”；文本含“你执红方/你执黑方”“轮到红方/轮到黑方”“对手已断线”“将军”（不显示“电脑思考中”，G2 I6） |
 | 象棋 | 被吃棋子区 | `region` | “被吃棋子”；每枚为 `listitem`，名称同上（如“黑车”） |
 | 象棋 | 认输、离开、返回大厅 | `button` | “认输”、“离开房间”、“返回大厅” |
 | 象棋 | 结果 | `dialog` | “对局结果”；文本含“红方胜/黑方胜/和棋/对局作废”、原因（“将死”“困毙”“认输”“离开房间”“同一局面出现三次”“走满 300 步”“对方离开”）与“积分 +10 / -10 / -n / 不变” |
@@ -437,7 +437,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 | 扑克 | 底池 | `status` | “底池”；文本含各池金额 |
 | 扑克 | 行动按钮 | `button` | “弃牌”、“过牌”、“跟注 {n}”、“加注”、“全下”、“开始下一手”（首手也用此名）、“添加电脑”、“移除电脑”（在电脑座位内）、“离开房间” |
 | 扑克 | 加注额输入 | `spinbutton` | “加注到” |
-| 扑克 | 牌局状态 | `status` | “牌局状态”；文本含阶段（“等待开始/翻牌前/翻牌/转牌/河牌/摊牌/本手结束”）与“轮到 {用户名}”“电脑思考中” |
+| 扑克 | 牌局状态 | `status` | “牌局状态”；文本含阶段（“等待开始/翻牌前/翻牌/转牌/河牌/摊牌/本手结束”）与“轮到 {用户名}”（不显示“电脑思考中”，G2 I6） |
 | 扑克 | 本手结果 | `region` | “本手结果”；文本含每个池的金额与赢家、牌型、每人输赢 |
 
 ### 有意改变行为的阶段（公开观察点）
@@ -446,12 +446,12 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 |---|---|---|---|
 | 象棋等待对手 | 不能走子 | `RoomView.status`；界面“对局状态” | `waiting` / 文本“等待对手加入” |
 | 象棋不轮到自己 | 走子被拒绝 | `XiangqiView.turn` 与 `mySide`；界面“对局状态” | `red`/`black`；“轮到红方/轮到黑方” |
-| 象棋电脑思考中 | 玩家不能走子，电脑即将走子 | `XiangqiView.aiThinking`；界面“对局状态”含“电脑思考中” | `true`/`false` |
+| 象棋电脑思考中 | 玩家不能走子，电脑即将走子 | `XiangqiView.aiThinking`（仅接口字段，界面不显示，G2 I6）；界面上可观察到的是“对局状态”中的“轮到红方/轮到黑方” | `true`/`false` |
 | 象棋对局结束 | 不接受走子与认输 | `RoomView.status`、`XiangqiView.result` | `finished`；`result` 非空 |
 | 对手断线 | 对局保留、等待 | `XiangqiView.players[].connected`；扑克 `seats[].connected`；界面“对手已断线”/“已断线” | `true`/`false` |
 | 扑克等待开始/两手之间 | 不接受下注，可开始、可增删电脑 | `RoomView.status`、`PokerView.phase` | `waiting`/`between_hands`；`idle`/`settled` |
 | 扑克轮到谁 | 只有该座位可行动 | `PokerView.toActSeat`、`myOptions`（不轮到为 null） | 座号 / null |
-| 扑克电脑思考中 | 等待电脑行动 | `PokerView.botThinking` | `true`/`false` |
+| 扑克电脑思考中 | 等待电脑行动 | `PokerView.botThinking`（仅接口字段，界面不显示，G2 I6）；界面上可观察到的是“牌局状态”中的“轮到 {电脑名}” | `true`/`false` |
 | 扑克中途加入 | 本手不参与 | `seats[].status` | `waiting` |
 
 判定“已同步”时直接读这些字段或状态区文本，不用固定等待时间推断。
@@ -464,14 +464,14 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
   - 暗子真实身份可控：用 `position` 把某点位设为 `hidden: true` 且 `type` 为想要的真实身份（例如在 `c0`（相位）放一枚真实身份为相的暗子），走一步后即翻开为该身份。
   - 积分扣到 0：`PUT /api/test/users/{u}/balances {xiangqiRating: 5}`；负余额：`{chips: -500}`。
   - 平分底池、特定牌型、全下分池：`PUT /api/test/rooms/{id}/poker/next-deck` 后再开始下一手。
-  - 人机对局可重复：`PUT /api/test/rng-seed`。
+  - 人机对局可重复：先 `PUT /api/test/rng-seed`，再创建房间；种子按房间生效（见契约），两次对照对局不必串行，也不受环境中其他对局影响。
 - 清理：每个用例的用户名使用前缀 `e2e_{运行编号}_{用例序号}_`（运行编号取 `AIDH_RUN_ID` 环境变量，没有则用时间戳 + 随机数）；用例结束时离开所在房间，并调用 `DELETE /api/test/users?prefix=…` 删除本用例创建的用户。造数入口未开启（本机未配置机密）时，清理改为离开房间并 `POST /api/auth/logout`，数据留在本机开发库。
 - 不允许测试直接改库：本方案不开放任何表给测试直接写入。
 
 ### 时间与随机性
 
 - 没有依赖时钟的业务规则（断线不限时，R2、R4）；电脑行动延迟 600/700 毫秒是固定值，测试按观察点 `aiThinking`/`botThinking` 变为 `false` 判断完成，不调时钟。
-- 随机性：象棋开局洗牌、扑克洗牌、电脑选择都来自可设种子的伪随机源；正式运行用 `crypto.randomInt` 产生的种子。测试用 `rng-seed`、`position`、`next-deck` 控制。AC-5 的“10 局不完全相同”不设种子，直接开 10 局比较。
+- 随机性：象棋开局洗牌、扑克洗牌、电脑选择都来自可设种子的伪随机源；每个房间创建时各自起一个随机源，正式运行的种子由 `crypto.randomInt` 产生；房间之间不共用随机流。测试用 `rng-seed`、`position`、`next-deck` 控制。AC-5 的“10 局不完全相同”不设种子，直接开 10 局比较。
 
 ### 开发者命令（写入 `.ai-delivery/features/001-v1/runtime/deployment.json`）
 
@@ -576,7 +576,7 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
   - 已做的尝试：查阅 `runtime/catalog-facts.md`、`runtime/candidate.md`、`runtime/dependency-declaration.md`、`runtime/independent-test.md`。文档写明项目机密注入编码与缺陷修复会话（dev）、`functionalTests` 与 G3 会话（test）；服务容器部分只写了 `AIDH_SERVICE_*_URL` 与 `AIDH_DEP_*`，没有提到 `AIDH_SECRET_*`。
   - 还缺什么：测试环境部署后服务容器中是否有该变量。本会话不能部署，无法验证。
   - 验证步骤：首次测试环境部署后，`functionalTests` 中依赖造数入口的第一个用例先调用 `PUT /api/test/rng-seed`：返回 204 即假设成立；返回 404 即服务容器没有该变量。
-  - 后备做法（验证失败时）：服务端代码不变（入口保持关闭，正式运行同样安全）；依赖造数入口的端到端用例自动跳过（见“可测性约定”）。这些验收状态（将死、困毙、300 步判和、积分扣到 0、平分底池、全下分池）改由单元测试与集成测试（编码与部署前验证中造数入口可用，因为编码会话有 dev 值）证明，G3 中按测试缺口（`test-gap`）交 G4 的人确认；能靠自然对局验证的验收（暗子按位置身份走、翻开、负余额等）照常在测试环境验证。是否改为其他开启方式由技术负责人在 G2 决定。
+  - 后备做法（验证失败时）：服务端代码不变（入口保持关闭，正式运行同样安全）；依赖造数入口的端到端用例自动跳过（见“可测性约定”）。这些验收状态（将死、困毙、300 步判和、积分扣到 0、平分底池、全下分池）改由单元测试与集成测试（编码与部署前验证中造数入口可用，因为编码会话有 dev 值）证明，G3 中按测试缺口（`test-gap`）交 G4 的人确认；能靠自然对局验证的验收（暗子按位置身份走、翻开、负余额等）照常在测试环境验证。G2 已决定（I8）：假设不成立时按上述后备做法执行，并在准备测试环境时首次部署后立即验证本假设。
 
 ### 本阶段自行决定、需评审知悉的技术细节
 
@@ -586,4 +586,15 @@ deongame 服务（Node 22 / TypeScript / Fastify，单实例，端口 8080）
 
 ### 建议，未纳入，待 G2 决定
 
-- 建议，未纳入，待 G2 决定：登录接口的失败次数限制（防口令猜测）。需求原文、意图与规格都没有；如纳入，需要定出次数与锁定时长。
+- 登录接口的失败次数限制（防口令猜测）：G2 已决定不纳入（I5），本方案不实现。
+- 本轮没有新增的“建议，未纳入”事项。
+
+## 本轮修订（G2 第 1 轮退回）
+
+| 修订 | 依据 | 位置 |
+|---|---|---|
+| `raise` 的 `amount` 超过每手 1000 上限时接受并按全下处理（本手投入补到 1000），不返回 `INVALID_AMOUNT`；错误码说明改为只覆盖缺少/非正整数/低于最小加注且未达上限 | 意图 Q2 人工答案“超过即视为全下”、规格 A-25、G2 意见 | “下注规则要点”、错误码总表、`PokerView.myOptions` |
+| 界面“对局状态”“牌局状态”不显示“电脑思考中”；`aiThinking`/`botThinking` 只作测试观察点 | `g2Decisions` I6 | 无障碍名称表、公开观察点表、命令处理 |
+| 随机种子按房间生效：每个新房间各自起随机源，不共用随机流 | G2 参考意见 | TD-010、测试造数入口、造数与清理、时间与随机性 |
+| H-1 后备做法与登录失败次数限制按 G2 决定记录 | `g2Decisions` I8、I5 | 开放决策 |
+
