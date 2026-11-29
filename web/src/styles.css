@@ -196,7 +196,7 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
 
 /* ---------- 德州扑克 ---------- */
 .pk-layout { display: grid; grid-template-columns: 1fr 300px; gap: 20px; align-items: start; }
-.pk-side { display: flex; flex-direction: column; gap: 14px; }
+.pk-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; overflow-wrap: anywhere; }
 .pk-table-wrap { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .pk-table { position: relative; height: 540px; margin-top: 36px; margin-bottom: 48px; }
 .felt { position: absolute; inset: 70px 90px; border-radius: 200px; background: radial-gradient(ellipse at center, #2a8c5c, #17603d 75%); box-shadow: inset 0 0 0 10px #5b3a1e, inset 0 0 0 13px #8a5a2e, 0 10px 30px rgba(0, 0, 0, 0.25); display: flex; align-items: center; justify-content: center; }
@@ -232,12 +232,13 @@ table.rooms { width: 100%; border-collapse: collapse; font-size: 14px; }
 .seat-cards { min-height: 38px; display: flex; align-items: flex-end; }
 .seat.p0 { left: 50%; top: 92%; }
 .seat.p1 { left: 17%; top: 84%; }
-.seat.p2 { left: 6%; top: 52%; }
+/* 座位宽 168px、以中心定位：左右两端的座位中心至少离牌桌边缘 84px（半个座位宽），座位框不伸出牌桌压到右侧面板 */
+.seat.p2 { left: max(6%, 84px); top: 52%; }
 .seat.p3 { left: 13%; top: 17%; }
 .seat.p4 { left: 36%; top: 8%; }
 .seat.p5 { left: 64%; top: 8%; }
 .seat.p6 { left: 87%; top: 17%; }
-.seat.p7 { left: 94%; top: 52%; }
+.seat.p7 { left: min(94%, calc(100% - 84px)); top: 52%; }
 .seat.p8 { left: 83%; top: 84%; }
 .action-bar { display: flex; align-items: center; gap: 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; box-shadow: var(--shadow); }
 .my-hand { display: flex; flex-direction: column; gap: 6px; }

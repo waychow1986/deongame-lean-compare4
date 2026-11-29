@@ -98,3 +98,67 @@ test('LF-009 桌面宽度下牌桌座位的长用户名与“房主”标识不�
     await cleanup(prefix, [A.api]);
   }
 });
+
+test('LF-009 满座牌桌（9 人、32 字符用户名）一手结束后座位不压右侧面板，右侧文字不超出卡片', async ({ browser }) => {
+  const prefix = prefixFor('p4');
+  const A = await apiUser(prefix, 'OWNER'.padEnd(32 - prefix.length, 'W')); // 用户名为上限 32 个字符
+  expect(A.username.length).toBe(32);
+  try {
+    const a = await loginPage(browser, A.username);
+    await a.getByRole('button', { name: '德州扑克' }).click();
+    await a.getByRole('button', { name: '创建德州扑克房间' }).click();
+    for (let i = 1; i <= 8; i++) {
+      await a.getByRole('button', { name: '添加电脑' }).click();
+      await expect(a.getByRole('group', { name: /^座位 \d+ / })).toHaveCount(i + 1);
+    }
+    const status = a.getByRole('status', { name: '牌局状态' });
+    // 检查：座位框不与右侧卡片相交；右侧卡片内的文字不超出所在卡片
+    const problems = () =>
+      a.evaluate(() => {
+        const out: string[] = [];
+        const cards = Array.from(document.querySelectorAll<HTMLElement>('.pk-side .card'));
+        for (const seat of Array.from(document.querySelectorAll<HTMLElement>('.seat'))) {
+          const s = seat.getBoundingClientRect();
+          for (const c of cards) {
+            const r = c.getBoundingClientRect();
+            if (s.left < r.right && s.right > r.left && s.top < r.bottom && s.bottom > r.top) {
+              out.push(`座位压到右侧卡片：${seat.getAttribute('aria-label')} / ${c.querySelector('h1,h2')?.textContent}`);
+            }
+          }
+        }
+        for (const c of cards) {
+          const r = c.getBoundingClientRect();
+          // 按实际排版出的文字范围判断（文字可能溢出所在元素的框）
+          const walker = document.createTreeWalker(c, NodeFilter.SHOW_TEXT);
+          for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+            if (!n.textContent?.trim()) continue;
+            const range = document.createRange();
+            range.selectNodeContents(n);
+            const b = range.getBoundingClientRect();
+            if (b.left < r.left - 1 || b.right > r.right + 1) out.push(`超出卡片：${n.textContent}`);
+          }
+          for (const el of Array.from(c.querySelectorAll<HTMLElement>('*'))) {
+            if (getComputedStyle(el).overflowX !== 'visible' && el.scrollWidth > el.clientWidth + 1) out.push(`溢出被裁剪：${el.textContent}`);
+          }
+        }
+        return out;
+      });
+    await a.getByRole('button', { name: '开始下一手' }).click();
+    // 轮到本人时检查“轮到 <用户名>”，随后弃牌，等这一手结束
+    await expect(a.getByRole('button', { name: '弃牌' })).toBeVisible({ timeout: 30000 });
+    for (const width of [1440, 1366]) {
+      await a.setViewportSize({ width, height: 900 });
+      await expect(status).toContainText(`轮到 ${A.username}`);
+      expect(await problems(), `轮到本人，宽度 ${width}`).toEqual([]);
+    }
+    await a.getByRole('button', { name: '弃牌' }).click();
+    await expect(status).toContainText('本手结束', { timeout: 60000 });
+    await expect(a.getByRole('region', { name: '本手结果' })).toContainText('第 1 手');
+    for (const width of [1440, 1366]) {
+      await a.setViewportSize({ width, height: 900 });
+      expect(await problems(), `本手结束，宽度 ${width}`).toEqual([]);
+    }
+  } finally {
+    await cleanup(prefix, [A.api]);
+  }
+});
