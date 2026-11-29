@@ -20,7 +20,9 @@ declare module 'fastify' {
 
 export interface AppOptions {
   db: pg.Pool;
-  logger?: boolean | object;
+  logger?: boolean;
+  /** 日志输出目标（缺省为标准输出）；测试用它读取日志内容。 */
+  logStream?: { write(msg: string): void };
   testHooksToken?: string;
   staticDir?: string;
 }
@@ -47,6 +49,7 @@ export async function buildApp(opts: AppOptions): Promise<{ app: FastifyInstance
             level: process.env.LOG_LEVEL || 'info',
             formatters: { level: (label: string) => ({ level: label }) },
             redact: ['req.headers.cookie', 'req.headers["x-test-hooks-token"]', 'res.headers["set-cookie"]', '*.password'],
+            ...(opts.logStream ? { stream: opts.logStream } : {}),
           },
   });
   const runtime = new RoomRuntime(db);

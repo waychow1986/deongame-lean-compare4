@@ -161,6 +161,42 @@ describe('结束判定（AC-9）', () => {
     expect(a.result).toEqual({ outcome: 'draw', reason: 'move_limit' });
   });
 
+  it('走到第 299 步（未满 300）不判和', () => {
+    const s = setup([['e0', 'red', 'king'], ['f9', 'black', 'king'], ['a0', 'red', 'rook'], ['i9', 'black', 'rook']]);
+    s.plyCount = 298;
+    const a = ok(applyMove(s, 'red', 'a0', 'a5'));
+    expect(a.plyCount).toBe(299);
+    expect(a.result).toBeNull();
+  });
+
+  it('第 300 步走出将死判胜，不判和', () => {
+    const s = setup([['e0', 'red', 'king'], ['f9', 'black', 'king'], ['b8', 'red', 'rook'], ['a0', 'red', 'rook']]);
+    s.plyCount = 299;
+    const a = ok(applyMove(s, 'red', 'a0', 'a9'));
+    expect(a.plyCount).toBe(300);
+    expect(a.result).toEqual({ outcome: 'red_win', reason: 'checkmate' });
+  });
+
+  it('第 300 步走成困毙判胜，不判和', () => {
+    const s = setup([['d0', 'red', 'king'], ['f9', 'black', 'king'], ['e5', 'red', 'rook'], ['a8', 'red', 'rook'], ['i0', 'red', 'rook']]);
+    s.plyCount = 299;
+    const a = ok(applyMove(s, 'red', 'i0', 'i1'));
+    expect(a.result).toEqual({ outcome: 'red_win', reason: 'stalemate' });
+  });
+
+  it('帅/将站在九宫边上，走出九宫被拒绝（翻开后的仕相可过河，帅将不行）', () => {
+    const s = setup([['f1', 'red', 'king'], ['d8', 'black', 'king'], ['a0', 'red', 'rook'], ['i9', 'black', 'rook']]);
+    expect(applyMove(s, 'red', 'f1', 'g1')).toBe('ILLEGAL_MOVE');
+    expect(legalMovesFrom(s.board, posToIdx('f1'))).not.toContain(posToIdx('g1'));
+    const up = setup([['e2', 'red', 'king'], ['d8', 'black', 'king'], ['a0', 'red', 'rook']]);
+    expect(applyMove(up, 'red', 'e2', 'e3')).toBe('ILLEGAL_MOVE');
+    expect(ok(applyMove(up, 'red', 'e2', 'e1')).board[posToIdx('e1')]).toMatchObject({ type: 'king' });
+    const b = setup([['f1', 'red', 'king'], ['d7', 'black', 'king'], ['a0', 'red', 'rook']], 'black');
+    expect(applyMove(b, 'black', 'd7', 'd6')).toBe('ILLEGAL_MOVE');
+    expect(applyMove(b, 'black', 'd7', 'c7')).toBe('ILLEGAL_MOVE');
+    expect(ok(applyMove(b, 'black', 'd7', 'd8')).board[posToIdx('d8')]).toMatchObject({ type: 'king' });
+  });
+
   it('不能走成将帅照面，也不能走后被将军', () => {
     const s = setup([['e0', 'red', 'king'], ['d9', 'black', 'king'], ['e5', 'red', 'rook']]);
     const moves = allLegalMoves(s.board, 'red').map(([f, t]) => `${f}-${t}`);

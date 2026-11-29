@@ -91,6 +91,32 @@ describe('象棋联机房间（AC-4、AC-10、AC-12）', () => {
     expect((await b.c.post(`/api/rooms/${wid}/join`)).body.error.code).toBe('ROOM_NOT_FOUND');
   });
 
+  it('对局结束后再认输、走子或离开，积分只结算一次，对局记录只有一条（AC-12）', async () => {
+    const a = await newUser(h.base, 'xa');
+    const b = await newUser(h.base, 'xb');
+    const id = (await a.c.post('/api/rooms', { game: 'xiangqi', mode: 'pvp' })).body.room.id;
+    await b.c.post(`/api/rooms/${id}/join`);
+    expect((await hook('PUT', `/api/test/rooms/${id}/xiangqi/position`, { turn: 'red', pieces: MATE_SETUP })).status).toBe(200);
+    const mate = await a.c.post(`/api/rooms/${id}/xiangqi/move`, { from: 'a0', to: 'a9' });
+    expect(mate.body.room.xiangqi.result).toMatchObject({ outcome: 'red_win', ratingChanges: { red: 10, black: -10 } });
+    const after = async () => [(await a.c.get('/api/me')).body.xiangqiRating, (await b.c.get('/api/me')).body.xiangqiRating];
+    expect(await after()).toEqual([1010, 990]);
+
+    const r1 = await b.c.post(`/api/rooms/${id}/xiangqi/resign`);
+    expect(r1.status).toBeGreaterThanOrEqual(400);
+    const r2 = await a.c.post(`/api/rooms/${id}/xiangqi/resign`);
+    expect(r2.status).toBeGreaterThanOrEqual(400);
+    const m = await b.c.post(`/api/rooms/${id}/xiangqi/move`, { from: 'f9', to: 'f8' });
+    expect(m.status).toBeGreaterThanOrEqual(400);
+    expect(await after()).toEqual([1010, 990]);
+    await b.c.post(`/api/rooms/${id}/leave`);
+    expect(await after()).toEqual([1010, 990]);
+    await a.c.post(`/api/rooms/${id}/leave`);
+    expect(await after()).toEqual([1010, 990]);
+    const { rows } = await h.db.query('SELECT count(*)::int AS n FROM xiangqi_games WHERE room_id=$1', [id]);
+    expect(rows[0].n).toBe(1);
+  });
+
   it('对手断线时离开对局作废，积分不变，断线方下次 /api/me 收到通知', async () => {
     const a = await newUser(h.base, 'xa');
     const b = await newUser(h.base, 'xb');
@@ -127,5 +153,37 @@ describe('人机对战（AC-11）', () => {
     expect(v.lastMove.side).toBe('black');
     const res = await a.c.post(`/api/rooms/${id}/xiangqi/resign`);
     expect(res.body.room.xiangqi.result).toMatchObject({ outcome: 'black_win', ratingChanges: { red: -10, black: null } });
+  });
+
+  it('电脑行动写库遇到一次短暂的数据库错误后仍会重试并走子（S10 缺陷）', async () => {
+    const a = await newUser(h.base, 'xar');
+    const id = (await a.c.post('/api/rooms', { game: 'xiangqi', mode: 'ai' })).body.room.id;
+    const pool = h.db as unknown as { connect: (...x: unknown[]) => unknown };
+    const orig = pool.connect;
+    const mv = await a.c.post(`/api/rooms/${id}/xiangqi/move`, { from: 'a3', to: 'a4' });
+    expect(mv.body.room.xiangqi.turn).toBe('black');
+    let failed = 0;
+    pool.connect = function (this: unknown, ...x: unknown[]) {
+      if (failed === 0 && x.length === 0) {
+        failed++;
+        return Promise.reject(new Error('connection terminated unexpectedly'));
+      }
+      return orig.apply(this, x);
+    };
+    let v: any;
+    try {
+      for (let i = 0; i < 60; i++) {
+        await new Promise((r) => setTimeout(r, 100));
+        v = (await a.c.get(`/api/rooms/${id}`)).body.room.xiangqi;
+        if (v.turn === 'red') break;
+      }
+    } finally {
+      pool.connect = orig;
+    }
+    expect(failed).toBe(1);
+    expect(v.turn).toBe('red');
+    expect(v.plyCount).toBe(2);
+    expect(v.lastMove.side).toBe('black');
+    await a.c.post(`/api/rooms/${id}/leave`);
   });
 });

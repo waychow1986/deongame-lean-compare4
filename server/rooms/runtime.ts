@@ -34,6 +34,8 @@ interface Draft {
 
 const XQ_AI_DELAY = 600;
 const POKER_BOT_DELAY = 700;
+const BOT_RETRY_BASE = 1000;
+const BOT_RETRY_MAX = 15000;
 
 export class RoomRuntime {
   rooms = new Map<string, Room>();
@@ -43,6 +45,7 @@ export class RoomRuntime {
   emitter: Emitter = { toUser: () => undefined, toLobby: () => undefined };
   onError: (err: unknown) => void = () => undefined;
   private stopped = false;
+  private botFailures = new WeakMap<Room, number>();
 
   constructor(private db: pg.Pool) {}
 
@@ -135,6 +138,8 @@ export class RoomRuntime {
   }
 
   private async commit(room: Room, mutate: (d: Draft) => void): Promise<void> {
+    // 排队期间房间可能已被前一条命令关闭（如最后一名真人离开）：不再写入任何状态或成员。
+    if (room.status === 'closed') throw new AppError(404, 'ROOM_NOT_FOUND', '房间已不存在');
     const d: Draft = {
       state: structuredClone(room.state), status: room.status, ownerUserId: room.ownerUserId, ownerUsername: room.ownerUsername,
       members: new Map(room.members), closed: false, ops: [], touchedUsers: new Set(),
@@ -508,11 +513,25 @@ export class RoomRuntime {
           }
         });
       })
+        .then(() => this.botFailures.delete(room))
         .catch((e) => {
           room.botTimer = null;
           this.onError(e);
+          this.retryBot(room);
         });
     }, delay);
+  }
+
+  /** 电脑行动失败（如短暂的数据库错误）后延迟重试；没有真人会替电脑重试，不重试对局会停住。 */
+  private retryBot(room: Room): void {
+    if (this.stopped || room.botTimer || this.rooms.get(room.id) !== room || !this.botDue(room)) return;
+    const n = (this.botFailures.get(room) ?? 0) + 1;
+    this.botFailures.set(room, n);
+    const wait = Math.min(BOT_RETRY_BASE * 2 ** (n - 1), BOT_RETRY_MAX);
+    room.botTimer = setTimeout(() => {
+      room.botTimer = null;
+      this.scheduleBot(room);
+    }, wait);
   }
 
   // ---------- 测试造数 ----------

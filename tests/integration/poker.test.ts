@@ -96,3 +96,24 @@ describe('德州扑克房间（AC-13～AC-16）', () => {
     expect(v.lastResult.deltas).toHaveLength(2);
   });
 });
+
+describe('加入与最后一名真人离开同时发生（S10 缺陷）', () => {
+  for (const game of ['poker', 'xiangqi'] as const) {
+    it(`${game}：加入排在关闭房间的离开之后时返回 ROOM_NOT_FOUND，加入者不被卡住`, async () => {
+      const a = await newUser(h.base, 'ra');
+      const b = await newUser(h.base, 'rb');
+      const id = (await a.c.post('/api/rooms', { game, mode: 'pvp' })).body.room.id;
+      // leave 同步入队；join 先通过 getRoom，再经过若干 await 后入队，排在 leave 之后
+      const leaving = h.runtime.leave({ id: a.id, username: a.name }, id);
+      const joining = h.runtime.join({ id: b.id, username: b.name }, id);
+      await leaving;
+      await expect(joining).rejects.toMatchObject({ status: 404, code: 'ROOM_NOT_FOUND' });
+      const { rows } = await h.db.query('SELECT count(*)::int AS n FROM room_members WHERE user_id=$1', [b.id]);
+      expect(rows[0].n).toBe(0);
+      expect((await b.c.get('/api/me')).body.currentRoom).toBeNull();
+      const again = await b.c.post('/api/rooms', { game, mode: 'pvp' });
+      expect(again.status).toBe(201);
+      await b.c.post(`/api/rooms/${again.body.room.id}/leave`);
+    });
+  }
+});

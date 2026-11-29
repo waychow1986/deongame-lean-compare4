@@ -14,14 +14,14 @@ export interface Harness {
   close: () => Promise<void>;
 }
 
-export async function startHarness(): Promise<Harness> {
+export async function startHarness(opts: { logStream?: { write(msg: string): void } } = {}): Promise<Harness> {
   const schema = `it_${Date.now().toString(36)}_${process.pid}_${Math.floor(Math.random() * 1e6)}`;
   const admin = createPool('public');
   await admin.query(`CREATE SCHEMA ${schema}`);
   const db = createPool(schema);
   await migrate(db);
   const token = 'it-hooks-' + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2);
-  const { app, runtime } = await buildApp({ db, logger: false, testHooksToken: token });
+  const { app, runtime } = await buildApp({ db, logger: !!opts.logStream, logStream: opts.logStream, testHooksToken: token });
   await app.listen({ port: 0, host: '127.0.0.1' });
   const addr = app.server.address();
   const port = typeof addr === 'object' && addr ? addr.port : 0;
